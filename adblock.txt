@@ -2,8 +2,8 @@
 ! Snyfer Blocklist
 ! Copyright 2026 Snyfer — https://snyfer.com
 ! License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-! Source updated: 2026-11-28T03:13:14.362Z
-! Domains: 19638
+! Source updated: 2026-11-29T03:13:14.228Z
+! Domains: 19669
 ! https://github.com/snyfer-official/blocklist
 ! Expires: 1 day
 ||0-trace.cc^
@@ -913,6 +913,7 @@
 ||amcebase.pro^
 ||amctheatresuseo-vip.com^
 ||amengine.cc^
+||amerainvest.ru^
 ||amerany.com^
 ||ameriassetstr.biz^
 ||ameritradehub.com^
@@ -1410,6 +1411,7 @@
 ||asstes-botai.com^
 ||assuranceqc.ca^
 ||assureassetltd.com^
+||assuredglobalsltd.com^
 ||assuredpips.live^
 ||assuredprofit.org^
 ||assurityventuregp.com^
@@ -1692,6 +1694,7 @@
 ||avenixmarkets.com^
 ||avennipro.com^
 ||avenords.com^
+||avenorgbl.com^
 ||aventara-limited.com^
 ||aventara-ltd.com^
 ||aventorpartners.com^
@@ -1868,6 +1871,7 @@
 ||bastwin.com^
 ||batesfinance.co.uk^
 ||bathia-ependora.com^
+||batorbecserelat.com^
 ||batret.icu^
 ||batsedgx.vip^
 ||bavarsis.com^
@@ -2982,6 +2986,7 @@
 ||boltprimemaxtrade.com^
 ||boltswap.net^
 ||boltswaping.net^
+||bonacrecio.com^
 ||bondir.top^
 ||bondratecompare.co.uk^
 ||bondshare-investment-ag.com^
@@ -3907,6 +3912,7 @@
 ||ciphermininer.com^
 ||ciphernexus.org^
 ||ciphertradelab.com^
+||ciphervestlimited.com^
 ||cipherwallet.io^
 ||cipphershores.com^
 ||circlechainventures.org^
@@ -4651,6 +4657,7 @@
 ||crypnero.com^
 ||crypotintl.com^
 ||crypredictor.top^
+||crypstral-finance.com^
 ||crypt-investhub.com^
 ||crypt0c.com^
 ||cryptagoservices.com^
@@ -6123,6 +6130,7 @@
 ||entratezza.com^
 ||entrepreneurpricesmarket.com^
 ||entsphere.com^
+||envira-capital.com^
 ||environmentalmaintenances.com^
 ||environmentsfund.com^
 ||enxcapital.com^
@@ -6542,6 +6550,7 @@
 ||exzoswap.com^
 ||exzz.pw^
 ||eyeknown.com^
+||ezaneo.com^
 ||ezcapasia.com^
 ||ezewex.com^
 ||ezex.top^
@@ -6935,6 +6944,7 @@
 ||finqix-lux.com^
 ||finquickly.com^
 ||finrafx.com^
+||finrageneric.com^
 ||finrateam.com^
 ||finsafe.uk^
 ||finsaitrade.com^
@@ -8537,6 +8547,8 @@
 ||gspartners.global^
 ||gstrade.exchange^
 ||gt-mining.cc^
+||gta-cas.com^
+||gta6win.cc^
 ||gtc-ru.com^
 ||gtcff.com^
 ||gtcfx.com^
@@ -9076,6 +9088,7 @@
 ||huronfinancialgroupllc.com^
 ||hurowin.com^
 ||hurtiglan.com^
+||husawin.com^
 ||husewin.cc^
 ||huwomex.com^
 ||huxham-futures.com^
@@ -9105,6 +9118,7 @@
 ||hyperstake.org^
 ||hypersui.com^
 ||hypetrade.ai^
+||hypevault.org^
 ||hypoteka24.com^
 ||hypromining.com^
 ||hyptradebitts.com^
@@ -9279,6 +9293,7 @@
 ||impulse-cashholm.com^
 ||impulsecashholm.net^
 ||impulsecashholmai.com^
+||impulsetrade.com^
 ||impulsevotradex.net^
 ||inbalt-llc.com^
 ||inbit.live^
@@ -11170,6 +11185,7 @@
 ||metaplex-crypto.io^
 ||metaplustrade.online^
 ||metapremiummarkets.com^
+||metaprimemarket.xyz^
 ||metapro.cc^
 ||metaprocopytd.com^
 ||metapromarkets.com^
@@ -12107,6 +12123,7 @@
 ||nolewin.com^
 ||nolimitmarkets.com^
 ||nolitex.com^
+||nomewin.com^
 ||nommai.com^
 ||nomyfi.com^
 ||noor-cap.com^
@@ -12474,6 +12491,7 @@
 ||omlacoins.com^
 ||omniprimeswap.com^
 ||omnitrdex.com^
+||omnivesta.ltd^
 ||omnixbits.com^
 ||omnycodeboost.com^
 ||on-chaindapps.com^
@@ -13336,6 +13354,7 @@
 ||pptxll.com^
 ||pqtic.com^
 ||prafinex.com^
+||pragg-slots.com^
 ||praggg-slots.com^
 ||pragmaslot.at^
 ||prairievault.com^
@@ -13480,6 +13499,7 @@
 ||primepipexperts.com^
 ||primepointinvestcompany.com^
 ||primepremiumtrade.com^
+||primeprix.com^
 ||primeprofit.net^
 ||primepropx.com^
 ||primerdroidscripts.pro^
@@ -14352,6 +14372,7 @@
 ||rimafalmstead-ia.com^
 ||rimining.com^
 ||rimodex.com^
+||rinawex.com^
 ||rinehart-capital.com^
 ||rineplex.com^
 ||rinmim.com^
@@ -14459,6 +14480,7 @@
 ||roctec-europe.com^
 ||rodaxo.ai^
 ||roiwin.io^
+||rokawex.com^
 ||rokewex.com^
 ||rolcoins.com^
 ||roletto.cc^
@@ -14482,6 +14504,7 @@
 ||ronadex.com^
 ||ronaldinvestment.com^
 ||rondaxer.com^
+||roobet-slots.cfd^
 ||roonbet.com^
 ||ropixy.com^
 ||roqcoin.com^
@@ -14530,6 +14553,7 @@
 ||royaltrustbanking.com^
 ||royaltrustedtrading.com^
 ||rozawin.com^
+||rp6wbsrb.com^
 ||rpc-updater.cloud^
 ||rpmarkets.com^
 ||rpwallet.app^
@@ -14993,6 +15017,7 @@
 ||silversigs-innovation.live^
 ||silvertret.com^
 ||silverwellgloballimited.com^
+||silverwertune.space^
 ||silverwoodcollective.com^
 ||simartex.com^
 ||simartpro.com^
@@ -15391,6 +15416,7 @@
 ||spinw.in^
 ||spinway.club^
 ||spinxbit.com^
+||spinzorix.com^
 ||spiriteyeinvestment.com^
 ||spiritsweetbalanceup.top^
 ||spon-bedrijf.com^
@@ -17116,6 +17142,7 @@
 ||trexbic.app^
 ||trexbic.com^
 ||trexobet.com^
+||trexora.net^
 ||trextradexchange.com^
 ||trezor-fundatek.com^
 ||trezor.com.im^
@@ -17125,6 +17152,7 @@
 ||triassetex.com^
 ||trident-capitals.com^
 ||tridentassets.org^
+||tridyx.com^
 ||trientfundplc.com^
 ||trigon-digital.com^
 ||trilessyum.net^
@@ -18104,6 +18132,7 @@
 ||velriqo.com^
 ||velstrade.co^
 ||velthorneassetmanagement.com^
+||veltisora.info^
 ||veltnel.com^
 ||veltomarkets.net^
 ||veltrionglobal.com^
@@ -19137,6 +19166,7 @@
 ||xmyquant.com^
 ||xn--btfnex-p9ac.com^
 ||xn--finanshjlp-x5a.eu^
+||xn--natachacalestrme-oqb.fr^
 ||xnovadex.com^
 ||xnovamarkets.com^
 ||xoarupro.com^
@@ -19337,6 +19367,7 @@
 ||yorkerholdingsltd.com^
 ||youareanidiot.cc^
 ||younggrowthexchange.org^
+||yourbox.click^
 ||yourloancentral.com.au^
 ||youtube88.cc^
 ||yoyovision.io^
