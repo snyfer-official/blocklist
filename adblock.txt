@@ -2,8 +2,8 @@
 ! Snyfer Blocklist
 ! Copyright 2026 Snyfer — https://snyfer.com
 ! License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-! Source updated: 2026-11-29T03:13:14.228Z
-! Domains: 19669
+! Source updated: 2026-11-30T03:13:15.069Z
+! Domains: 19690
 ! https://github.com/snyfer-official/blocklist
 ! Expires: 1 day
 ||0-trace.cc^
@@ -151,6 +151,7 @@
 ||777winstar.com^
 ||78yzb.it^
 ||793215-bittrex.com^
+||7aa.game^
 ||7betgo.com^
 ||7oxbet.com^
 ||7spins.cc^
@@ -535,6 +536,7 @@
 ||aiquantuminvest.com^
 ||airdrop-goatcoin.com^
 ||airdropfinder.top^
+||airdroppings.live^
 ||airlightindextrades.com^
 ||airtradecapital.com^
 ||aisafefxtm.com^
@@ -1153,6 +1155,7 @@
 ||apollocse.co^
 ||apollocse.com^
 ||apolloex.org^
+||apolloex.xyz^
 ||apolloexch.com^
 ||apollox-pro.vip^
 ||apolloxpro.com^
@@ -3003,6 +3006,7 @@
 ||boomaccessslimited.com^
 ||boomwex.com^
 ||boosterapp.ai^
+||boostincs.com^
 ||boostkrediet-dienst.com^
 ||boostlegends.com^
 ||boosttradenow.com^
@@ -4905,7 +4909,6 @@
 ||currencyopts.com^
 ||currencysplus.com^
 ||cursend.com^
-||curswin.com^
 ||curvesu.com^
 ||cusewin.cc^
 ||custeras.vip^
@@ -5308,6 +5311,7 @@
 ||difibull.com^
 ||digibytecap.online^
 ||digibytetrade.com^
+||digielitescircle.net^
 ||digifunds.ca^
 ||digigroupmine.com^
 ||digiharvest.org^
@@ -6126,6 +6130,7 @@
 ||enterprise2u.com^
 ||enterprise2u.info^
 ||enterprise2u.net^
+||enthralabs.net^
 ||entratezza-ia.com^
 ||entratezza.com^
 ||entrepreneurpricesmarket.com^
@@ -6368,6 +6373,7 @@
 ||everwynmba.com^
 ||evgncapital.com^
 ||evli-ia.com^
+||evmentry.com^
 ||evmforge.com^
 ||evmresolvedapp.com^
 ||evmsync.online^
@@ -7018,6 +7024,7 @@
 ||firstapexmarket.com^
 ||firstcapital1.com^
 ||firstcitizensplc.com^
+||firstcityfing.com^
 ||firstclassinvesting.com^
 ||firstcoin.vip^
 ||firstcommercialtrust.com^
@@ -7115,6 +7122,7 @@
 ||flintrade.site^
 ||flipghost.life^
 ||flipido.com^
+||flipraid.com^
 ||flipsterusdt.com^
 ||fliptradegroup.com^
 ||fliptradxnow.com^
@@ -10223,6 +10231,7 @@
 ||landix.group^
 ||lanecapitalimited.com^
 ||lannapedia.online^
+||lanocard.com^
 ||lanorex.com^
 ||lantorix.com^
 ||larbidex.com^
@@ -10694,6 +10703,8 @@
 ||lvna-deploy.com^
 ||lvnadeploy.com^
 ||lvuuqr.com^
+||lvvas.im^
+||lvvas.tw^
 ||lvx.cc^
 ||lw-ex.com^
 ||lw-mgmt.info^
@@ -11385,6 +11396,7 @@
 ||mmercera.info^
 ||mmexhange.cc^
 ||mmexhange.vip^
+||mmz.cc^
 ||mnc-tn-global.com^
 ||mnctnglobal.com^
 ||mnctnglobal.net^
@@ -11541,6 +11553,7 @@
 ||mrnax.com^
 ||mrqz.me^
 ||mrspinx.com^
+||mrusdt88.xyz^
 ||mrxcapitaltrading.com^
 ||mrxspectron-markets.com^
 ||mrxwebtrading.com^
@@ -12277,6 +12290,7 @@
 ||novexissuisse.com^
 ||novixgrade.capital^
 ||novixgrade.co^
+||novocapital.org^
 ||novocapitalinvestment.org^
 ||novuspwm.uk^
 ||novustradingmarkets.com^
@@ -12573,6 +12587,7 @@
 ||onport-audit.cyou^
 ||ontarex.com^
 ||onthestay.com^
+||onthewonderfulchain.com^
 ||onyxex.co^
 ||onyxopthoin.com^
 ||ootxjj.com^
@@ -13199,6 +13214,7 @@
 ||playcandlewars.com^
 ||playceleb.com^
 ||playempirex.com^
+||player100.com^
 ||playglobal11.com^
 ||playglobal12.com^
 ||playglobal13.com^
@@ -13333,6 +13349,7 @@
 ||potatofries.pro^
 ||potawin.com^
 ||potionalpha.com^
+||potsnatch.com^
 ||poubux.com^
 ||poucex.com^
 ||povtrade.com^
@@ -14314,6 +14331,7 @@
 ||revomarketrading.com^
 ||revpips.com^
 ||revwisepdo.com^
+||rewallet.com^
 ||rewiredtrader.org^
 ||rewsane-app.com^
 ||rexasfinance.com^
@@ -14608,6 +14626,7 @@
 ||rxminer.com^
 ||rxoworld.org^
 ||rxq.cc^
+||ry2ewfpn.com^
 ||rydeglobex.com^
 ||rydexcoin.com^
 ||ryedex.com^
@@ -15399,6 +15418,7 @@
 ||spherehives.com^
 ||sphinbounce.com^
 ||spify977.com^
+||spin-crypto-site.cyou^
 ||spin-games.cc^
 ||spin-rush.com^
 ||spinfluence-outlay.com^
@@ -19037,6 +19057,7 @@
 ||xaitonium.com^
 ||xaivort.com^
 ||xaiwallets.net^
+||xajbjmt.top^
 ||xamarkets.com^
 ||xandrcapital.com^
 ||xannis.live^
