@@ -1,8 +1,8 @@
 # Snyfer Blocklist
 # Copyright 2026 Snyfer — https://snyfer.com
 # License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-# Source updated: 2026-12-02T03:13:14.797Z
-# Domains: 19774
+# Source updated: 2026-12-03T03:13:15.729Z
+# Domains: 19802
 # https://github.com/snyfer-official/blocklist
 0.0.0.0 0-trace.cc
 0.0.0.0 0260solutionsllc.com
@@ -323,6 +323,7 @@
 0.0.0.0 additivejeweltechkz.com
 0.0.0.0 addusdt.com
 0.0.0.0 adel-capital.ch
+0.0.0.0 adelpfundstrade.com
 0.0.0.0 adexpaq.com
 0.0.0.0 adexprogain.com
 0.0.0.0 adftoken.com
@@ -716,6 +717,7 @@
 0.0.0.0 alma-market.com
 0.0.0.0 almawaridequitysdn.my
 0.0.0.0 almegor.com
+0.0.0.0 almequity.com
 0.0.0.0 almeri.co
 0.0.0.0 almex-invest.com
 0.0.0.0 aloftechai.com
@@ -2269,6 +2271,7 @@
 0.0.0.0 bistrospring.com
 0.0.0.0 bisx.in
 0.0.0.0 bit-alphagem.com
+0.0.0.0 bit-bases.com
 0.0.0.0 bit-capitals.com
 0.0.0.0 bit-change.money
 0.0.0.0 bit-ex.cc
@@ -3365,6 +3368,7 @@
 0.0.0.0 bybpoz.com
 0.0.0.0 bybusdt.com
 0.0.0.0 bybxscusdt.com
+0.0.0.0 bychekingaml.com
 0.0.0.0 bydevexy.com
 0.0.0.0 bydfi.com
 0.0.0.0 bydfiwpf.com
@@ -3445,6 +3449,7 @@
 0.0.0.0 camali-rendholm.com
 0.0.0.0 camarketsglobal.com
 0.0.0.0 cambio-global.com
+0.0.0.0 camcoscrest.com
 0.0.0.0 camelia.company
 0.0.0.0 camiheritage.com
 0.0.0.0 camobex.com
@@ -4821,6 +4826,7 @@
 0.0.0.0 cryptorecoveryconsultant.com
 0.0.0.0 cryptoscoutpro.com
 0.0.0.0 cryptosdartinc.co
+0.0.0.0 cryptosimple.app
 0.0.0.0 cryptoskyrim.com
 0.0.0.0 cryptoslx.com
 0.0.0.0 cryptosmartearnersfx.live
@@ -5174,6 +5180,7 @@
 0.0.0.0 demisto.xyz
 0.0.0.0 demobuchi.com
 0.0.0.0 demomining.cc
+0.0.0.0 denextlevel.com
 0.0.0.0 denoex.com
 0.0.0.0 denopex.com
 0.0.0.0 denosetrades.net
@@ -5205,6 +5212,7 @@
 0.0.0.0 derivo.club
 0.0.0.0 derotex.com
 0.0.0.0 derringdoe.pro
+0.0.0.0 dervixline.com
 0.0.0.0 derwex.com
 0.0.0.0 designlabyu.top
 0.0.0.0 desirewealthmanagement.com
@@ -5319,6 +5327,7 @@
 0.0.0.0 dibitcoin.com
 0.0.0.0 dibqc.com
 0.0.0.0 dicewin.cc
+0.0.0.0 dicza.com
 0.0.0.0 diefvip1.com
 0.0.0.0 diembit.com
 0.0.0.0 dienstplus.com
@@ -6357,6 +6366,7 @@
 0.0.0.0 evayield.com
 0.0.0.0 evedextrading.com
 0.0.0.0 eveletrics.com
+0.0.0.0 evenportionward.com
 0.0.0.0 ever-ia.com
 0.0.0.0 ever-vest.com
 0.0.0.0 everbrfs.com
@@ -7489,6 +7499,7 @@
 0.0.0.0 fundsbitinc.com
 0.0.0.0 fundsinvestmentcompany.com
 0.0.0.0 fundspire-axivon.com
+0.0.0.0 fundsrecoveryca.com
 0.0.0.0 fundsz.com
 0.0.0.0 fundtradeassets.com
 0.0.0.0 fundwealthfx.ltd
@@ -7639,6 +7650,7 @@
 0.0.0.0 g-globalfx.net
 0.0.0.0 g3capitals.sbs
 0.0.0.0 g999main.net
+0.0.0.0 ga2fcapital.com
 0.0.0.0 gadgetbug.co.uk
 0.0.0.0 gafodex.com
 0.0.0.0 gaiin.online
@@ -7682,6 +7694,7 @@
 0.0.0.0 gamiwex.com
 0.0.0.0 gamma-holdings.com
 0.0.0.0 gammaquad.com
+0.0.0.0 gamodm.trade
 0.0.0.0 gampartnersbss.com
 0.0.0.0 gamxcoin.com
 0.0.0.0 gamza.top
@@ -8000,6 +8013,7 @@
 0.0.0.0 globalprimetreasury.com
 0.0.0.0 globalprofit247.com
 0.0.0.0 globalprofitcapitalllc.com
+0.0.0.0 globalpublicationhouse.com
 0.0.0.0 globalreitcorp.sbs
 0.0.0.0 globalrift-limited.com
 0.0.0.0 globalrift-ltd.co
@@ -8452,6 +8466,7 @@
 0.0.0.0 grok-coin.com
 0.0.0.0 grok-lss.com
 0.0.0.0 grok-lssc.com
+0.0.0.0 grok-tradex.com
 0.0.0.0 grok-voxus.com
 0.0.0.0 grok-zen.com
 0.0.0.0 grok14s.com
@@ -8882,6 +8897,7 @@
 0.0.0.0 herofx.co
 0.0.0.0 heroleaf.com
 0.0.0.0 heronbaycap.com
+0.0.0.0 heronwin.com
 0.0.0.0 hesawin.com
 0.0.0.0 hestiainvest.com
 0.0.0.0 hestiainvest.vercel.app
@@ -9347,6 +9363,7 @@
 0.0.0.0 inbalt-llc.com
 0.0.0.0 inbit.live
 0.0.0.0 inbitct.com
+0.0.0.0 inblocks-ai.io
 0.0.0.0 incapitam.com
 0.0.0.0 inco-pro.com
 0.0.0.0 incomeplus.online
@@ -9476,6 +9493,7 @@
 0.0.0.0 inter-cove.net
 0.0.0.0 inter-forex.com
 0.0.0.0 interact-capital.com
+0.0.0.0 interactbroker.org
 0.0.0.0 interactinvest.com
 0.0.0.0 interactive-market.net
 0.0.0.0 interactive-tradex.com
@@ -11206,6 +11224,7 @@
 0.0.0.0 meta-quora.com
 0.0.0.0 meta-vrse.com
 0.0.0.0 meta-whale.com
+0.0.0.0 meta-win.org
 0.0.0.0 meta4.live
 0.0.0.0 metaaitrading.org
 0.0.0.0 metabankwallet.com
@@ -11538,6 +11557,7 @@
 0.0.0.0 moomentumventures.com
 0.0.0.0 moomoo-mark.ltd
 0.0.0.0 moon-launcher.com
+0.0.0.0 moon-x.io
 0.0.0.0 moonacy.com
 0.0.0.0 moonacy.eu
 0.0.0.0 moonacy.io
@@ -11743,6 +11763,7 @@
 0.0.0.0 mysti-win.com
 0.0.0.0 mystrade0.com
 0.0.0.0 myswisstrading.com
+0.0.0.0 myterrox.com
 0.0.0.0 mythicledger.com
 0.0.0.0 mytopratetrading.com
 0.0.0.0 mytrade2u.com
@@ -12288,6 +12309,7 @@
 0.0.0.0 novagmt.io
 0.0.0.0 novagmt.net
 0.0.0.0 novaideasglobal.org
+0.0.0.0 novaledgermarket.com
 0.0.0.0 novalegacyventures.com
 0.0.0.0 novalixventure.io
 0.0.0.0 novalrex.icu
@@ -12349,6 +12371,7 @@
 0.0.0.0 nowchange.exchange
 0.0.0.0 noweu.com
 0.0.0.0 nowwetrade.com
+0.0.0.0 nox.fund
 0.0.0.0 noxirise.com
 0.0.0.0 noxlex.com
 0.0.0.0 noxswap.com
@@ -14506,6 +14529,7 @@
 0.0.0.0 rmtfinancial.pro
 0.0.0.0 rmtradingltd.com
 0.0.0.0 roacoin.com
+0.0.0.0 roadx.in
 0.0.0.0 roarax.com
 0.0.0.0 robinbullmarket.com
 0.0.0.0 robinhood-n.com
@@ -17954,7 +17978,9 @@
 0.0.0.0 usdt-trc20-mixer.com
 0.0.0.0 usdt.gg
 0.0.0.0 usdt.ru
+0.0.0.0 usdt2qianbguanfanxiaza.cn
 0.0.0.0 usdt2thb.asia
+0.0.0.0 usdt3qianbaguawang.org.cn
 0.0.0.0 usdt4mix.to
 0.0.0.0 usdtaegg.com
 0.0.0.0 usdtbb.org
@@ -18795,6 +18821,7 @@
 0.0.0.0 web3aus.com
 0.0.0.0 web3bay.io
 0.0.0.0 web3coin.ai
+0.0.0.0 web3coinch.com
 0.0.0.0 web3cry.cc
 0.0.0.0 web3cryptobackup.com
 0.0.0.0 web3defihub26.shop
@@ -18822,6 +18849,7 @@
 0.0.0.0 webmt4.net
 0.0.0.0 webmt4.org
 0.0.0.0 webtorn.icu
+0.0.0.0 webtrader-ai.com
 0.0.0.0 webtycoon.pro
 0.0.0.0 webull-trade.com
 0.0.0.0 webulls.xyz

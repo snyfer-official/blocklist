@@ -2,8 +2,8 @@
 ! Snyfer Blocklist
 ! Copyright 2026 Snyfer — https://snyfer.com
 ! License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-! Source updated: 2026-12-02T03:13:14.797Z
-! Domains: 19774
+! Source updated: 2026-12-03T03:13:15.729Z
+! Domains: 19802
 ! https://github.com/snyfer-official/blocklist
 ! Expires: 1 day
 ||0-trace.cc^
@@ -325,6 +325,7 @@
 ||additivejeweltechkz.com^
 ||addusdt.com^
 ||adel-capital.ch^
+||adelpfundstrade.com^
 ||adexpaq.com^
 ||adexprogain.com^
 ||adftoken.com^
@@ -718,6 +719,7 @@
 ||alma-market.com^
 ||almawaridequitysdn.my^
 ||almegor.com^
+||almequity.com^
 ||almeri.co^
 ||almex-invest.com^
 ||aloftechai.com^
@@ -2271,6 +2273,7 @@
 ||bistrospring.com^
 ||bisx.in^
 ||bit-alphagem.com^
+||bit-bases.com^
 ||bit-capitals.com^
 ||bit-change.money^
 ||bit-ex.cc^
@@ -3367,6 +3370,7 @@
 ||bybpoz.com^
 ||bybusdt.com^
 ||bybxscusdt.com^
+||bychekingaml.com^
 ||bydevexy.com^
 ||bydfi.com^
 ||bydfiwpf.com^
@@ -3447,6 +3451,7 @@
 ||camali-rendholm.com^
 ||camarketsglobal.com^
 ||cambio-global.com^
+||camcoscrest.com^
 ||camelia.company^
 ||camiheritage.com^
 ||camobex.com^
@@ -4823,6 +4828,7 @@
 ||cryptorecoveryconsultant.com^
 ||cryptoscoutpro.com^
 ||cryptosdartinc.co^
+||cryptosimple.app^
 ||cryptoskyrim.com^
 ||cryptoslx.com^
 ||cryptosmartearnersfx.live^
@@ -5176,6 +5182,7 @@
 ||demisto.xyz^
 ||demobuchi.com^
 ||demomining.cc^
+||denextlevel.com^
 ||denoex.com^
 ||denopex.com^
 ||denosetrades.net^
@@ -5207,6 +5214,7 @@
 ||derivo.club^
 ||derotex.com^
 ||derringdoe.pro^
+||dervixline.com^
 ||derwex.com^
 ||designlabyu.top^
 ||desirewealthmanagement.com^
@@ -5321,6 +5329,7 @@
 ||dibitcoin.com^
 ||dibqc.com^
 ||dicewin.cc^
+||dicza.com^
 ||diefvip1.com^
 ||diembit.com^
 ||dienstplus.com^
@@ -6359,6 +6368,7 @@
 ||evayield.com^
 ||evedextrading.com^
 ||eveletrics.com^
+||evenportionward.com^
 ||ever-ia.com^
 ||ever-vest.com^
 ||everbrfs.com^
@@ -7491,6 +7501,7 @@
 ||fundsbitinc.com^
 ||fundsinvestmentcompany.com^
 ||fundspire-axivon.com^
+||fundsrecoveryca.com^
 ||fundsz.com^
 ||fundtradeassets.com^
 ||fundwealthfx.ltd^
@@ -7641,6 +7652,7 @@
 ||g-globalfx.net^
 ||g3capitals.sbs^
 ||g999main.net^
+||ga2fcapital.com^
 ||gadgetbug.co.uk^
 ||gafodex.com^
 ||gaiin.online^
@@ -7684,6 +7696,7 @@
 ||gamiwex.com^
 ||gamma-holdings.com^
 ||gammaquad.com^
+||gamodm.trade^
 ||gampartnersbss.com^
 ||gamxcoin.com^
 ||gamza.top^
@@ -8002,6 +8015,7 @@
 ||globalprimetreasury.com^
 ||globalprofit247.com^
 ||globalprofitcapitalllc.com^
+||globalpublicationhouse.com^
 ||globalreitcorp.sbs^
 ||globalrift-limited.com^
 ||globalrift-ltd.co^
@@ -8454,6 +8468,7 @@
 ||grok-coin.com^
 ||grok-lss.com^
 ||grok-lssc.com^
+||grok-tradex.com^
 ||grok-voxus.com^
 ||grok-zen.com^
 ||grok14s.com^
@@ -8884,6 +8899,7 @@
 ||herofx.co^
 ||heroleaf.com^
 ||heronbaycap.com^
+||heronwin.com^
 ||hesawin.com^
 ||hestiainvest.com^
 ||hestiainvest.vercel.app^
@@ -9349,6 +9365,7 @@
 ||inbalt-llc.com^
 ||inbit.live^
 ||inbitct.com^
+||inblocks-ai.io^
 ||incapitam.com^
 ||inco-pro.com^
 ||incomeplus.online^
@@ -9478,6 +9495,7 @@
 ||inter-cove.net^
 ||inter-forex.com^
 ||interact-capital.com^
+||interactbroker.org^
 ||interactinvest.com^
 ||interactive-market.net^
 ||interactive-tradex.com^
@@ -11208,6 +11226,7 @@
 ||meta-quora.com^
 ||meta-vrse.com^
 ||meta-whale.com^
+||meta-win.org^
 ||meta4.live^
 ||metaaitrading.org^
 ||metabankwallet.com^
@@ -11540,6 +11559,7 @@
 ||moomentumventures.com^
 ||moomoo-mark.ltd^
 ||moon-launcher.com^
+||moon-x.io^
 ||moonacy.com^
 ||moonacy.eu^
 ||moonacy.io^
@@ -11745,6 +11765,7 @@
 ||mysti-win.com^
 ||mystrade0.com^
 ||myswisstrading.com^
+||myterrox.com^
 ||mythicledger.com^
 ||mytopratetrading.com^
 ||mytrade2u.com^
@@ -12290,6 +12311,7 @@
 ||novagmt.io^
 ||novagmt.net^
 ||novaideasglobal.org^
+||novaledgermarket.com^
 ||novalegacyventures.com^
 ||novalixventure.io^
 ||novalrex.icu^
@@ -12351,6 +12373,7 @@
 ||nowchange.exchange^
 ||noweu.com^
 ||nowwetrade.com^
+||nox.fund^
 ||noxirise.com^
 ||noxlex.com^
 ||noxswap.com^
@@ -14508,6 +14531,7 @@
 ||rmtfinancial.pro^
 ||rmtradingltd.com^
 ||roacoin.com^
+||roadx.in^
 ||roarax.com^
 ||robinbullmarket.com^
 ||robinhood-n.com^
@@ -17956,7 +17980,9 @@
 ||usdt-trc20-mixer.com^
 ||usdt.gg^
 ||usdt.ru^
+||usdt2qianbguanfanxiaza.cn^
 ||usdt2thb.asia^
+||usdt3qianbaguawang.org.cn^
 ||usdt4mix.to^
 ||usdtaegg.com^
 ||usdtbb.org^
@@ -18797,6 +18823,7 @@
 ||web3aus.com^
 ||web3bay.io^
 ||web3coin.ai^
+||web3coinch.com^
 ||web3cry.cc^
 ||web3cryptobackup.com^
 ||web3defihub26.shop^
@@ -18824,6 +18851,7 @@
 ||webmt4.net^
 ||webmt4.org^
 ||webtorn.icu^
+||webtrader-ai.com^
 ||webtycoon.pro^
 ||webull-trade.com^
 ||webulls.xyz^
