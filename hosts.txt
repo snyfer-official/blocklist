@@ -1,8 +1,8 @@
 # Snyfer Blocklist
 # Copyright 2026 Snyfer — https://snyfer.com
 # License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-# Source updated: 2026-12-05T03:13:14.202Z
-# Domains: 19867
+# Source updated: 2026-12-06T03:13:14.179Z
+# Domains: 19883
 # https://github.com/snyfer-official/blocklist
 0.0.0.0 0-trace.cc
 0.0.0.0 0260solutionsllc.com
@@ -168,6 +168,7 @@
 0.0.0.0 87rs.com
 0.0.0.0 886eth.cc
 0.0.0.0 888contactcenter.com
+0.0.0.0 888helpservice.com
 0.0.0.0 888okx.com
 0.0.0.0 888stake.bet
 0.0.0.0 888supportonline.com
@@ -1572,6 +1573,7 @@
 0.0.0.0 aurealone.com
 0.0.0.0 aureatelift.com
 0.0.0.0 aureclimited.org
+0.0.0.0 aurecrin.com
 0.0.0.0 aurelion.us
 0.0.0.0 aurelius-hub.com
 0.0.0.0 aureliushub.org
@@ -1748,6 +1750,7 @@
 0.0.0.0 ax-trading.com
 0.0.0.0 axbum.com
 0.0.0.0 axcelop.com
+0.0.0.0 axcesprime.com
 0.0.0.0 axcreed.com
 0.0.0.0 axebit.net
 0.0.0.0 axecapitalx.com
@@ -1942,6 +1945,7 @@
 0.0.0.0 bcrlimited.com
 0.0.0.0 bcryptcc.com
 0.0.0.0 bctcom.top
+0.0.0.0 bcusdt.vip
 0.0.0.0 bcvglobal.com
 0.0.0.0 bcvip.club
 0.0.0.0 bcxbalkan.com
@@ -5843,6 +5847,7 @@
 0.0.0.0 easytradeus.com
 0.0.0.0 easytradingol.com
 0.0.0.0 easytrdmarkets.online
+0.0.0.0 easywayshipment.com
 0.0.0.0 eatfruitinvest.com
 0.0.0.0 eazytradeltd.com
 0.0.0.0 eba-security.com
@@ -7759,6 +7764,7 @@
 0.0.0.0 gatesprof.com
 0.0.0.0 gatrixcapital.com
 0.0.0.0 gatsbit.com
+0.0.0.0 gattesdt.com
 0.0.0.0 gaveltrades.com
 0.0.0.0 gaveltrdltd.com
 0.0.0.0 gaxspace.com
@@ -9723,6 +9729,7 @@
 0.0.0.0 irisefund.com
 0.0.0.0 irisenergy-limited.net
 0.0.0.0 irisfrench.com
+0.0.0.0 irishcred.com
 0.0.0.0 irobot-trade.com
 0.0.0.0 iron-cap.com
 0.0.0.0 ironcladbits.com
@@ -10394,6 +10401,7 @@
 0.0.0.0 ledgerholm.com
 0.0.0.0 ledgermarketsglobal.com
 0.0.0.0 ledgernanox.vip
+0.0.0.0 ledgeronium.com
 0.0.0.0 ledgerpeakz.com
 0.0.0.0 ledgershieldpro.com
 0.0.0.0 ledgertraders.com
@@ -12900,6 +12908,7 @@
 0.0.0.0 osiconet.net
 0.0.0.0 osipdinero.com
 0.0.0.0 osirisbit.com
+0.0.0.0 oskjg.com
 0.0.0.0 oslvsap.vip
 0.0.0.0 osmovalue-global.cc
 0.0.0.0 osmowalletsmarket.uk
@@ -14205,6 +14214,7 @@
 0.0.0.0 rafexglobals.online
 0.0.0.0 rahadex.com
 0.0.0.0 raigx.com
+0.0.0.0 rainbetplayno.com
 0.0.0.0 rainbit.co
 0.0.0.0 rainbowtsae.com
 0.0.0.0 rainbreakout.com
@@ -14225,8 +14235,10 @@
 0.0.0.0 ramazanyalcin.com
 0.0.0.0 rambetx.com
 0.0.0.0 ramecoin.com
+0.0.0.0 ramily.ru
 0.0.0.0 ramodex.com
 0.0.0.0 ramonainv.com
+0.0.0.0 ramroll.com
 0.0.0.0 ramseylomaxltd.co.uk
 0.0.0.0 ranadex.com
 0.0.0.0 ranebit.com
@@ -14392,6 +14404,7 @@
 0.0.0.0 remgrestradelimited.net
 0.0.0.0 remingtonwealthllc.com
 0.0.0.0 remittancegroup.org
+0.0.0.0 remittixpresale.io
 0.0.0.0 remnar-tech.online
 0.0.0.0 remnartech.com
 0.0.0.0 remotedataentryapp.org
@@ -17139,6 +17152,7 @@
 0.0.0.0 tradesverge.com
 0.0.0.0 tradesvolts.org
 0.0.0.0 tradeswealth.net
+0.0.0.0 tradesworthinvestmentfund.com
 0.0.0.0 tradesynctech.org
 0.0.0.0 tradetaurex.com
 0.0.0.0 tradetector.com
@@ -17329,6 +17343,7 @@
 0.0.0.0 trezor.rip
 0.0.0.0 trezor.tips
 0.0.0.0 trezorlive.com
+0.0.0.0 trezoroverview.com
 0.0.0.0 triassetex.com
 0.0.0.0 trident-capitals.com
 0.0.0.0 tridentassets.org
@@ -18646,6 +18661,7 @@
 0.0.0.0 voytegon.com
 0.0.0.0 vozewin.com
 0.0.0.0 vpciglobal.com
+0.0.0.0 vpgame3.vip
 0.0.0.0 vpsbit.io
 0.0.0.0 vr19capital.com
 0.0.0.0 vrenkapstead.biz
