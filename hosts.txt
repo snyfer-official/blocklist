@@ -1,8 +1,8 @@
 # Snyfer Blocklist
 # Copyright 2026 Snyfer — https://snyfer.com
 # License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-# Source updated: 2026-12-06T03:13:14.179Z
-# Domains: 19883
+# Source updated: 2026-12-07T03:13:14.524Z
+# Domains: 19899
 # https://github.com/snyfer-official/blocklist
 0.0.0.0 0-trace.cc
 0.0.0.0 0260solutionsllc.com
@@ -1022,6 +1022,7 @@
 0.0.0.0 anubisglobex.com
 0.0.0.0 aobohsk.top
 0.0.0.0 aoeohsk.com
+0.0.0.0 aoeslotsgame.top
 0.0.0.0 aoncfd.com
 0.0.0.0 aonuoc.com
 0.0.0.0 aos.app
@@ -3693,6 +3694,7 @@
 0.0.0.0 casino-fest.pro
 0.0.0.0 casino-golden.live
 0.0.0.0 casino-musk.com
+0.0.0.0 casinorainbetnz.com
 0.0.0.0 casiquokka.com
 0.0.0.0 caspw.com
 0.0.0.0 casrox.com
@@ -6697,6 +6699,7 @@
 0.0.0.0 fasatgh.com
 0.0.0.0 fashiondirect.me
 0.0.0.0 fasowin.com
+0.0.0.0 fast-online-zaim3.ru
 0.0.0.0 fast360s9elit.com
 0.0.0.0 fastex.hk
 0.0.0.0 fastexbit.net
@@ -7730,6 +7733,7 @@
 0.0.0.0 gambet.top
 0.0.0.0 gambinx.com
 0.0.0.0 gambl.bet
+0.0.0.0 gambrex.com
 0.0.0.0 gambuxs.com
 0.0.0.0 gambwex.com
 0.0.0.0 gamclyze.com
@@ -8328,6 +8332,7 @@
 0.0.0.0 gotemps.co.uk
 0.0.0.0 gotexcoin.com
 0.0.0.0 gotexplay.com
+0.0.0.0 gotf.info
 0.0.0.0 gotodax.cc
 0.0.0.0 gotrade.llc
 0.0.0.0 gotradeandearn.com
@@ -12927,6 +12932,7 @@
 0.0.0.0 ourlzllc.com
 0.0.0.0 ourprobatelawyer.com
 0.0.0.0 ousdpsn.cfd
+0.0.0.0 outgamb.cc
 0.0.0.0 ouu.cc
 0.0.0.0 ovandex.com
 0.0.0.0 ovaro.net
@@ -17344,6 +17350,7 @@
 0.0.0.0 trezor.tips
 0.0.0.0 trezorlive.com
 0.0.0.0 trezoroverview.com
+0.0.0.0 trezorstart.net
 0.0.0.0 triassetex.com
 0.0.0.0 trident-capitals.com
 0.0.0.0 tridentassets.org
@@ -18042,6 +18049,7 @@
 0.0.0.0 usbit.info
 0.0.0.0 usbitvip.com
 0.0.0.0 usblockchain.online
+0.0.0.0 uscrgov.com
 0.0.0.0 usdcbtc.cc
 0.0.0.0 usdceth.info
 0.0.0.0 usdcsave.online
@@ -18661,8 +18669,14 @@
 0.0.0.0 voytegon.com
 0.0.0.0 vozewin.com
 0.0.0.0 vpciglobal.com
+0.0.0.0 vpgame.fun
+0.0.0.0 vpgame.my
 0.0.0.0 vpgame3.vip
 0.0.0.0 vpsbit.io
+0.0.0.0 vpslot20.us
+0.0.0.0 vpslot21.us
+0.0.0.0 vpslot22.us
+0.0.0.0 vpslot24.us
 0.0.0.0 vr19capital.com
 0.0.0.0 vrenkapstead.biz
 0.0.0.0 vrenkapstead.co
@@ -18926,6 +18940,7 @@
 0.0.0.0 webiora.cc
 0.0.0.0 webmt4.net
 0.0.0.0 webmt4.org
+0.0.0.0 websuites.io
 0.0.0.0 webtorn.icu
 0.0.0.0 webtrader-ai.com
 0.0.0.0 webtycoon.pro
@@ -19128,6 +19143,7 @@
 0.0.0.0 wncsz.com
 0.0.0.0 woahex.com
 0.0.0.0 wodcas.com
+0.0.0.0 wofi.live
 0.0.0.0 woldmonridge.org
 0.0.0.0 wolexbet.com
 0.0.0.0 wolexh.live

@@ -2,8 +2,8 @@
 ! Snyfer Blocklist
 ! Copyright 2026 Snyfer — https://snyfer.com
 ! License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-! Source updated: 2026-12-06T03:13:14.179Z
-! Domains: 19883
+! Source updated: 2026-12-07T03:13:14.524Z
+! Domains: 19899
 ! https://github.com/snyfer-official/blocklist
 ! Expires: 1 day
 ||0-trace.cc^
@@ -1024,6 +1024,7 @@
 ||anubisglobex.com^
 ||aobohsk.top^
 ||aoeohsk.com^
+||aoeslotsgame.top^
 ||aoncfd.com^
 ||aonuoc.com^
 ||aos.app^
@@ -3695,6 +3696,7 @@
 ||casino-fest.pro^
 ||casino-golden.live^
 ||casino-musk.com^
+||casinorainbetnz.com^
 ||casiquokka.com^
 ||caspw.com^
 ||casrox.com^
@@ -6699,6 +6701,7 @@
 ||fasatgh.com^
 ||fashiondirect.me^
 ||fasowin.com^
+||fast-online-zaim3.ru^
 ||fast360s9elit.com^
 ||fastex.hk^
 ||fastexbit.net^
@@ -7732,6 +7735,7 @@
 ||gambet.top^
 ||gambinx.com^
 ||gambl.bet^
+||gambrex.com^
 ||gambuxs.com^
 ||gambwex.com^
 ||gamclyze.com^
@@ -8330,6 +8334,7 @@
 ||gotemps.co.uk^
 ||gotexcoin.com^
 ||gotexplay.com^
+||gotf.info^
 ||gotodax.cc^
 ||gotrade.llc^
 ||gotradeandearn.com^
@@ -12929,6 +12934,7 @@
 ||ourlzllc.com^
 ||ourprobatelawyer.com^
 ||ousdpsn.cfd^
+||outgamb.cc^
 ||ouu.cc^
 ||ovandex.com^
 ||ovaro.net^
@@ -17346,6 +17352,7 @@
 ||trezor.tips^
 ||trezorlive.com^
 ||trezoroverview.com^
+||trezorstart.net^
 ||triassetex.com^
 ||trident-capitals.com^
 ||tridentassets.org^
@@ -18044,6 +18051,7 @@
 ||usbit.info^
 ||usbitvip.com^
 ||usblockchain.online^
+||uscrgov.com^
 ||usdcbtc.cc^
 ||usdceth.info^
 ||usdcsave.online^
@@ -18663,8 +18671,14 @@
 ||voytegon.com^
 ||vozewin.com^
 ||vpciglobal.com^
+||vpgame.fun^
+||vpgame.my^
 ||vpgame3.vip^
 ||vpsbit.io^
+||vpslot20.us^
+||vpslot21.us^
+||vpslot22.us^
+||vpslot24.us^
 ||vr19capital.com^
 ||vrenkapstead.biz^
 ||vrenkapstead.co^
@@ -18928,6 +18942,7 @@
 ||webiora.cc^
 ||webmt4.net^
 ||webmt4.org^
+||websuites.io^
 ||webtorn.icu^
 ||webtrader-ai.com^
 ||webtycoon.pro^
@@ -19130,6 +19145,7 @@
 ||wncsz.com^
 ||woahex.com^
 ||wodcas.com^
+||wofi.live^
 ||woldmonridge.org^
 ||wolexbet.com^
 ||wolexh.live^
