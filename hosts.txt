@@ -1,8 +1,8 @@
 # Snyfer Blocklist
 # Copyright 2026 Snyfer — https://snyfer.com
 # License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-# Source updated: 2026-12-07T03:13:14.524Z
-# Domains: 19899
+# Source updated: 2026-12-08T03:13:14.704Z
+# Domains: 19916
 # https://github.com/snyfer-official/blocklist
 0.0.0.0 0-trace.cc
 0.0.0.0 0260solutionsllc.com
@@ -2095,6 +2095,7 @@
 0.0.0.0 betcaz.com
 0.0.0.0 betdeal.pro
 0.0.0.0 betewex.com
+0.0.0.0 betflow.me
 0.0.0.0 betiora.cc
 0.0.0.0 betkai.win
 0.0.0.0 betkingdom.cc
@@ -3689,6 +3690,8 @@
 0.0.0.0 cashspiner.pro
 0.0.0.0 cashtraceteam.com
 0.0.0.0 cashvib.com
+0.0.0.0 cashy-online-casino.com
+0.0.0.0 cashy-online-crypto-casino.com
 0.0.0.0 casinixnx.org
 0.0.0.0 casino-bet.live
 0.0.0.0 casino-fest.pro
@@ -4561,6 +4564,7 @@
 0.0.0.0 coxohsk.top
 0.0.0.0 coyhsk.top
 0.0.0.0 coyohsk.top
+0.0.0.0 cozyworld.io
 0.0.0.0 cp-group.cc
 0.0.0.0 cp-market.com
 0.0.0.0 cpfinancialag.com
@@ -6333,6 +6337,7 @@
 0.0.0.0 et30.net
 0.0.0.0 et4x.com
 0.0.0.0 etastak.com
+0.0.0.0 etawin.com
 0.0.0.0 eternal-lunesta.org
 0.0.0.0 eternalslots-australia.com
 0.0.0.0 eterwealthltd.cc
@@ -6347,6 +6352,7 @@
 0.0.0.0 ethce.com
 0.0.0.0 ethera-monetix.com
 0.0.0.0 ethercompounder.io
+0.0.0.0 ethereum-ide.com
 0.0.0.0 ethereumhub01.net
 0.0.0.0 ethereumhubdefi.net
 0.0.0.0 ethereumwallet.org
@@ -8190,6 +8196,7 @@
 0.0.0.0 gobenex.com
 0.0.0.0 gobohsk.top
 0.0.0.0 gocreditfunds.online
+0.0.0.0 goerox.com
 0.0.0.0 goexbit.com
 0.0.0.0 goferex.com
 0.0.0.0 gofrontiercapitals.com
@@ -9293,6 +9300,8 @@
 0.0.0.0 idexz.com
 0.0.0.0 idinar.online
 0.0.0.0 idlabs.site
+0.0.0.0 idlebet.me
+0.0.0.0 idlespin.me
 0.0.0.0 idt368.org
 0.0.0.0 iengineapp.store
 0.0.0.0 ieqoitx.com
@@ -9812,6 +9821,7 @@
 0.0.0.0 izea.top
 0.0.0.0 izewex.com
 0.0.0.0 iziwallet.io
+0.0.0.0 izzibet.me
 0.0.0.0 jaaimsapp.com
 0.0.0.0 jac.pro
 0.0.0.0 jack-bits.com
@@ -12172,6 +12182,7 @@
 0.0.0.0 nexusglobalmarket.com
 0.0.0.0 nexushall.com
 0.0.0.0 nexusmarketfx.com
+0.0.0.0 nexuspayme.com
 0.0.0.0 nexussecureassets.com
 0.0.0.0 nexustopelites.com
 0.0.0.0 nexustrade-company.com
@@ -12344,6 +12355,7 @@
 0.0.0.0 nouey.com
 0.0.0.0 noupox.com
 0.0.0.0 nourevalise.com
+0.0.0.0 nouzox.com
 0.0.0.0 nova-bitvaul.com
 0.0.0.0 nova-dax.com
 0.0.0.0 nova-digital.org
@@ -14220,6 +14232,7 @@
 0.0.0.0 rafexglobals.online
 0.0.0.0 rahadex.com
 0.0.0.0 raigx.com
+0.0.0.0 rain-bet.mobi
 0.0.0.0 rainbetplayno.com
 0.0.0.0 rainbit.co
 0.0.0.0 rainbowtsae.com
@@ -14476,6 +14489,7 @@
 0.0.0.0 reviewspoty.com
 0.0.0.0 revival-x.com
 0.0.0.0 revivekpt.com
+0.0.0.0 revoketrezor.io
 0.0.0.0 revolnys-mumbtyx.com
 0.0.0.0 revolt-x.com
 0.0.0.0 revolt21.net
@@ -15455,6 +15469,7 @@
 0.0.0.0 solming.com
 0.0.0.0 solmining.com
 0.0.0.0 solomon-investments.ch
+0.0.0.0 solonadotcoin.com
 0.0.0.0 solracash.com
 0.0.0.0 solralux.com
 0.0.0.0 solrarush.com
@@ -16077,6 +16092,7 @@
 0.0.0.0 strcnics.com
 0.0.0.0 streaminvestpro.com
 0.0.0.0 streampayz.com
+0.0.0.0 stremio.cx
 0.0.0.0 streplex.com
 0.0.0.0 strideex.com
 0.0.0.0 strifor.org
@@ -19001,6 +19017,7 @@
 0.0.0.0 wetcftxc.com
 0.0.0.0 wetmox.com
 0.0.0.0 weumox.com
+0.0.0.0 weutox.com
 0.0.0.0 wewoxed.com
 0.0.0.0 wexdor.com
 0.0.0.0 wexfordadvisory-ltd.com
