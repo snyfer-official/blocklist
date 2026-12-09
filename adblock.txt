@@ -2,8 +2,8 @@
 ! Snyfer Blocklist
 ! Copyright 2026 Snyfer — https://snyfer.com
 ! License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-! Source updated: 2026-12-08T03:13:14.704Z
-! Domains: 19916
+! Source updated: 2026-12-09T03:13:14.942Z
+! Domains: 19970
 ! https://github.com/snyfer-official/blocklist
 ! Expires: 1 day
 ||0-trace.cc^
@@ -1026,6 +1026,7 @@
 ||aoeohsk.com^
 ||aoeslotsgame.top^
 ||aoncfd.com^
+||aonemarketfx.com^
 ||aonuoc.com^
 ||aos.app^
 ||aosprut.ru^
@@ -2080,6 +2081,7 @@
 ||bestonbinary.online^
 ||bestoptionwave.live^
 ||besttechltd.com^
+||besttell.com^
 ||bestwallet.com^
 ||bestwealthtrade.com^
 ||besv.top^
@@ -2290,6 +2292,7 @@
 ||bishuaidq.com^
 ||bisoswap.io^
 ||bissecurit24.cz^
+||bistradonosarna.com^
 ||bistrospring.com^
 ||bisx.in^
 ||bit-alphagem.com^
@@ -3103,6 +3106,7 @@
 ||breakslimited.finance^
 ||breakswealth.com^
 ||brecoin.com^
+||breezecapitalsltd.ltd^
 ||bregamb.cc^
 ||brekutioos.com^
 ||bremifyoptions.live^
@@ -3675,6 +3679,7 @@
 ||casbyt.com^
 ||cascadenexus.com^
 ||cascdaseproject.com^
+||casdcaseproject.com^
 ||casdest.com^
 ||casdex.cc^
 ||casenox.com^
@@ -3778,6 +3783,7 @@
 ||cdjrise.com^
 ||cdween.net^
 ||cdx818.it^
+||ceasux.com^
 ||cebowin.com^
 ||cedarnotehubm.info^
 ||cedarvaleam.com^
@@ -3931,6 +3937,7 @@
 ||chasespeedfx.net^
 ||chclcare.engineer^
 ||cheapcuva.com^
+||cheapserv.com^
 ||checkbpi.cc^
 ||checkbsc.co^
 ||chenguanginvestment.com^
@@ -3970,6 +3977,7 @@
 ||cinmaniaglobal.com^
 ||ciphermininer.com^
 ||ciphernexus.org^
+||cipheron.online^
 ||ciphertradelab.com^
 ||ciphervestlimited.com^
 ||cipherwallet.io^
@@ -4423,6 +4431,7 @@
 ||complexcoiners.com^
 ||complextrading.org^
 ||comprisecpro.com^
+||comurl.online^
 ||conazax.com^
 ||concentric8.com^
 ||conceptfino.com^
@@ -4892,6 +4901,7 @@
 ||cryptovault.exchange^
 ||cryptovibepro.com^
 ||cryptowavex.com^
+||cryptowealthtrades.com^
 ||cryptoweb3.life^
 ||cryptoxcash.online^
 ||cryptoxcash.store^
@@ -5460,6 +5470,7 @@
 ||dimovo-exchange.com^
 ||dimovo.cyou^
 ||dinarvest.com^
+||dincvadesem.com^
 ||dineroextractors.com^
 ||dineromarkets.com^
 ||dinexion-official.org^
@@ -5618,6 +5629,7 @@
 ||dracosbet.com^
 ||dragofund.com^
 ||dragolucrietto.live^
+||dragon-miner.top^
 ||dragontoken.site^
 ||drainerkits.com^
 ||drakelion.com^
@@ -5634,6 +5646,7 @@
 ||dreamsgrowth.online^
 ||dreamtradeoption.live^
 ||dreamtradesfx.live^
+||dreamwealths.pro^
 ||dreamznet.com^
 ||dreemfx.com^
 ||drefxvip.com^
@@ -6923,6 +6936,7 @@
 ||financialsimplemarket.com^
 ||financialstacktrading.com^
 ||financialstacktrading.net^
+||financialswealthbuilders.cfd^
 ||financialtradinglimited.com^
 ||financialtradings.com^
 ||financialtrustag.ch^
@@ -7180,6 +7194,7 @@
 ||flaresparkline.com^
 ||flash-usdt.org^
 ||flashbeatnu.org^
+||flashtether.cc^
 ||flashtoken.org^
 ||flashtrade.us^
 ||flashusdt.io^
@@ -7277,6 +7292,7 @@
 ||foarex.com^
 ||focetrox.com^
 ||fodelex.com^
+||foekux.com^
 ||fogofx.cc^
 ||foldcas.com^
 ||foldwin.com^
@@ -7758,6 +7774,7 @@
 ||ganarwin.com^
 ||ganggujiao.com^
 ||gannmarkets.com^
+||gaohax.com^
 ||gaopex.com^
 ||gardanbit.com^
 ||gardcapitals.net^
@@ -8208,6 +8225,7 @@
 ||gokohsk.top^
 ||gold-mine.cc^
 ||goldantrust.com^
+||goldberg-cap.com^
 ||goldbittradesfx.com^
 ||goldbrickinvestment.org^
 ||goldbs.com^
@@ -9623,6 +9641,7 @@
 ||invest-ehub.com^
 ||invest-loan.com^
 ||invest-page.ru^
+||invest-system-blog-dmitrii.blogspot.com^
 ||invest-trade.ltd^
 ||invest-trend.space^
 ||investarfinances.com^
@@ -9681,6 +9700,7 @@
 ||investpro20.com^
 ||investproai.fr^
 ||investprotrading.com^
+||investrate.ru^
 ||investsavearn.com^
 ||investscaribbean.com^
 ||investserch.fyi^
@@ -9799,6 +9819,7 @@
 ||itcs.trade^
 ||itenthusiasts.com^
 ||itg-futures.com^
+||ith-hash.cloud^
 ||itiasset.com^
 ||itrade.so^
 ||itradeinvestment.com^
@@ -10047,6 +10068,7 @@
 ||keencn.com^
 ||keenmeritor.org^
 ||keenwavecp.com^
+||keenworthensify.com^
 ||keepbit.com^
 ||keepcore.org^
 ||keepkeys.app^
@@ -10204,6 +10226,7 @@
 ||korbit.us^
 ||korbit01.com^
 ||korenixunion.com^
+||korivexa.top^
 ||kortexbit.com^
 ||korzentx.com^
 ||kosdexy.com^
@@ -10436,6 +10459,7 @@
 ||legacy-group.io^
 ||legacy-traffic.com^
 ||legacyapexcapital.com^
+||legacybuilderslc.com^
 ||legacycapitalfinanciallimitedcompany.com^
 ||legacyfundsmanager.com^
 ||legacyglobalasset.com^
@@ -10633,6 +10657,7 @@
 ||lodgiqtraffic.com^
 ||lofotenaliqua.info^
 ||loft.trade^
+||logicore.capital^
 ||logicprofitblock.com^
 ||logicprotrading.com^
 ||loginarmor.com^
@@ -11844,6 +11869,7 @@
 ||mytrexbic.com^
 ||mytrezor.help^
 ||myweu.com^
+||myworld.website^
 ||myxanetwork.org^
 ||n-139.cc^
 ||n-banking.com^
@@ -12465,6 +12491,7 @@
 ||nuabax.com^
 ||nubretiq.com^
 ||nucorstore.com^
+||nudetfx.live^
 ||nuefax.com^
 ||nuevawealth.co^
 ||nuevawealth.com^
@@ -12510,6 +12537,7 @@
 ||nycbagelsandwichshop.com^
 ||nykinvest.com^
 ||nyli.app^
+||nymhost.com^
 ||nyrofen.com^
 ||nyseholding.net^
 ||nyseholdings.uk^
@@ -13069,6 +13097,7 @@
 ||passionvest.com^
 ||passiv.finance^
 ||passiveplaydailypips.live^
+||pastebin.com^
 ||pathfander.com^
 ||pathselector.app^
 ||patobyte.com^
@@ -13091,6 +13120,7 @@
 ||paybiscapitals.com^
 ||paychs.com^
 ||paycoinsbee.com^
+||paycryptobil.com^
 ||payeecapital.pages.dev^
 ||payeer.com^
 ||paylinxtrades.com^
@@ -13630,6 +13660,7 @@
 ||primebridgevest.com^
 ||primebx.com^
 ||primecapital.vc^
+||primecapitalmarkets.org^
 ||primecapitrade.com^
 ||primecapvestropro.com^
 ||primecentral-enterprise.com^
@@ -14529,6 +14560,7 @@
 ||rhmarketing-se.com^
 ||rhombusmastermind.com^
 ||rhubarbsegh.live^
+||ri4fxcff.top^
 ||ria-exchange.top^
 ||riainterests.com^
 ||rialtotrade.com^
@@ -14557,6 +14589,7 @@
 ||rif-capital.com^
 ||riftroll.com^
 ||riftvol.com^
+||rigform.me^
 ||rihvox.com^
 ||rikflowbit.com^
 ||rimafalmstead-ia.com^
@@ -14679,6 +14712,7 @@
 ||rolixlegaltrades.com^
 ||roll-the-win.shop^
 ||rollaura.com^
+||rollbit-bet.com^
 ||rollchain.world^
 ||rollcoincasino.com^
 ||rollesy.com^
@@ -14729,6 +14763,7 @@
 ||royalaus.com^
 ||royalbasereturn.com^
 ||royalbet.top^
+||royalbridge.live^
 ||royalcaribbeantrades.com^
 ||royalcazi.com^
 ||royalcore.net^
@@ -15325,6 +15360,7 @@
 ||smartbit-boost.org^
 ||smartbitboost.io^
 ||smartbizzhub.com^
+||smartcoinoptions.site^
 ||smartcryptoplatform.com^
 ||smartcvest.com^
 ||smartdigitaltrade.live^
@@ -15852,6 +15888,7 @@
 ||stackxmaniac.com^
 ||stage1test.site^
 ||stahlixcore-ai.com^
+||stake-inc.me^
 ||stake-roll.com^
 ||stake.pet^
 ||stakedex.org^
@@ -16138,6 +16175,7 @@
 ||sugurtrades.com^
 ||suinvesto.com^
 ||suisseequity.com^
+||suite-trezzor.io^
 ||sumitoxinvestment.com^
 ||summit-capital.io^
 ||summit-edgeventures.com^
@@ -16651,6 +16689,7 @@
 ||thebrickfactorynet.com^
 ||thebusinessfinancecompanyltd.co.uk^
 ||thecaicommunity.com^
+||thecapitalgeode.net^
 ||thecatchcoin.com^
 ||thecdrise.com^
 ||thecelestialmind.com^
@@ -17362,6 +17401,7 @@
 ||trexora.net^
 ||trextradexchange.com^
 ||trezor-fundatek.com^
+||trezor-start.com^
 ||trezor.com.im^
 ||trezor.com.lc^
 ||trezor.rip^
@@ -18080,8 +18120,16 @@
 ||usdt-trc20-mixer.com^
 ||usdt.gg^
 ||usdt.ru^
+||usdt15jiaoyisuo.com.cn^
+||usdt17guanw.com.cn^
+||usdt21qianba.org.cn^
+||usdt24qianba.org.cn^
+||usdt26qianba.org.cn^
+||usdt2qianbaxiaza.org.cn^
 ||usdt2qianbguanfanxiaza.cn^
 ||usdt2thb.asia^
+||usdt3qianba.com^
+||usdt3qianba.com.cn^
 ||usdt3qianbaguawang.org.cn^
 ||usdt4mix.to^
 ||usdtaegg.com^
@@ -18091,7 +18139,10 @@
 ||usdtcredits.com^
 ||usdtcw.com^
 ||usdtdays.com^
+||usdtflashsoftware.info^
+||usdtflashsoftware.life^
 ||usdtflow.app^
+||usdtgww.org.cn^
 ||usdtstakepro.com^
 ||usdtzenmexiazai.com.cn^
 ||usdwagmi.com^
@@ -18420,6 +18471,7 @@
 ||veritelfx.com^
 ||veritycopyoption.com^
 ||verogreatnest.com^
+||verowave.online^
 ||versamind.io^
 ||versoinvestments.com^
 ||versus.trade^
@@ -18730,6 +18782,7 @@
 ||vuafux.com^
 ||vuagax.com^
 ||vubomex.com^
+||vuevax.com^
 ||vuevertex.com^
 ||vulemex.top^
 ||vultdexbase.top^
@@ -19558,6 +19611,7 @@
 ||yellok.com^
 ||yellopost.io^
 ||yellowboxmarkets.com^
+||yellowcard.site^
 ||yellowcoin.pro^
 ||yellowexchangecenter.org^
 ||yelloweye.in^
