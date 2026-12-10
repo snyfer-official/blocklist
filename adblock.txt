@@ -2,8 +2,8 @@
 ! Snyfer Blocklist
 ! Copyright 2026 Snyfer — https://snyfer.com
 ! License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-! Source updated: 2026-12-09T03:13:14.942Z
-! Domains: 19970
+! Source updated: 2026-12-10T03:13:15.651Z
+! Domains: 20005
 ! https://github.com/snyfer-official/blocklist
 ! Expires: 1 day
 ||0-trace.cc^
@@ -17,6 +17,7 @@
 ||100crorescompany.com^
 ||100eyescryptoscanners.org^
 ||102pty.ltd^
+||10t1.com^
 ||10xtrade.net^
 ||11asset-ltd.com^
 ||11vba.com^
@@ -44,6 +45,7 @@
 ||20thcenturystudiouvip.com^
 ||21.co^
 ||2139exchange.online^
+||213h5tz0221.cc^
 ||21cocex.com^
 ||21cofin.com^
 ||21sharesmarket.com^
@@ -191,6 +193,8 @@
 ||a2zprofits.com^
 ||a3lab.io^
 ||a46ztoken.com^
+||a7trust.com^
+||a7trust.eu^
 ||aa9090.net^
 ||aaarating.cc^
 ||aaeex.cc^
@@ -2073,6 +2077,7 @@
 ||best-trade.app^
 ||bestbondrates.co.uk^
 ||bestbull.pro^
+||bestcrypto-casino.co.uk^
 ||bestexc.digital^
 ||bestforexmarkets.com^
 ||bestminers.pro^
@@ -2388,6 +2393,7 @@
 ||bitcoinorgvn.com^
 ||bitcoinpia.com^
 ||bitcoinstuk.com^
+||bitcoinswiftmining.com^
 ||bitcointix.com^
 ||bitcointraderai.com^
 ||bitcolive.com^
@@ -2496,6 +2502,7 @@
 ||bitgetprohelp.com^
 ||bitgik.com^
 ||bitglobal.ltd^
+||bitgoldaitrades.com^
 ||bitgonzoltd.com^
 ||bitgramo.com^
 ||bitgreud.com^
@@ -2748,6 +2755,7 @@
 ||bitychain.com^
 ||bityledger.com^
 ||bitzay.com^
+||bitzbx.com^
 ||bitzep.com^
 ||bitzeta.com^
 ||bitznm.com^
@@ -3572,6 +3580,7 @@
 ||capitalfundstd.com^
 ||capitalgblobe.com^
 ||capitalgeneration.cc^
+||capitalgloballimited.com^
 ||capitalgrandinvestment.com^
 ||capitalgroup.com^
 ||capitalgrouptrades.com^
@@ -3701,6 +3710,7 @@
 ||cashy-online-crypto-casino.com^
 ||casinixnx.org^
 ||casino-bet.live^
+||casino-cheri-fr.fr^
 ||casino-fest.pro^
 ||casino-golden.live^
 ||casino-musk.com^
@@ -5584,6 +5594,7 @@
 ||domexglobal.com^
 ||dominanrise.com^
 ||dominanrise.org^
+||dominanzori.com^
 ||dominexwin.com^
 ||dominion-profitx.com^
 ||dominioncalyxon.com^
@@ -6182,6 +6193,7 @@
 ||empireversecapital.co^
 ||emporiumassets.space^
 ||empower-synergy.com^
+||empowerciti.com^
 ||empowerpersfin.com^
 ||emunight.com^
 ||emvios.net^
@@ -6276,6 +6288,7 @@
 ||equittrade.com^
 ||equity-stocks.com^
 ||equitycapitalmarket.co^
+||equitycapitalmarket.live^
 ||equitycapitalspartner.com^
 ||equityedgeai.com^
 ||equityedgeassets.com^
@@ -7776,6 +7789,7 @@
 ||gannmarkets.com^
 ||gaohax.com^
 ||gaopex.com^
+||gaotox.com^
 ||gardanbit.com^
 ||gardcapitals.net^
 ||garlpy.com^
@@ -7852,6 +7866,7 @@
 ||gemminingpro.com^
 ||gemonex.com^
 ||gemoxes.com^
+||gemspins.net^
 ||gemspo.com^
 ||gemwex.com^
 ||gemxcapital.com^
@@ -10366,6 +10381,7 @@
 ||laburberhemah-my.com^
 ||laedfordkey.com^
 ||lafcb.com^
+||lafontaine.finance^
 ||lagan-bondspire.com^
 ||lagaretta.com^
 ||lagiotex.co^
@@ -10900,6 +10916,7 @@
 ||lxcapitalassets.org^
 ||lxfx.com^
 ||lxlwyn.top^
+||lxtgroup.me^
 ||lyconstructionuk.org^
 ||lycorevip.com^
 ||lyfelete.com^
@@ -13539,6 +13556,7 @@
 ||potatofries.pro^
 ||potawin.com^
 ||potionalpha.com^
+||potrussh.com^
 ||potsnatch.com^
 ||poubux.com^
 ||poucex.com^
@@ -13883,6 +13901,7 @@
 ||prospect-club.com^
 ||prospectiveelevon.com^
 ||prosperagroup.se^
+||prosperconseil.app^
 ||prosperioinvestment.org^
 ||prostore-protechno.ru^
 ||proswiftlimited.com^
@@ -14267,6 +14286,7 @@
 ||raigx.com^
 ||rain-bet.mobi^
 ||rainbetplayno.com^
+||rainbets-canada.ca^
 ||rainbit.co^
 ||rainbowtsae.com^
 ||rainbreakout.com^
@@ -14425,6 +14445,8 @@
 ||redxtecp.com^
 ||reedcoin.com^
 ||reeddoz.com^
+||reellyrix.com^
+||reelveo.org^
 ||reevetelssshares.com^
 ||reffinessltd.com^
 ||reflex-minepro.org^
@@ -15141,6 +15163,7 @@
 ||sevenapexcapital.com^
 ||sevenbank.pt^
 ||sevenseas.exchange^
+||severwin.com^
 ||sewou79.com^
 ||sexwax.bet^
 ||sfarbitrevosweden.com^
@@ -15508,6 +15531,7 @@
 ||solmining.com^
 ||solomon-investments.ch^
 ||solonadotcoin.com^
+||solonlinecasino.com^
 ||solracash.com^
 ||solralux.com^
 ||solrarush.com^
@@ -15648,6 +15672,7 @@
 ||spinix-play.live^
 ||spinlax.com^
 ||spinoo.win^
+||spinquelx.com^
 ||spinstorm.life^
 ||spintrex.top^
 ||spintrex.world^
@@ -15891,6 +15916,7 @@
 ||stake-inc.me^
 ||stake-roll.com^
 ||stake.pet^
+||stakebetsindia.click^
 ||stakedex.org^
 ||stakedexk.com^
 ||stakeflow.org^
@@ -16420,6 +16446,7 @@
 ||synmark.online^
 ||synprimex.cc^
 ||syntethix-capital.com^
+||syntexai.org^
 ||synthalora-ai.fr^
 ||synthalora.com^
 ||synthetic-growths.com^
@@ -16465,6 +16492,7 @@
 ||tangerineai.click^
 ||tangerineai.top^
 ||tantrumcapital.com^
+||taogux.com^
 ||taotrade.com^
 ||tapbitx.com^
 ||tapcart-uk.org^
@@ -16581,6 +16609,7 @@
 ||terbaik-trade.com^
 ||terexcoin.com^
 ||terogex.com^
+||terra-livret.com^
 ||terrabridgge.org^
 ||terravaultgroup.com^
 ||terraxvip.com^
@@ -17523,6 +17552,7 @@
 ||trustgoldinvstplatform.org^
 ||trusthedgemarket.live^
 ||trusti-exc.com^
+||trustidsts.com^
 ||trustinvestbroker.live^
 ||trustis-ag.com^
 ||trustkeyz.com^
@@ -18078,6 +18108,7 @@
 ||upgamb.cc^
 ||uphold.top^
 ||uponmost.ink^
+||upperspin.me^
 ||upscale.trade^
 ||upt9ai.top^
 ||uptichubzone.com^
@@ -18143,6 +18174,7 @@
 ||usdtflashsoftware.life^
 ||usdtflow.app^
 ||usdtgww.org.cn^
+||usdtrewards.online^
 ||usdtstakepro.com^
 ||usdtzenmexiazai.com.cn^
 ||usdwagmi.com^
@@ -18542,6 +18574,7 @@
 ||vetipay.net^
 ||vetipays.com^
 ||vetirex.com^
+||veusux.com^
 ||vevrecapital.net^
 ||vex-group.pro^
 ||vexainvestment.com^
@@ -19163,6 +19196,7 @@
 ||winningpips.com^
 ||winnoty.com^
 ||winnsi.com^
+||winportal.me^
 ||winseterra.com^
 ||winstonpierce.com^
 ||wintechgloballtd.com^
@@ -19439,6 +19473,7 @@
 ||xirosholdings.com^
 ||xixochain-official.com^
 ||xleofx.com^
+||xlootero.com^
 ||xlospe.com^
 ||xmagex.com^
 ||xmain.group^
