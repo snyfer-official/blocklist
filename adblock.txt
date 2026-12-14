@@ -2,8 +2,8 @@
 ! Snyfer Blocklist
 ! Copyright 2026 Snyfer — https://snyfer.com
 ! License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-! Source updated: 2026-12-13T03:13:17.354Z
-! Domains: 20209
+! Source updated: 2026-12-14T03:13:16.483Z
+! Domains: 20219
 ! https://github.com/snyfer-official/blocklist
 ! Expires: 1 day
 ||0-trace.cc^
@@ -2001,6 +2001,7 @@
 ||beastgamb.com^
 ||beastgambling.cc^
 ||beastok.one^
+||beastox.one^
 ||beastquests.com^
 ||beasttrials.com^
 ||beastwon.com^
@@ -2387,6 +2388,7 @@
 ||bitchangepro.com^
 ||bitcitechnology.com^
 ||bitclaim.net^
+||bitcloudvps.com^
 ||bitcloven.com^
 ||bitclover.io^
 ||bitcocapitalpro.com^
@@ -7521,6 +7523,7 @@
 ||foundryusaminer.com^
 ||fourcas.com^
 ||fourgventures.com^
+||foutax.com^
 ||fouvex.com^
 ||fouzux.com^
 ||fowatu.com^
@@ -14610,6 +14613,7 @@
 ||regentmarkets.live^
 ||regentrocksignals.pro^
 ||register-account-trade.com^
+||regory.today^
 ||rehodex.com^
 ||reidax.com^
 ||reinefondange.com^
@@ -14680,6 +14684,7 @@
 ||returnprofit247.org^
 ||returnwavesintl.com^
 ||retyka.com^
+||reucax.com^
 ||reunions-byte.com^
 ||reunionssgold.xyz^
 ||reuss-ag.com^
@@ -16172,6 +16177,7 @@
 ||stavelux.net^
 ||staxiafx.com^
 ||staxprimemarkets.com^
+||staxup777.com^
 ||staytripy.com^
 ||stcbcoin.com^
 ||stckmrktngteq.com^
@@ -16437,6 +16443,7 @@
 ||surgebotpro.com^
 ||surgemarketpro.com^
 ||surgexrp.com^
+||surveyforall.surf^
 ||susawin.com^
 ||sushiotc.com^
 ||sustanablegrowth.pro^
@@ -16689,6 +16696,7 @@
 ||taurus-totc.com^
 ||taurusacquisition.com^
 ||taurusone.com^
+||tausex.com^
 ||tavdun.com^
 ||tavexat.com^
 ||tavexl.com^
@@ -17179,6 +17187,7 @@
 ||tosowin.com^
 ||total-profits.com^
 ||totalsparklesquad.cc^
+||totaltidex.com^
 ||tovarglobal.com^
 ||tovdex.com^
 ||tovicoin.com^
@@ -18554,6 +18563,7 @@
 ||vczzsetit.com^
 ||vdk-belfast.com^
 ||ve8lm2ora.com^
+||veadax.com^
 ||veag.bet^
 ||vebit.io^
 ||vebson.com^

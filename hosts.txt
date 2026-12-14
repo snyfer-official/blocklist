@@ -1,8 +1,8 @@
 # Snyfer Blocklist
 # Copyright 2026 Snyfer — https://snyfer.com
 # License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-# Source updated: 2026-12-13T03:13:17.354Z
-# Domains: 20209
+# Source updated: 2026-12-14T03:13:16.483Z
+# Domains: 20219
 # https://github.com/snyfer-official/blocklist
 0.0.0.0 0-trace.cc
 0.0.0.0 0260solutionsllc.com
@@ -1999,6 +1999,7 @@
 0.0.0.0 beastgamb.com
 0.0.0.0 beastgambling.cc
 0.0.0.0 beastok.one
+0.0.0.0 beastox.one
 0.0.0.0 beastquests.com
 0.0.0.0 beasttrials.com
 0.0.0.0 beastwon.com
@@ -2385,6 +2386,7 @@
 0.0.0.0 bitchangepro.com
 0.0.0.0 bitcitechnology.com
 0.0.0.0 bitclaim.net
+0.0.0.0 bitcloudvps.com
 0.0.0.0 bitcloven.com
 0.0.0.0 bitclover.io
 0.0.0.0 bitcocapitalpro.com
@@ -7519,6 +7521,7 @@
 0.0.0.0 foundryusaminer.com
 0.0.0.0 fourcas.com
 0.0.0.0 fourgventures.com
+0.0.0.0 foutax.com
 0.0.0.0 fouvex.com
 0.0.0.0 fouzux.com
 0.0.0.0 fowatu.com
@@ -14608,6 +14611,7 @@
 0.0.0.0 regentmarkets.live
 0.0.0.0 regentrocksignals.pro
 0.0.0.0 register-account-trade.com
+0.0.0.0 regory.today
 0.0.0.0 rehodex.com
 0.0.0.0 reidax.com
 0.0.0.0 reinefondange.com
@@ -14678,6 +14682,7 @@
 0.0.0.0 returnprofit247.org
 0.0.0.0 returnwavesintl.com
 0.0.0.0 retyka.com
+0.0.0.0 reucax.com
 0.0.0.0 reunions-byte.com
 0.0.0.0 reunionssgold.xyz
 0.0.0.0 reuss-ag.com
@@ -16170,6 +16175,7 @@
 0.0.0.0 stavelux.net
 0.0.0.0 staxiafx.com
 0.0.0.0 staxprimemarkets.com
+0.0.0.0 staxup777.com
 0.0.0.0 staytripy.com
 0.0.0.0 stcbcoin.com
 0.0.0.0 stckmrktngteq.com
@@ -16435,6 +16441,7 @@
 0.0.0.0 surgebotpro.com
 0.0.0.0 surgemarketpro.com
 0.0.0.0 surgexrp.com
+0.0.0.0 surveyforall.surf
 0.0.0.0 susawin.com
 0.0.0.0 sushiotc.com
 0.0.0.0 sustanablegrowth.pro
@@ -16687,6 +16694,7 @@
 0.0.0.0 taurus-totc.com
 0.0.0.0 taurusacquisition.com
 0.0.0.0 taurusone.com
+0.0.0.0 tausex.com
 0.0.0.0 tavdun.com
 0.0.0.0 tavexat.com
 0.0.0.0 tavexl.com
@@ -17177,6 +17185,7 @@
 0.0.0.0 tosowin.com
 0.0.0.0 total-profits.com
 0.0.0.0 totalsparklesquad.cc
+0.0.0.0 totaltidex.com
 0.0.0.0 tovarglobal.com
 0.0.0.0 tovdex.com
 0.0.0.0 tovicoin.com
@@ -18552,6 +18561,7 @@
 0.0.0.0 vczzsetit.com
 0.0.0.0 vdk-belfast.com
 0.0.0.0 ve8lm2ora.com
+0.0.0.0 veadax.com
 0.0.0.0 veag.bet
 0.0.0.0 vebit.io
 0.0.0.0 vebson.com
