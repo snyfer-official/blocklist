@@ -2,8 +2,8 @@
 ! Snyfer Blocklist
 ! Copyright 2026 Snyfer — https://snyfer.com
 ! License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-! Source updated: 2026-12-14T03:13:16.483Z
-! Domains: 20219
+! Source updated: 2026-12-15T03:13:18.154Z
+! Domains: 20246
 ! https://github.com/snyfer-official/blocklist
 ! Expires: 1 day
 ||0-trace.cc^
@@ -1703,6 +1703,7 @@
 ||autu.global^
 ||autubackend.com^
 ||autumnxtrades.com^
+||auxano.pro^
 ||auxiliarypluz.com^
 ||auxillarytradesiq.com^
 ||auxrex.com^
@@ -2559,6 +2560,7 @@
 ||bitjex.net^
 ||bitkelttrade.com^
 ||bitkey.icu^
+||bitkuo.com^
 ||bitlabe.com^
 ||bitlango.com^
 ||bitlencex.com^
@@ -3045,6 +3047,7 @@
 ||boannultds.com^
 ||bobolax.com^
 ||bocaveins.net^
+||boewex.com^
 ||boexbtc.com^
 ||boexcoin.com^
 ||boexex.com^
@@ -3316,6 +3319,7 @@
 ||buckvest.trade^
 ||budextrade.com^
 ||budimex-iq.com^
+||buekax.com^
 ||buekl83.com^
 ||buemux.com^
 ||buffswap.io^
@@ -4479,6 +4483,7 @@
 ||comgestfx.com^
 ||comgestrade.com^
 ||commandluxerix.com^
+||commercegrouplimited.com^
 ||commercepunditdata.com^
 ||commodityhero.com^
 ||commutatio.ai^
@@ -5225,6 +5230,7 @@
 ||decimalchains.net^
 ||decimaltrades.com^
 ||decktradepro.net^
+||dedijet.com^
 ||deep-reserveholm.com^
 ||deep33b.com^
 ||deepearmining.com^
@@ -6793,6 +6799,7 @@
 ||fantomfinanceltd.com^
 ||faodox.com^
 ||faokox.com^
+||faonox.com^
 ||faorax.com^
 ||faowox.com^
 ||faralloncapitalgroup.investments^
@@ -8006,6 +8013,7 @@
 ||gerawin.com^
 ||gerolax.com^
 ||gerotex.com^
+||gerovex.com^
 ||gerspin.com^
 ||geseratrades.com^
 ||gesowin77.pro^
@@ -8853,6 +8861,7 @@
 ||gxglobalearnings.com^
 ||gxglobalmining.com^
 ||gxk.cc^
+||gxlpd5we.xyz^
 ||gxmcoin.com^
 ||gxmcoinbm.com^
 ||gxmcoinhbq.com^
@@ -9241,6 +9250,7 @@
 ||hopegex.com^
 ||hopegroupe.com^
 ||hoprbike1.com^
+||hopusdt.xyz^
 ||horaspace.pro^
 ||horee-group.com^
 ||horfex.com^
@@ -9653,6 +9663,7 @@
 ||inscryptcapital.com^
 ||insidewatchinvestigativesolutions.com^
 ||insipix.com^
+||insipix.net^
 ||instaforex.com^
 ||instamarkets.io^
 ||instant91daypro-ai.com^
@@ -10362,6 +10373,7 @@
 ||kotewex.com^
 ||kotis-solution.com^
 ||kotnex.com^
+||kouwux.com^
 ||kovadex.com^
 ||kovetrade.com^
 ||kowatu.com^
@@ -10515,6 +10527,7 @@
 ||lamowin.com^
 ||landix.group^
 ||lanecapitalimited.com^
+||langstonwealth.com^
 ||lannapedia.online^
 ||lanocard.com^
 ||lanorex.com^
@@ -12234,6 +12247,7 @@
 ||newworldxms.com^
 ||newy-se.exchange^
 ||newyorkdepositary.com^
+||nex-coinwallet.com^
 ||nex-diverse.com^
 ||nex-investment.com^
 ||nexa-trader.com^
@@ -12639,6 +12653,7 @@
 ||nticbonline.com^
 ||ntwmarkets.com^
 ||nuabax.com^
+||nuazox.com^
 ||nubretiq.com^
 ||nucorstore.com^
 ||nudetfx.live^
@@ -15000,6 +15015,7 @@
 ||runquilly.com^
 ||runquily.com^
 ||runwago.com^
+||ruovax.com^
 ||rupicore.com^
 ||rupicore.net^
 ||rusewin.com^
@@ -15014,7 +15030,9 @@
 ||rvardun.top^
 ||rvlt24.com^
 ||rvpglobal.com^
+||rwafinpro.com^
 ||rwanexus.io^
+||rwanftcards.com^
 ||rwanftfi.com^
 ||rxminer.com^
 ||rxoworld.org^
@@ -16768,6 +16786,7 @@
 ||tencentprimex.com^
 ||tendertrader.com^
 ||tenetoption.com^
+||tenkort.com^
 ||tenorcrest.com^
 ||tensocoin.com^
 ||tensorhive.io^
@@ -16853,11 +16872,13 @@
 ||tethermax.io^
 ||tethermine.online^
 ||tetherrebate.com^
+||tetherroute.com^
 ||tetherrush.app^
 ||tetherwallet.to^
 ||tetreum.com^
 ||tetreumtoken.com^
 ||tetronpro.com^
+||teuvax.com^
 ||teuzux.com^
 ||tex-max.top^
 ||texavaulits.org^
@@ -17836,6 +17857,7 @@
 ||tunelax.com^
 ||tuniex-digitals.com^
 ||tunorex.com^
+||tuodex.com^
 ||tuoparix.com^
 ||tuorox.com^
 ||turbomap.online^
@@ -18361,8 +18383,10 @@
 ||usdtdays.com^
 ||usdtflashsoftware.info^
 ||usdtflashsoftware.life^
+||usdtflashsystem.com^
 ||usdtflow.app^
 ||usdtgww.org.cn^
+||usdtqianbaoapp.lol^
 ||usdtrewards.online^
 ||usdtstakepro.com^
 ||usdtzenmexiazai.com.cn^
@@ -18507,6 +18531,7 @@
 ||vantrextrades.com^
 ||vanweertllp.com^
 ||vaokox.com^
+||vaorux.com^
 ||vardora-partners.com^
 ||variantincorporated.com^
 ||varioninvestmentgroup.com^
@@ -19202,6 +19227,7 @@
 ||weareauvrax.com^
 ||weareshop.cc^
 ||weatherlypeakinv.com^
+||weazex.com^
 ||web-api.pro^
 ||web-api.vip^
 ||web-bitglobe.com^
@@ -19512,6 +19538,7 @@
 ||wu1s.com^
 ||wuahax.com^
 ||wuahax.win^
+||wuapax.com^
 ||wuapux.com^
 ||wucrex.com^
 ||wuekex.com^

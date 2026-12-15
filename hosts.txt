@@ -1,8 +1,8 @@
 # Snyfer Blocklist
 # Copyright 2026 Snyfer — https://snyfer.com
 # License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-# Source updated: 2026-12-14T03:13:16.483Z
-# Domains: 20219
+# Source updated: 2026-12-15T03:13:18.154Z
+# Domains: 20246
 # https://github.com/snyfer-official/blocklist
 0.0.0.0 0-trace.cc
 0.0.0.0 0260solutionsllc.com
@@ -1701,6 +1701,7 @@
 0.0.0.0 autu.global
 0.0.0.0 autubackend.com
 0.0.0.0 autumnxtrades.com
+0.0.0.0 auxano.pro
 0.0.0.0 auxiliarypluz.com
 0.0.0.0 auxillarytradesiq.com
 0.0.0.0 auxrex.com
@@ -2557,6 +2558,7 @@
 0.0.0.0 bitjex.net
 0.0.0.0 bitkelttrade.com
 0.0.0.0 bitkey.icu
+0.0.0.0 bitkuo.com
 0.0.0.0 bitlabe.com
 0.0.0.0 bitlango.com
 0.0.0.0 bitlencex.com
@@ -3043,6 +3045,7 @@
 0.0.0.0 boannultds.com
 0.0.0.0 bobolax.com
 0.0.0.0 bocaveins.net
+0.0.0.0 boewex.com
 0.0.0.0 boexbtc.com
 0.0.0.0 boexcoin.com
 0.0.0.0 boexex.com
@@ -3314,6 +3317,7 @@
 0.0.0.0 buckvest.trade
 0.0.0.0 budextrade.com
 0.0.0.0 budimex-iq.com
+0.0.0.0 buekax.com
 0.0.0.0 buekl83.com
 0.0.0.0 buemux.com
 0.0.0.0 buffswap.io
@@ -4477,6 +4481,7 @@
 0.0.0.0 comgestfx.com
 0.0.0.0 comgestrade.com
 0.0.0.0 commandluxerix.com
+0.0.0.0 commercegrouplimited.com
 0.0.0.0 commercepunditdata.com
 0.0.0.0 commodityhero.com
 0.0.0.0 commutatio.ai
@@ -5223,6 +5228,7 @@
 0.0.0.0 decimalchains.net
 0.0.0.0 decimaltrades.com
 0.0.0.0 decktradepro.net
+0.0.0.0 dedijet.com
 0.0.0.0 deep-reserveholm.com
 0.0.0.0 deep33b.com
 0.0.0.0 deepearmining.com
@@ -6791,6 +6797,7 @@
 0.0.0.0 fantomfinanceltd.com
 0.0.0.0 faodox.com
 0.0.0.0 faokox.com
+0.0.0.0 faonox.com
 0.0.0.0 faorax.com
 0.0.0.0 faowox.com
 0.0.0.0 faralloncapitalgroup.investments
@@ -8004,6 +8011,7 @@
 0.0.0.0 gerawin.com
 0.0.0.0 gerolax.com
 0.0.0.0 gerotex.com
+0.0.0.0 gerovex.com
 0.0.0.0 gerspin.com
 0.0.0.0 geseratrades.com
 0.0.0.0 gesowin77.pro
@@ -8851,6 +8859,7 @@
 0.0.0.0 gxglobalearnings.com
 0.0.0.0 gxglobalmining.com
 0.0.0.0 gxk.cc
+0.0.0.0 gxlpd5we.xyz
 0.0.0.0 gxmcoin.com
 0.0.0.0 gxmcoinbm.com
 0.0.0.0 gxmcoinhbq.com
@@ -9239,6 +9248,7 @@
 0.0.0.0 hopegex.com
 0.0.0.0 hopegroupe.com
 0.0.0.0 hoprbike1.com
+0.0.0.0 hopusdt.xyz
 0.0.0.0 horaspace.pro
 0.0.0.0 horee-group.com
 0.0.0.0 horfex.com
@@ -9651,6 +9661,7 @@
 0.0.0.0 inscryptcapital.com
 0.0.0.0 insidewatchinvestigativesolutions.com
 0.0.0.0 insipix.com
+0.0.0.0 insipix.net
 0.0.0.0 instaforex.com
 0.0.0.0 instamarkets.io
 0.0.0.0 instant91daypro-ai.com
@@ -10360,6 +10371,7 @@
 0.0.0.0 kotewex.com
 0.0.0.0 kotis-solution.com
 0.0.0.0 kotnex.com
+0.0.0.0 kouwux.com
 0.0.0.0 kovadex.com
 0.0.0.0 kovetrade.com
 0.0.0.0 kowatu.com
@@ -10513,6 +10525,7 @@
 0.0.0.0 lamowin.com
 0.0.0.0 landix.group
 0.0.0.0 lanecapitalimited.com
+0.0.0.0 langstonwealth.com
 0.0.0.0 lannapedia.online
 0.0.0.0 lanocard.com
 0.0.0.0 lanorex.com
@@ -12232,6 +12245,7 @@
 0.0.0.0 newworldxms.com
 0.0.0.0 newy-se.exchange
 0.0.0.0 newyorkdepositary.com
+0.0.0.0 nex-coinwallet.com
 0.0.0.0 nex-diverse.com
 0.0.0.0 nex-investment.com
 0.0.0.0 nexa-trader.com
@@ -12637,6 +12651,7 @@
 0.0.0.0 nticbonline.com
 0.0.0.0 ntwmarkets.com
 0.0.0.0 nuabax.com
+0.0.0.0 nuazox.com
 0.0.0.0 nubretiq.com
 0.0.0.0 nucorstore.com
 0.0.0.0 nudetfx.live
@@ -14998,6 +15013,7 @@
 0.0.0.0 runquilly.com
 0.0.0.0 runquily.com
 0.0.0.0 runwago.com
+0.0.0.0 ruovax.com
 0.0.0.0 rupicore.com
 0.0.0.0 rupicore.net
 0.0.0.0 rusewin.com
@@ -15012,7 +15028,9 @@
 0.0.0.0 rvardun.top
 0.0.0.0 rvlt24.com
 0.0.0.0 rvpglobal.com
+0.0.0.0 rwafinpro.com
 0.0.0.0 rwanexus.io
+0.0.0.0 rwanftcards.com
 0.0.0.0 rwanftfi.com
 0.0.0.0 rxminer.com
 0.0.0.0 rxoworld.org
@@ -16766,6 +16784,7 @@
 0.0.0.0 tencentprimex.com
 0.0.0.0 tendertrader.com
 0.0.0.0 tenetoption.com
+0.0.0.0 tenkort.com
 0.0.0.0 tenorcrest.com
 0.0.0.0 tensocoin.com
 0.0.0.0 tensorhive.io
@@ -16851,11 +16870,13 @@
 0.0.0.0 tethermax.io
 0.0.0.0 tethermine.online
 0.0.0.0 tetherrebate.com
+0.0.0.0 tetherroute.com
 0.0.0.0 tetherrush.app
 0.0.0.0 tetherwallet.to
 0.0.0.0 tetreum.com
 0.0.0.0 tetreumtoken.com
 0.0.0.0 tetronpro.com
+0.0.0.0 teuvax.com
 0.0.0.0 teuzux.com
 0.0.0.0 tex-max.top
 0.0.0.0 texavaulits.org
@@ -17834,6 +17855,7 @@
 0.0.0.0 tunelax.com
 0.0.0.0 tuniex-digitals.com
 0.0.0.0 tunorex.com
+0.0.0.0 tuodex.com
 0.0.0.0 tuoparix.com
 0.0.0.0 tuorox.com
 0.0.0.0 turbomap.online
@@ -18359,8 +18381,10 @@
 0.0.0.0 usdtdays.com
 0.0.0.0 usdtflashsoftware.info
 0.0.0.0 usdtflashsoftware.life
+0.0.0.0 usdtflashsystem.com
 0.0.0.0 usdtflow.app
 0.0.0.0 usdtgww.org.cn
+0.0.0.0 usdtqianbaoapp.lol
 0.0.0.0 usdtrewards.online
 0.0.0.0 usdtstakepro.com
 0.0.0.0 usdtzenmexiazai.com.cn
@@ -18505,6 +18529,7 @@
 0.0.0.0 vantrextrades.com
 0.0.0.0 vanweertllp.com
 0.0.0.0 vaokox.com
+0.0.0.0 vaorux.com
 0.0.0.0 vardora-partners.com
 0.0.0.0 variantincorporated.com
 0.0.0.0 varioninvestmentgroup.com
@@ -19200,6 +19225,7 @@
 0.0.0.0 weareauvrax.com
 0.0.0.0 weareshop.cc
 0.0.0.0 weatherlypeakinv.com
+0.0.0.0 weazex.com
 0.0.0.0 web-api.pro
 0.0.0.0 web-api.vip
 0.0.0.0 web-bitglobe.com
@@ -19510,6 +19536,7 @@
 0.0.0.0 wu1s.com
 0.0.0.0 wuahax.com
 0.0.0.0 wuahax.win
+0.0.0.0 wuapax.com
 0.0.0.0 wuapux.com
 0.0.0.0 wucrex.com
 0.0.0.0 wuekex.com
