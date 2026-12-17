@@ -2,8 +2,8 @@
 ! Snyfer Blocklist
 ! Copyright 2026 Snyfer — https://snyfer.com
 ! License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-! Source updated: 2026-12-16T03:13:16.708Z
-! Domains: 20304
+! Source updated: 2026-12-17T03:13:16.774Z
+! Domains: 20339
 ! https://github.com/snyfer-official/blocklist
 ! Expires: 1 day
 ||0-trace.cc^
@@ -460,6 +460,7 @@
 ||agrofinance-autoearning.cloud^
 ||agrolive.org^
 ||agrowealthbuilder.com^
+||agroxxchange.live^
 ||agrri-citi.com^
 ||agtefondvik.net^
 ||aguero-casino.com^
@@ -643,12 +644,14 @@
 ||alephsignaltrade.live^
 ||aleraxmarkets.com^
 ||alexandben.com^
+||alexberg.gold^
 ||alexia-capital.com^
 ||alexoaisweden.com^
 ||alfa-aesar.fr^
 ||alfavalor.world^
 ||alfelix.com^
 ||alfxgroup.xyz^
+||alfxint-kw.site^
 ||algebrisag.com^
 ||algebriscapital.com^
 ||algo-bi.net^
@@ -947,6 +950,7 @@
 ||ameryssa.com^
 ||ametrixv182-ai.com^
 ||amexcapital.org^
+||amexio.online^
 ||amfpresidente.fr^
 ||amgam-pte.com^
 ||amgtk.com^
@@ -1438,6 +1442,7 @@
 ||assetsfuturezenith.com^
 ||assetsgain.com^
 ||assetshield-elevation.com^
+||assetsmantis.org^
 ||assetsnavigator.com^
 ||assetspulse.app^
 ||assetstb.org^
@@ -2258,6 +2263,7 @@
 ||binarycent.app^
 ||binaryinvestmentplatform.org^
 ||binarylogicoptions.com^
+||binarymusk.investments^
 ||binaryoptionspace.com^
 ||binaryoptiontrade.pro^
 ||binaryprime.online^
@@ -2329,6 +2335,7 @@
 ||biscreditgroup.com^
 ||bisglobals.com^
 ||bishuaidq.com^
+||bismel1.com^
 ||bisoswap.io^
 ||bissecurit24.cz^
 ||bistradonosarna.com^
@@ -2506,6 +2513,7 @@
 ||bitfinexxx08k.com^
 ||bitfinix-pro.com^
 ||bitfirms.live^
+||bitfiscaledge.live^
 ||bitfiz.com^
 ||bitflex.su^
 ||bitflome.com^
@@ -4562,6 +4570,7 @@
 ||corebloomcapital.live^
 ||corebridgemarket.com^
 ||corecrestcopytrading.com^
+||coredigitalmarkettrade.com^
 ||coreglobalminers.xyz^
 ||coreinvests.eu^
 ||coremainsite.com^
@@ -4665,6 +4674,7 @@
 ||cpttrading.net^
 ||cpttradingex.vip^
 ||cptynkj.com^
+||cpvv.ru^
 ||cqhuaan.com^
 ||craddle-bezaar.com^
 ||cradton.net^
@@ -5094,6 +5104,7 @@
 ||cyberxtrade.com^
 ||cygnetwestag.com^
 ||cygnetwestag.org^
+||cygox.com^
 ||cyibank.com^
 ||cykj.info^
 ||cypdouble.live^
@@ -5750,6 +5761,7 @@
 ||dreemfx.com^
 ||drefxvip.com^
 ||dresswisdom.com^
+||drexeldev.com^
 ||drexionisconsulting.com^
 ||drg-t.com^
 ||driftmeadowzp.pro^
@@ -7166,6 +7178,7 @@
 ||finquickly.com^
 ||finrafx.com^
 ||finrageneric.com^
+||finrageneric.online^
 ||finrateam.com^
 ||finsafe.uk^
 ||finsaitrade.com^
@@ -7298,6 +7311,7 @@
 ||flagshiplimited.com^
 ||flagstonesavings.com^
 ||flagstoneukportal.com^
+||flandbec.com^
 ||flandenzo-it.org^
 ||flandenzo.com^
 ||flandenzoia.com^
@@ -9795,6 +9809,7 @@
 ||invest-ehub.com^
 ||invest-loan.com^
 ||invest-page.ru^
+||invest-prime.io^
 ||invest-system-blog-dmitrii.blogspot.com^
 ||invest-trade.ltd^
 ||invest-trend.space^
@@ -9854,6 +9869,7 @@
 ||investpilot.vip^
 ||investpro20.com^
 ||investproai.fr^
+||investprodig.com^
 ||investprotrading.com^
 ||investrate.ru^
 ||investsavearn.com^
@@ -9917,6 +9933,7 @@
 ||iqtrademarket.com^
 ||iquantumflux.com^
 ||irichbot.io^
+||irichoia.com^
 ||irisefund.com^
 ||irisenergy-limited.net^
 ||irisfrench.com^
@@ -9968,6 +9985,7 @@
 ||ispot.cc^
 ||isptraders.com^
 ||istardust.io^
+||isthmusdomains.com^
 ||istocktrade.org^
 ||italiacriptomarket.live^
 ||italinsightpro.top^
@@ -10409,6 +10427,7 @@
 ||koyewin.com^
 ||koyndex.com^
 ||koynex.com^
+||kpk-cpvv.ru^
 ||kpkg-s.ru^
 ||kr-akentrade.com^
 ||kra-kentrade.com^
@@ -11252,6 +11271,7 @@
 ||marketsguru.live^
 ||marketshelp.com^
 ||marketside.uk^
+||marketsignalsnavigators.live^
 ||marketsinfinity.com^
 ||marketsitedot.com^
 ||marketsoption.com^
@@ -12107,6 +12127,7 @@
 ||natwestbond.org^
 ||nauticbite.com^
 ||navadis.xyz^
+||navex.cc^
 ||naviarkpmk.com^
 ||navikex.com^
 ||navywin.com^
@@ -12681,6 +12702,7 @@
 ||npemarket.com^
 ||npfv.app^
 ||nqq.cc^
+||nrkportal.top^
 ||nrx.cc^
 ||nsa7.ru^
 ||nsddb.cc^
@@ -12729,6 +12751,7 @@
 ||nx-diltd.com^
 ||nxdltd.com^
 ||nxgencoins.com^
+||nxgentrading.com^
 ||nxgmarkets.com^
 ||nxtrade.live^
 ||nxtradepro.com^
@@ -12941,6 +12964,7 @@
 ||onetrade-securities.com^
 ||onetrade.ltd^
 ||onetradepro.com^
+||onetradersfunding.com^
 ||onetwomarket.org^
 ||oneunion.ru^
 ||oneusdd.com^
@@ -13604,6 +13628,7 @@
 ||platform.cfd^
 ||platform.ong^
 ||platformiumgroup.it.com^
+||plati.digital^
 ||platinum-finance.eu^
 ||platinumblockcapital.com^
 ||platinumebansolutions.com^
@@ -14988,6 +15013,7 @@
 ||rovernessinvestmentcompany.com^
 ||roversea.pro^
 ||rovexmarkets.com^
+||rovinet.trading^
 ||rovum.icu^
 ||rowanbarrowty.pro^
 ||roxalux.com^
@@ -15671,6 +15697,7 @@
 ||smcglobalfx.com^
 ||smcopyx.com^
 ||smela-fundovka.com^
+||smgglobals.com^
 ||smh-markets.com^
 ||smitrade.eu^
 ||smrtalgo.com^
@@ -15934,6 +15961,7 @@
 ||spreadexfx.com^
 ||spreadsagl.com^
 ||spredrex.com^
+||sprimecapital.pro^
 ||spring-trustba.cc^
 ||springboardcap.com^
 ||springboardcapltd.com^
@@ -16707,6 +16735,7 @@
 ||ta1ver1no26.com^
 ||tad-world.com^
 ||tadeero.com^
+||taecox.com^
 ||taefux.com^
 ||tag688.org^
 ||tagmarkets.com^
@@ -16914,6 +16943,7 @@
 ||tetherearnmining.com^
 ||tethermax.io^
 ||tethermine.online^
+||tetherqianba.org.cn^
 ||tetherrebate.com^
 ||tetherroute.com^
 ||tetherrush.app^
@@ -18829,6 +18859,7 @@
 ||vestorholding.com^
 ||vestorpremier.com^
 ||vestorpremier.org^
+||vestpillar.live^
 ||vestrado.com^
 ||vestraline.com^
 ||vestratrade.ltd^
@@ -18980,6 +19011,7 @@
 ||vlnn.ru^
 ||vnexchange.me^
 ||vnukeltarai.live^
+||voahax.com^
 ||vodurex.com^
 ||voekux.com^
 ||voexe.com^
@@ -18990,6 +19022,7 @@
 ||volatifx.com^
 ||volatixmarkets.com^
 ||volcminer.io^
+||volcora.bond^
 ||volcryp.com^
 ||voldex.live^
 ||volerox.com^
@@ -19659,6 +19692,7 @@
 ||xamarkets.com^
 ||xandrcapital.com^
 ||xannis.live^
+||xaqeelite.com^
 ||xaupro.net^
 ||xaut-world.vip^
 ||xauto39.com^
@@ -20257,6 +20291,7 @@
 ||zulvoria.top^
 ||zulvoriax-it.com^
 ||zumowex.com^
+||zuogax.com^
 ||zuprox.com^
 ||zurich-kapitalivanz.com^
 ||zurichcb.com^
