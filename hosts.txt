@@ -1,8 +1,8 @@
 # Snyfer Blocklist
 # Copyright 2026 Snyfer — https://snyfer.com
 # License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-# Source updated: 2026-12-20T03:13:17.229Z
-# Domains: 20448
+# Source updated: 2026-12-21T03:13:17.373Z
+# Domains: 20477
 # https://github.com/snyfer-official/blocklist
 0.0.0.0 0-trace.cc
 0.0.0.0 0260solutionsllc.com
@@ -2021,6 +2021,7 @@
 0.0.0.0 beanstalkle.live
 0.0.0.0 beaqonx.com
 0.0.0.0 beasax.com
+0.0.0.0 beast-reward.com
 0.0.0.0 beastarcade.com
 0.0.0.0 beastcas.com
 0.0.0.0 beastereo.com
@@ -3465,6 +3466,7 @@
 0.0.0.0 buywithbit.com
 0.0.0.0 buyxai.org
 0.0.0.0 buzawin.com
+0.0.0.0 buzewin.com
 0.0.0.0 buzzechoix.org
 0.0.0.0 buzzstoriza.com
 0.0.0.0 buzzstreamxa.com
@@ -3542,6 +3544,7 @@
 0.0.0.0 cadwiin.net
 0.0.0.0 caemux.com
 0.0.0.0 caeruscapitalgroup.ltd
+0.0.0.0 caezax.com
 0.0.0.0 cafimo.se
 0.0.0.0 caglobalchain.com
 0.0.0.0 cairnloan.com
@@ -3949,6 +3952,7 @@
 0.0.0.0 cestwin.com
 0.0.0.0 cetbit.com
 0.0.0.0 ceudex.com
+0.0.0.0 ceurox.com
 0.0.0.0 ceusox.com
 0.0.0.0 ceuwox.com
 0.0.0.0 ceuzux.com
@@ -6885,6 +6889,7 @@
 0.0.0.0 fastmegatrade.live
 0.0.0.0 fastoxtrade.net
 0.0.0.0 fastprofitincome.co
+0.0.0.0 fastproxy.io
 0.0.0.0 fastspar.se
 0.0.0.0 fastthrifallin.com
 0.0.0.0 fasttrackintlholding.online
@@ -7633,6 +7638,7 @@
 0.0.0.0 francejournal.info
 0.0.0.0 franciachain.digital
 0.0.0.0 franklinnationalreserve.com
+0.0.0.0 fravixplay.com
 0.0.0.0 frax-trade.com
 0.0.0.0 fred-frost.com
 0.0.0.0 freddiefortune.com
@@ -9200,6 +9206,7 @@
 0.0.0.0 hexminer.com
 0.0.0.0 hexorachain.com
 0.0.0.0 hexowin.com
+0.0.0.0 hexowin149.pro
 0.0.0.0 hexwallet.pro
 0.0.0.0 heydaystar.vip
 0.0.0.0 hezawin.com
@@ -10190,6 +10197,7 @@
 0.0.0.0 jultrevoxin.co.uk
 0.0.0.0 julystake.com
 0.0.0.0 junofex.com
+0.0.0.0 jupewin.com
 0.0.0.0 jupgrow.com
 0.0.0.0 jupiter-coupon.com
 0.0.0.0 jupiterbanking.com
@@ -10999,6 +11007,7 @@
 0.0.0.0 luckriot.vip
 0.0.0.0 luckvale.com
 0.0.0.0 lucky-bet898.casino
+0.0.0.0 lucky777winner.com
 0.0.0.0 luckybitcapital.com
 0.0.0.0 luckycircus.casino
 0.0.0.0 luckyinvests.cc
@@ -12511,6 +12520,7 @@
 0.0.0.0 ngg-energy.com
 0.0.0.0 nhcol.com
 0.0.0.0 nibble.finance
+0.0.0.0 nicexplay.com
 0.0.0.0 nicoleeitel.com
 0.0.0.0 nidhix.com
 0.0.0.0 nifixcrypto.com
@@ -12586,6 +12596,7 @@
 0.0.0.0 noergamb.com
 0.0.0.0 nogentais.finance
 0.0.0.0 nogwin.com
+0.0.0.0 noir-escort.com
 0.0.0.0 noktox.com
 0.0.0.0 nolewin.com
 0.0.0.0 nolimitmarkets.com
@@ -12737,6 +12748,7 @@
 0.0.0.0 novavanguard.com
 0.0.0.0 novavestcapital.net
 0.0.0.0 novaxchange.live
+0.0.0.0 novaxplay.com
 0.0.0.0 novelvico.com
 0.0.0.0 noven-trix.com
 0.0.0.0 novenance.us
@@ -12754,6 +12766,7 @@
 0.0.0.0 novuspwm.uk
 0.0.0.0 novustradingmarkets.com
 0.0.0.0 nowaml.com
+0.0.0.0 nowbet.casino
 0.0.0.0 nowchange.exchange
 0.0.0.0 noweu.com
 0.0.0.0 nowwetrade.com
@@ -12977,6 +12990,7 @@
 0.0.0.0 omegatons.com
 0.0.0.0 omenyxgroup.com
 0.0.0.0 omlacoins.com
+0.0.0.0 omnex.vip
 0.0.0.0 omniprimeswap.com
 0.0.0.0 omnitrdex.com
 0.0.0.0 omnivesta.ltd
@@ -13758,6 +13772,7 @@
 0.0.0.0 pnckswpfnnce.com
 0.0.0.0 pncopytrading.com
 0.0.0.0 pnenot.com
+0.0.0.0 pnypo.shop
 0.0.0.0 po-mrn.com
 0.0.0.0 po.financial
 0.0.0.0 po.life
@@ -13771,6 +13786,7 @@
 0.0.0.0 pocketsmarket.com
 0.0.0.0 pockettradingexp.live
 0.0.0.0 pocketturn.top
+0.0.0.0 podawin.com
 0.0.0.0 poemarketfx.com
 0.0.0.0 pohawin.com
 0.0.0.0 poinbank.com
@@ -15084,6 +15100,7 @@
 0.0.0.0 rovercrestcapital.pro
 0.0.0.0 rovernessinvestmentcompany.com
 0.0.0.0 roversea.pro
+0.0.0.0 rovewin.com
 0.0.0.0 rovexmarkets.com
 0.0.0.0 rovinet.trading
 0.0.0.0 rovum.icu
@@ -15480,6 +15497,7 @@
 0.0.0.0 settecmanagement.cm
 0.0.0.0 setup-ledger.live
 0.0.0.0 seugax.com
+0.0.0.0 seunex.com
 0.0.0.0 seuvox.com
 0.0.0.0 sevenapexcapital.com
 0.0.0.0 sevenbank.pt
@@ -16831,6 +16849,7 @@
 0.0.0.0 tairales-ltd.org
 0.0.0.0 tairdan.com
 0.0.0.0 talentre.io
+0.0.0.0 talex.cc
 0.0.0.0 talixogroup.com
 0.0.0.0 tallifority.com
 0.0.0.0 tallygridmarkets.com
@@ -17191,6 +17210,7 @@
 0.0.0.0 timtopoint.live
 0.0.0.0 tin22.com
 0.0.0.0 tinexcapital.com
+0.0.0.0 tinobet.net
 0.0.0.0 tips-seniors-insurance.com
 0.0.0.0 tiraxmin.com
 0.0.0.0 tirscope-in.com
@@ -17299,6 +17319,7 @@
 0.0.0.0 topas-holding-ag.com
 0.0.0.0 topas-holding.com
 0.0.0.0 topaward.digital
+0.0.0.0 topawin.com
 0.0.0.0 topazinvests.com
 0.0.0.0 topbullfinance.com
 0.0.0.0 topcashba.com
@@ -17875,6 +17896,7 @@
 0.0.0.0 trump47president.xyz
 0.0.0.0 trumpairdrop.live
 0.0.0.0 trumpcastle.net
+0.0.0.0 trumpgamb.com
 0.0.0.0 trumpmaga.me
 0.0.0.0 trumpsino.digital
 0.0.0.0 trumpxplay.com
@@ -18364,6 +18386,7 @@
 0.0.0.0 ultimatetraderslimited.com
 0.0.0.0 ultimatetradingexchange.org
 0.0.0.0 ultimopay.io
+0.0.0.0 ultra-play.cc
 0.0.0.0 ultraapp.biz
 0.0.0.0 ultrabrokers.net
 0.0.0.0 ultrafin-group.com
@@ -19174,6 +19197,7 @@
 0.0.0.0 voxocas.com
 0.0.0.0 voytegon.com
 0.0.0.0 vozewin.com
+0.0.0.0 vpcas.com
 0.0.0.0 vpciglobal.com
 0.0.0.0 vpgame.fun
 0.0.0.0 vpgame.my
@@ -19646,6 +19670,7 @@
 0.0.0.0 wixboom.com
 0.0.0.0 wixboom.top
 0.0.0.0 wixfordsecurities.com
+0.0.0.0 wixspins.net
 0.0.0.0 wizensefx.com
 0.0.0.0 wjnos.com
 0.0.0.0 wjqjkh.com
@@ -19665,6 +19690,7 @@
 0.0.0.0 wmgventure.com
 0.0.0.0 wncsz.com
 0.0.0.0 woahex.com
+0.0.0.0 woanax.com
 0.0.0.0 wodcas.com
 0.0.0.0 woedox.com
 0.0.0.0 wofi.live
@@ -19794,6 +19820,7 @@
 0.0.0.0 xamarkets.com
 0.0.0.0 xandrcapital.com
 0.0.0.0 xannis.live
+0.0.0.0 xaowin.com
 0.0.0.0 xaqeelite.com
 0.0.0.0 xarvelok-imbrethu.com
 0.0.0.0 xaupro.net
@@ -19855,6 +19882,7 @@
 0.0.0.0 xero-trade.org
 0.0.0.0 xeromex.com
 0.0.0.0 xeronum.com
+0.0.0.0 xerowin.com
 0.0.0.0 xesnipercapital.com
 0.0.0.0 xesowin.com
 0.0.0.0 xestoption.com
@@ -20416,6 +20444,7 @@
 0.0.0.0 zynerix.net
 0.0.0.0 zynex.vip
 0.0.0.0 zynovolt.net
+0.0.0.0 zynowin.com
 0.0.0.0 zynthera-limited.com
 0.0.0.0 zyntheramarket.com
 0.0.0.0 zyntraxvault.co.uk

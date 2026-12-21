@@ -2,8 +2,8 @@
 ! Snyfer Blocklist
 ! Copyright 2026 Snyfer — https://snyfer.com
 ! License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-! Source updated: 2026-12-20T03:13:17.229Z
-! Domains: 20448
+! Source updated: 2026-12-21T03:13:17.373Z
+! Domains: 20477
 ! https://github.com/snyfer-official/blocklist
 ! Expires: 1 day
 ||0-trace.cc^
@@ -2023,6 +2023,7 @@
 ||beanstalkle.live^
 ||beaqonx.com^
 ||beasax.com^
+||beast-reward.com^
 ||beastarcade.com^
 ||beastcas.com^
 ||beastereo.com^
@@ -3467,6 +3468,7 @@
 ||buywithbit.com^
 ||buyxai.org^
 ||buzawin.com^
+||buzewin.com^
 ||buzzechoix.org^
 ||buzzstoriza.com^
 ||buzzstreamxa.com^
@@ -3544,6 +3546,7 @@
 ||cadwiin.net^
 ||caemux.com^
 ||caeruscapitalgroup.ltd^
+||caezax.com^
 ||cafimo.se^
 ||caglobalchain.com^
 ||cairnloan.com^
@@ -3951,6 +3954,7 @@
 ||cestwin.com^
 ||cetbit.com^
 ||ceudex.com^
+||ceurox.com^
 ||ceusox.com^
 ||ceuwox.com^
 ||ceuzux.com^
@@ -6887,6 +6891,7 @@
 ||fastmegatrade.live^
 ||fastoxtrade.net^
 ||fastprofitincome.co^
+||fastproxy.io^
 ||fastspar.se^
 ||fastthrifallin.com^
 ||fasttrackintlholding.online^
@@ -7635,6 +7640,7 @@
 ||francejournal.info^
 ||franciachain.digital^
 ||franklinnationalreserve.com^
+||fravixplay.com^
 ||frax-trade.com^
 ||fred-frost.com^
 ||freddiefortune.com^
@@ -9202,6 +9208,7 @@
 ||hexminer.com^
 ||hexorachain.com^
 ||hexowin.com^
+||hexowin149.pro^
 ||hexwallet.pro^
 ||heydaystar.vip^
 ||hezawin.com^
@@ -10192,6 +10199,7 @@
 ||jultrevoxin.co.uk^
 ||julystake.com^
 ||junofex.com^
+||jupewin.com^
 ||jupgrow.com^
 ||jupiter-coupon.com^
 ||jupiterbanking.com^
@@ -11001,6 +11009,7 @@
 ||luckriot.vip^
 ||luckvale.com^
 ||lucky-bet898.casino^
+||lucky777winner.com^
 ||luckybitcapital.com^
 ||luckycircus.casino^
 ||luckyinvests.cc^
@@ -12513,6 +12522,7 @@
 ||ngg-energy.com^
 ||nhcol.com^
 ||nibble.finance^
+||nicexplay.com^
 ||nicoleeitel.com^
 ||nidhix.com^
 ||nifixcrypto.com^
@@ -12588,6 +12598,7 @@
 ||noergamb.com^
 ||nogentais.finance^
 ||nogwin.com^
+||noir-escort.com^
 ||noktox.com^
 ||nolewin.com^
 ||nolimitmarkets.com^
@@ -12739,6 +12750,7 @@
 ||novavanguard.com^
 ||novavestcapital.net^
 ||novaxchange.live^
+||novaxplay.com^
 ||novelvico.com^
 ||noven-trix.com^
 ||novenance.us^
@@ -12756,6 +12768,7 @@
 ||novuspwm.uk^
 ||novustradingmarkets.com^
 ||nowaml.com^
+||nowbet.casino^
 ||nowchange.exchange^
 ||noweu.com^
 ||nowwetrade.com^
@@ -12979,6 +12992,7 @@
 ||omegatons.com^
 ||omenyxgroup.com^
 ||omlacoins.com^
+||omnex.vip^
 ||omniprimeswap.com^
 ||omnitrdex.com^
 ||omnivesta.ltd^
@@ -13760,6 +13774,7 @@
 ||pnckswpfnnce.com^
 ||pncopytrading.com^
 ||pnenot.com^
+||pnypo.shop^
 ||po-mrn.com^
 ||po.financial^
 ||po.life^
@@ -13773,6 +13788,7 @@
 ||pocketsmarket.com^
 ||pockettradingexp.live^
 ||pocketturn.top^
+||podawin.com^
 ||poemarketfx.com^
 ||pohawin.com^
 ||poinbank.com^
@@ -15086,6 +15102,7 @@
 ||rovercrestcapital.pro^
 ||rovernessinvestmentcompany.com^
 ||roversea.pro^
+||rovewin.com^
 ||rovexmarkets.com^
 ||rovinet.trading^
 ||rovum.icu^
@@ -15482,6 +15499,7 @@
 ||settecmanagement.cm^
 ||setup-ledger.live^
 ||seugax.com^
+||seunex.com^
 ||seuvox.com^
 ||sevenapexcapital.com^
 ||sevenbank.pt^
@@ -16833,6 +16851,7 @@
 ||tairales-ltd.org^
 ||tairdan.com^
 ||talentre.io^
+||talex.cc^
 ||talixogroup.com^
 ||tallifority.com^
 ||tallygridmarkets.com^
@@ -17193,6 +17212,7 @@
 ||timtopoint.live^
 ||tin22.com^
 ||tinexcapital.com^
+||tinobet.net^
 ||tips-seniors-insurance.com^
 ||tiraxmin.com^
 ||tirscope-in.com^
@@ -17301,6 +17321,7 @@
 ||topas-holding-ag.com^
 ||topas-holding.com^
 ||topaward.digital^
+||topawin.com^
 ||topazinvests.com^
 ||topbullfinance.com^
 ||topcashba.com^
@@ -17877,6 +17898,7 @@
 ||trump47president.xyz^
 ||trumpairdrop.live^
 ||trumpcastle.net^
+||trumpgamb.com^
 ||trumpmaga.me^
 ||trumpsino.digital^
 ||trumpxplay.com^
@@ -18366,6 +18388,7 @@
 ||ultimatetraderslimited.com^
 ||ultimatetradingexchange.org^
 ||ultimopay.io^
+||ultra-play.cc^
 ||ultraapp.biz^
 ||ultrabrokers.net^
 ||ultrafin-group.com^
@@ -19176,6 +19199,7 @@
 ||voxocas.com^
 ||voytegon.com^
 ||vozewin.com^
+||vpcas.com^
 ||vpciglobal.com^
 ||vpgame.fun^
 ||vpgame.my^
@@ -19648,6 +19672,7 @@
 ||wixboom.com^
 ||wixboom.top^
 ||wixfordsecurities.com^
+||wixspins.net^
 ||wizensefx.com^
 ||wjnos.com^
 ||wjqjkh.com^
@@ -19667,6 +19692,7 @@
 ||wmgventure.com^
 ||wncsz.com^
 ||woahex.com^
+||woanax.com^
 ||wodcas.com^
 ||woedox.com^
 ||wofi.live^
@@ -19796,6 +19822,7 @@
 ||xamarkets.com^
 ||xandrcapital.com^
 ||xannis.live^
+||xaowin.com^
 ||xaqeelite.com^
 ||xarvelok-imbrethu.com^
 ||xaupro.net^
@@ -19857,6 +19884,7 @@
 ||xero-trade.org^
 ||xeromex.com^
 ||xeronum.com^
+||xerowin.com^
 ||xesnipercapital.com^
 ||xesowin.com^
 ||xestoption.com^
@@ -20418,6 +20446,7 @@
 ||zynerix.net^
 ||zynex.vip^
 ||zynovolt.net^
+||zynowin.com^
 ||zynthera-limited.com^
 ||zyntheramarket.com^
 ||zyntraxvault.co.uk^
