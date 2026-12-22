@@ -1,8 +1,8 @@
 # Snyfer Blocklist
 # Copyright 2026 Snyfer — https://snyfer.com
 # License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-# Source updated: 2026-12-21T03:13:17.373Z
-# Domains: 20477
+# Source updated: 2026-12-22T03:13:18.854Z
+# Domains: 20507
 # https://github.com/snyfer-official/blocklist
 0.0.0.0 0-trace.cc
 0.0.0.0 0260solutionsllc.com
@@ -1623,6 +1623,7 @@
 0.0.0.0 aurenfin.com
 0.0.0.0 aurensthelivix.com
 0.0.0.0 aureo-finoble.com
+0.0.0.0 aureogames.com
 0.0.0.0 aureon-corevix.net
 0.0.0.0 aureoncorevix-fr.com
 0.0.0.0 aureoncorevix.net
@@ -1694,6 +1695,7 @@
 0.0.0.0 authentication-info.io
 0.0.0.0 authenticglobaltrade.live
 0.0.0.0 auto-bluearrow.com
+0.0.0.0 auto-bluefieldgroups.com
 0.0.0.0 auto-earnglobal.com
 0.0.0.0 auto-finora.com
 0.0.0.0 auto-profit.io
@@ -2995,6 +2997,7 @@
 0.0.0.0 bluecoresecurities.net
 0.0.0.0 bluecresthorizon.com
 0.0.0.0 blueedgemarket.com
+0.0.0.0 bluefieldgroup.net
 0.0.0.0 bluefieldgroups.com
 0.0.0.0 bluefieldinvestments.com
 0.0.0.0 blueforge.cfd
@@ -4246,6 +4249,7 @@
 0.0.0.0 coin-a.com
 0.0.0.0 coin-biz.com
 0.0.0.0 coin-bridge.net
+0.0.0.0 coin-casin.com
 0.0.0.0 coin-link.top
 0.0.0.0 coin-swift.com
 0.0.0.0 coin-team.com
@@ -4746,6 +4750,7 @@
 0.0.0.0 crestcapitalhub.com
 0.0.0.0 crestchaingloballtd.com
 0.0.0.0 crestedge.org
+0.0.0.0 crestfi.ltd
 0.0.0.0 crestfield-global.com
 0.0.0.0 crestfieldcapitalinvestments.com
 0.0.0.0 crestfieldplc.com
@@ -7366,6 +7371,7 @@
 0.0.0.0 flash-usdt.org
 0.0.0.0 flashbeatnu.org
 0.0.0.0 flashtether.cc
+0.0.0.0 flashtether.cloud
 0.0.0.0 flashtoken.org
 0.0.0.0 flashtrade.us
 0.0.0.0 flashusdt.io
@@ -8745,6 +8751,7 @@
 0.0.0.0 gro98h.com
 0.0.0.0 groep-financien.com
 0.0.0.0 groepkapitalis.com
+0.0.0.0 grohmanpro.com
 0.0.0.0 grok-coin.com
 0.0.0.0 grok-lss.com
 0.0.0.0 grok-lssc.com
@@ -10107,6 +10114,7 @@
 0.0.0.0 jayprointrades.click
 0.0.0.0 jazmillionresources.com
 0.0.0.0 jbonds.bond
+0.0.0.0 jbridge.co.kr
 0.0.0.0 jcteamcapital.com
 0.0.0.0 jcxqbovrtuyn.site
 0.0.0.0 jdf-invest.com
@@ -10349,6 +10357,7 @@
 0.0.0.0 keryt.se
 0.0.0.0 kesawin.com
 0.0.0.0 kesowin.com
+0.0.0.0 kesslingkraftki.net
 0.0.0.0 ketsowin.com
 0.0.0.0 keuhux.com
 0.0.0.0 keuiu.com
@@ -10912,6 +10921,7 @@
 0.0.0.0 localcoinswap.com
 0.0.0.0 localtrader.shop
 0.0.0.0 lockcoin.net
+0.0.0.0 lockwoodinvestcapital.com
 0.0.0.0 lockxera.com
 0.0.0.0 lodeminting.com
 0.0.0.0 lodgiqtraffic.com
@@ -13020,6 +13030,7 @@
 0.0.0.0 onchin.com
 0.0.0.0 onchinbank.com
 0.0.0.0 onchnia.com
+0.0.0.0 ondakelara-ai.com
 0.0.0.0 ondawin.com
 0.0.0.0 ondo-fntrdesbs.live
 0.0.0.0 ondofintrde.sbs
@@ -13079,6 +13090,7 @@
 0.0.0.0 onthewonderfulchain.com
 0.0.0.0 onyxex.co
 0.0.0.0 onyxopthoin.com
+0.0.0.0 oostrijlai.net
 0.0.0.0 ootxjj.com
 0.0.0.0 opal-markets.com
 0.0.0.0 opalp.com
@@ -13493,6 +13505,7 @@
 0.0.0.0 pcp-claims.uk
 0.0.0.0 pcpclaimfinder.com
 0.0.0.0 pcprefunds4u.co.uk
+0.0.0.0 pdcpng.cn
 0.0.0.0 pdig.club
 0.0.0.0 pdrop.top
 0.0.0.0 peabdex-app.com
@@ -13566,6 +13579,7 @@
 0.0.0.0 petrovectorltd.com
 0.0.0.0 peupux.com
 0.0.0.0 peuromax.com
+0.0.0.0 pevtergl.net
 0.0.0.0 pexvest.com
 0.0.0.0 pezwex.com
 0.0.0.0 pfiassets.com
@@ -13598,6 +13612,7 @@
 0.0.0.0 phoenixgen.org
 0.0.0.0 phoenixxstocks.com
 0.0.0.0 phoinexes.com
+0.0.0.0 phoneborn.com
 0.0.0.0 phonebreeze.com
 0.0.0.0 phtmviso.com
 0.0.0.0 phtmyjhg.com
@@ -13657,6 +13672,7 @@
 0.0.0.0 pioneersxs.com
 0.0.0.0 pioneertrustbank.us
 0.0.0.0 pionex.com
+0.0.0.0 pionexr.com
 0.0.0.0 pionpext.com
 0.0.0.0 pionxexa.com
 0.0.0.0 pipcounts.com
@@ -15455,6 +15471,7 @@
 0.0.0.0 senarove.com
 0.0.0.0 sendiv.com
 0.0.0.0 sendnow.global
+0.0.0.0 sendusdt-erc.com
 0.0.0.0 sendusdtbep20.network
 0.0.0.0 senge-zertex.link
 0.0.0.0 seniwex.com
@@ -16271,6 +16288,7 @@
 0.0.0.0 stahlixcore-ai.com
 0.0.0.0 stake-inc.me
 0.0.0.0 stake-roll.com
+0.0.0.0 stake-trump.com
 0.0.0.0 stake.pet
 0.0.0.0 stakebetsindia.click
 0.0.0.0 stakedex.org
@@ -17275,6 +17293,7 @@
 0.0.0.0 tobitacco.net
 0.0.0.0 tobocshop.com
 0.0.0.0 todabit.com
+0.0.0.0 toekex.com
 0.0.0.0 toerox.com
 0.0.0.0 tofcoin.com
 0.0.0.0 toferex.com
@@ -18563,6 +18582,8 @@
 0.0.0.0 usdt3qianbaguawang.org.cn
 0.0.0.0 usdt4mix.to
 0.0.0.0 usdtaegg.com
+0.0.0.0 usdtandqbbb.org.cn
+0.0.0.0 usdtappxiazaa.cn
 0.0.0.0 usdtbacc88.com.tw
 0.0.0.0 usdtbb.org
 0.0.0.0 usdtbnb.live
@@ -18577,7 +18598,13 @@
 0.0.0.0 usdtflow.app
 0.0.0.0 usdtguanwangrukou.cn
 0.0.0.0 usdtgww.org.cn
+0.0.0.0 usdtiger.xyz
+0.0.0.0 usdtpingxiazaa.org.cn
+0.0.0.0 usdtpintai22.cn
 0.0.0.0 usdtqianbaoapp.lol
+0.0.0.0 usdtqianbgfapp9.org.cn
+0.0.0.0 usdtqianbgfapp99.org.cn
+0.0.0.0 usdtqianbios11.cn
 0.0.0.0 usdtrewards.online
 0.0.0.0 usdtstakepro.com
 0.0.0.0 usdtzenmexiazai.com.cn
@@ -18595,6 +18622,7 @@
 0.0.0.0 ustvfree.com
 0.0.0.0 uswap.biz
 0.0.0.0 ut-hnwi.net
+0.0.0.0 utargowinaai.net
 0.0.0.0 utfgroups.com
 0.0.0.0 utoch-asset.info
 0.0.0.0 utomic.cc
@@ -19333,6 +19361,7 @@
 0.0.0.0 wayatrading.com
 0.0.0.0 wayatrading.trade
 0.0.0.0 waylitefinance.com
+0.0.0.0 waymark-equitio.org
 0.0.0.0 waypointmarkets.com
 0.0.0.0 waypointstrategies.live
 0.0.0.0 wb-tradingroom.com
@@ -19713,6 +19742,7 @@
 0.0.0.0 wooxpro.io
 0.0.0.0 wops7.vip
 0.0.0.0 woptaravex.live
+0.0.0.0 worewin.com
 0.0.0.0 workright247.com
 0.0.0.0 world-gen.world
 0.0.0.0 worldaxis-ai.com

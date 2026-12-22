@@ -2,8 +2,8 @@
 ! Snyfer Blocklist
 ! Copyright 2026 Snyfer — https://snyfer.com
 ! License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-! Source updated: 2026-12-21T03:13:17.373Z
-! Domains: 20477
+! Source updated: 2026-12-22T03:13:18.854Z
+! Domains: 20507
 ! https://github.com/snyfer-official/blocklist
 ! Expires: 1 day
 ||0-trace.cc^
@@ -1625,6 +1625,7 @@
 ||aurenfin.com^
 ||aurensthelivix.com^
 ||aureo-finoble.com^
+||aureogames.com^
 ||aureon-corevix.net^
 ||aureoncorevix-fr.com^
 ||aureoncorevix.net^
@@ -1696,6 +1697,7 @@
 ||authentication-info.io^
 ||authenticglobaltrade.live^
 ||auto-bluearrow.com^
+||auto-bluefieldgroups.com^
 ||auto-earnglobal.com^
 ||auto-finora.com^
 ||auto-profit.io^
@@ -2997,6 +2999,7 @@
 ||bluecoresecurities.net^
 ||bluecresthorizon.com^
 ||blueedgemarket.com^
+||bluefieldgroup.net^
 ||bluefieldgroups.com^
 ||bluefieldinvestments.com^
 ||blueforge.cfd^
@@ -4248,6 +4251,7 @@
 ||coin-a.com^
 ||coin-biz.com^
 ||coin-bridge.net^
+||coin-casin.com^
 ||coin-link.top^
 ||coin-swift.com^
 ||coin-team.com^
@@ -4748,6 +4752,7 @@
 ||crestcapitalhub.com^
 ||crestchaingloballtd.com^
 ||crestedge.org^
+||crestfi.ltd^
 ||crestfield-global.com^
 ||crestfieldcapitalinvestments.com^
 ||crestfieldplc.com^
@@ -7368,6 +7373,7 @@
 ||flash-usdt.org^
 ||flashbeatnu.org^
 ||flashtether.cc^
+||flashtether.cloud^
 ||flashtoken.org^
 ||flashtrade.us^
 ||flashusdt.io^
@@ -8747,6 +8753,7 @@
 ||gro98h.com^
 ||groep-financien.com^
 ||groepkapitalis.com^
+||grohmanpro.com^
 ||grok-coin.com^
 ||grok-lss.com^
 ||grok-lssc.com^
@@ -10109,6 +10116,7 @@
 ||jayprointrades.click^
 ||jazmillionresources.com^
 ||jbonds.bond^
+||jbridge.co.kr^
 ||jcteamcapital.com^
 ||jcxqbovrtuyn.site^
 ||jdf-invest.com^
@@ -10351,6 +10359,7 @@
 ||keryt.se^
 ||kesawin.com^
 ||kesowin.com^
+||kesslingkraftki.net^
 ||ketsowin.com^
 ||keuhux.com^
 ||keuiu.com^
@@ -10914,6 +10923,7 @@
 ||localcoinswap.com^
 ||localtrader.shop^
 ||lockcoin.net^
+||lockwoodinvestcapital.com^
 ||lockxera.com^
 ||lodeminting.com^
 ||lodgiqtraffic.com^
@@ -13022,6 +13032,7 @@
 ||onchin.com^
 ||onchinbank.com^
 ||onchnia.com^
+||ondakelara-ai.com^
 ||ondawin.com^
 ||ondo-fntrdesbs.live^
 ||ondofintrde.sbs^
@@ -13081,6 +13092,7 @@
 ||onthewonderfulchain.com^
 ||onyxex.co^
 ||onyxopthoin.com^
+||oostrijlai.net^
 ||ootxjj.com^
 ||opal-markets.com^
 ||opalp.com^
@@ -13495,6 +13507,7 @@
 ||pcp-claims.uk^
 ||pcpclaimfinder.com^
 ||pcprefunds4u.co.uk^
+||pdcpng.cn^
 ||pdig.club^
 ||pdrop.top^
 ||peabdex-app.com^
@@ -13568,6 +13581,7 @@
 ||petrovectorltd.com^
 ||peupux.com^
 ||peuromax.com^
+||pevtergl.net^
 ||pexvest.com^
 ||pezwex.com^
 ||pfiassets.com^
@@ -13600,6 +13614,7 @@
 ||phoenixgen.org^
 ||phoenixxstocks.com^
 ||phoinexes.com^
+||phoneborn.com^
 ||phonebreeze.com^
 ||phtmviso.com^
 ||phtmyjhg.com^
@@ -13659,6 +13674,7 @@
 ||pioneersxs.com^
 ||pioneertrustbank.us^
 ||pionex.com^
+||pionexr.com^
 ||pionpext.com^
 ||pionxexa.com^
 ||pipcounts.com^
@@ -15457,6 +15473,7 @@
 ||senarove.com^
 ||sendiv.com^
 ||sendnow.global^
+||sendusdt-erc.com^
 ||sendusdtbep20.network^
 ||senge-zertex.link^
 ||seniwex.com^
@@ -16273,6 +16290,7 @@
 ||stahlixcore-ai.com^
 ||stake-inc.me^
 ||stake-roll.com^
+||stake-trump.com^
 ||stake.pet^
 ||stakebetsindia.click^
 ||stakedex.org^
@@ -17277,6 +17295,7 @@
 ||tobitacco.net^
 ||tobocshop.com^
 ||todabit.com^
+||toekex.com^
 ||toerox.com^
 ||tofcoin.com^
 ||toferex.com^
@@ -18565,6 +18584,8 @@
 ||usdt3qianbaguawang.org.cn^
 ||usdt4mix.to^
 ||usdtaegg.com^
+||usdtandqbbb.org.cn^
+||usdtappxiazaa.cn^
 ||usdtbacc88.com.tw^
 ||usdtbb.org^
 ||usdtbnb.live^
@@ -18579,7 +18600,13 @@
 ||usdtflow.app^
 ||usdtguanwangrukou.cn^
 ||usdtgww.org.cn^
+||usdtiger.xyz^
+||usdtpingxiazaa.org.cn^
+||usdtpintai22.cn^
 ||usdtqianbaoapp.lol^
+||usdtqianbgfapp9.org.cn^
+||usdtqianbgfapp99.org.cn^
+||usdtqianbios11.cn^
 ||usdtrewards.online^
 ||usdtstakepro.com^
 ||usdtzenmexiazai.com.cn^
@@ -18597,6 +18624,7 @@
 ||ustvfree.com^
 ||uswap.biz^
 ||ut-hnwi.net^
+||utargowinaai.net^
 ||utfgroups.com^
 ||utoch-asset.info^
 ||utomic.cc^
@@ -19335,6 +19363,7 @@
 ||wayatrading.com^
 ||wayatrading.trade^
 ||waylitefinance.com^
+||waymark-equitio.org^
 ||waypointmarkets.com^
 ||waypointstrategies.live^
 ||wb-tradingroom.com^
@@ -19715,6 +19744,7 @@
 ||wooxpro.io^
 ||wops7.vip^
 ||woptaravex.live^
+||worewin.com^
 ||workright247.com^
 ||world-gen.world^
 ||worldaxis-ai.com^
