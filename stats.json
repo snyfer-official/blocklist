@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "name": "Snyfer Blocklist",
   "source": "https://snyfer.com/blocklist/domains.json",
-  "sourceVersion": 1798011257,
-  "sourceUpdatedAt": "2026-12-23T07:34:17.284Z",
-  "count": 20502,
+  "sourceVersion": 1798097658,
+  "sourceUpdatedAt": "2026-12-24T07:34:18.434Z",
+  "count": 20704,
   "license": "CC-BY-4.0",
   "attribution": "Snyfer — https://snyfer.com — CC BY 4.0",
   "sha256": {
-    "domains.txt": "443fe02ef782755d74eae2c3c85cbc55fd6e1e66a68c89ba41db46f663f9a935",
-    "domains.json": "45902d2385a8e3b221721baa57b425aba609bcf4dc1575959cee6708fbd637a9",
-    "hosts.txt": "66103c261b352cb76fd7ca49c42cc844f8b4ae62c8ba5c40560b5cd9f70e1e87",
-    "adblock.txt": "9815ff6e01a608cf747c57cb7bfd799a11e6f899aa4ccccf51cea0b38100d311",
-    "signed.json": "ddd1ce8e44e3885d4e901777f2a88215da8f3249936e98d0a782ebbbe1719f9d"
+    "domains.txt": "78c264468a37c04d65222be319d7945de1aa529d92ef66a01d5f5b9b0a12ee43",
+    "domains.json": "a0b3088ed6b9d1407f8964fd820a3acfe16b4c012c3d0410b9bfebcae836f459",
+    "hosts.txt": "65bf1d33c71cfaa7b48fe6c60e9cb91d481ad873daf639983cec3bf55af8b946",
+    "adblock.txt": "920496b2451f646c502f5c08898454d5ed89c34d0eade467e15b77d7d31008fa",
+    "signed.json": "20279296903699db1cccb2b83c88b05426f83226b8acd3a785c7dd81c9293c0e"
   }
 }

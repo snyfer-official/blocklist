@@ -1,8 +1,8 @@
 # Snyfer Blocklist
 # Copyright 2026 Snyfer — https://snyfer.com
 # License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-# Source updated: 2026-12-23T07:34:17.284Z
-# Domains: 20502
+# Source updated: 2026-12-24T07:34:18.434Z
+# Domains: 20704
 # https://github.com/snyfer-official/blocklist
 0.0.0.0 0-trace.cc
 0.0.0.0 07939.com
@@ -65,6 +65,7 @@
 0.0.0.0 24markets.com
 0.0.0.0 24uurkrediet.com
 0.0.0.0 24x7robo.com
+0.0.0.0 24xforex.com
 0.0.0.0 26727-cdn-satoshilabs.com
 0.0.0.0 27lytes.cfd
 0.0.0.0 28337-cdn-satoshilabs.com
@@ -91,6 +92,7 @@
 0.0.0.0 360trustedmarket.live
 0.0.0.0 365ai.online
 0.0.0.0 365falcon.com
+0.0.0.0 365markets.com
 0.0.0.0 365ufarm.com
 0.0.0.0 369tradex.com
 0.0.0.0 39apple.ru
@@ -122,6 +124,7 @@
 0.0.0.0 559aa.me
 0.0.0.0 55aiagents.com
 0.0.0.0 59937-cdn-satoshilabs.com
+0.0.0.0 5capital.com
 0.0.0.0 5foldstrade.com
 0.0.0.0 5t5.com
 0.0.0.0 5win.games
@@ -222,6 +225,7 @@
 0.0.0.0 abrogate.info
 0.0.0.0 abselmarkets.com
 0.0.0.0 absolutebase.com
+0.0.0.0 absystem.pro
 0.0.0.0 abtcoin.org
 0.0.0.0 abtcoin.vip
 0.0.0.0 abtrade.pro
@@ -330,6 +334,7 @@
 0.0.0.0 acvainvesting.ca
 0.0.0.0 acvamm.com
 0.0.0.0 adagio-ca.com
+0.0.0.0 adamant-invest.com
 0.0.0.0 adaptivewealthmodel.com
 0.0.0.0 adastralimited.com
 0.0.0.0 additivejeweltechkz.com
@@ -404,6 +409,7 @@
 0.0.0.0 aetheristrading.com
 0.0.0.0 aethirmen.com
 0.0.0.0 aexchains.com
+0.0.0.0 afex-capital.com
 0.0.0.0 afexmarketsltd.com
 0.0.0.0 afexmarketsltd.it
 0.0.0.0 afexmel.it
@@ -712,6 +718,7 @@
 0.0.0.0 allegro-investment.com
 0.0.0.0 allenbygroup.com
 0.0.0.0 alleskrediet.com
+0.0.0.0 allfinagroup.pro
 0.0.0.0 alliancecryptofxtrade.com
 0.0.0.0 allianceglobalholdingsltd.org
 0.0.0.0 alliancegrowth.pro
@@ -733,6 +740,7 @@
 0.0.0.0 allthingslemon.io
 0.0.0.0 alltimeavailablefxmature.com
 0.0.0.0 alltopinvest.com
+0.0.0.0 alltrades24.com
 0.0.0.0 alltraltd.pro
 0.0.0.0 allvisiontrading.com
 0.0.0.0 allwlthstrategies.pro
@@ -787,6 +795,7 @@
 0.0.0.0 alphaengine.bot
 0.0.0.0 alphaengine.lol
 0.0.0.0 alphaeuropecfd.com
+0.0.0.0 alphaexchange.net
 0.0.0.0 alphaflicx.com
 0.0.0.0 alphaflicx.ltd
 0.0.0.0 alphaflicx.net
@@ -846,6 +855,7 @@
 0.0.0.0 alpivesta.net
 0.0.0.0 alpnesgta6.xyz
 0.0.0.0 alpscon.ai
+0.0.0.0 alpsmarkets.com
 0.0.0.0 alquity-investments.uk
 0.0.0.0 alr-cure.link
 0.0.0.0 alrminer.com
@@ -861,6 +871,7 @@
 0.0.0.0 altarapremiumventures.xyz
 0.0.0.0 altarawealthcore.com
 0.0.0.0 altaris.hk
+0.0.0.0 altavicsgroup.com
 0.0.0.0 altcoinbased.com
 0.0.0.0 altcoinfxtrades.pro
 0.0.0.0 altcoinpumphorizon.org
@@ -920,6 +931,7 @@
 0.0.0.0 alvine-groups.com
 0.0.0.0 alvingate.com
 0.0.0.0 alzeyarathealthclinic.com
+0.0.0.0 am-caladium.lu
 0.0.0.0 am-elated.com
 0.0.0.0 am-onehk.com
 0.0.0.0 am4x.com
@@ -942,6 +954,8 @@
 0.0.0.0 amazoneccc.cc
 0.0.0.0 amazonia-investing.com
 0.0.0.0 amber-tradepro.com
+0.0.0.0 ambersgate-global.digital
+0.0.0.0 ambersgate-global.org
 0.0.0.0 ambersgate.global
 0.0.0.0 amberwoodroutek.com
 0.0.0.0 ambientresearch.co
@@ -1327,7 +1341,9 @@
 0.0.0.0 armorica-invest.com
 0.0.0.0 armotors.pro
 0.0.0.0 aromixvenor.com
+0.0.0.0 arongroups.co
 0.0.0.0 aropscenter.com
+0.0.0.0 arotrade.com
 0.0.0.0 arrcoin.net
 0.0.0.0 arrelia.online
 0.0.0.0 arrowtradefx.com
@@ -1385,6 +1401,7 @@
 0.0.0.0 ashbrookliving.com
 0.0.0.0 ashchaincapital.com
 0.0.0.0 ashfordcapitals.com
+0.0.0.0 ashfordinvestments.com
 0.0.0.0 ashfordwells.com
 0.0.0.0 ashfordwells.net
 0.0.0.0 ashforgecapital.com
@@ -1427,6 +1444,7 @@
 0.0.0.0 assetflowtrends.com
 0.0.0.0 assetflutter.com
 0.0.0.0 assetgaininvestment.com
+0.0.0.0 assetgroup.io
 0.0.0.0 assetgrowthltd.com
 0.0.0.0 assetholdltd.com
 0.0.0.0 assethubinvest.com
@@ -1630,6 +1648,7 @@
 0.0.0.0 auremontcapitals.com
 0.0.0.0 aurenfin.com
 0.0.0.0 aurensthelivix.com
+0.0.0.0 aurenta.finance
 0.0.0.0 aureo-finoble.com
 0.0.0.0 aureogames.com
 0.0.0.0 aureon-corevix.net
@@ -1677,6 +1696,7 @@
 0.0.0.0 auronexoilgas.com
 0.0.0.0 auronyfy.com
 0.0.0.0 aurora-trade.io
+0.0.0.0 aurora-trade.ltd
 0.0.0.0 aurorafinanzen.com
 0.0.0.0 aurorake.com
 0.0.0.0 aurorastocks.com
@@ -1923,6 +1943,7 @@
 0.0.0.0 balitrade.online
 0.0.0.0 balono.com
 0.0.0.0 banationgroup.com
+0.0.0.0 bancdebinary.com
 0.0.0.0 bancroftinvest.com
 0.0.0.0 banexselectives.com
 0.0.0.0 bangcas.com
@@ -1986,6 +2007,7 @@
 0.0.0.0 bbaymsk.vip
 0.0.0.0 bbbqq.xyz
 0.0.0.0 bbh-fixedincome.com
+0.0.0.0 bbinary.com
 0.0.0.0 bbtprimemarkets.com
 0.0.0.0 bc-aff.top
 0.0.0.0 bc-game.cam
@@ -2029,6 +2051,7 @@
 0.0.0.0 beaconmeritanza.com
 0.0.0.0 beacons-mine.com
 0.0.0.0 beacox.com
+0.0.0.0 bealgo.com
 0.0.0.0 beambroker.net
 0.0.0.0 beanbun.one
 0.0.0.0 beandrivin.net
@@ -2300,6 +2323,7 @@
 0.0.0.0 binaryprime.online
 0.0.0.0 binarysatisfaction.com
 0.0.0.0 binaryspacetrade.com
+0.0.0.0 binaryuno.com
 0.0.0.0 binarywealthplatform.com
 0.0.0.0 binatex.com
 0.0.0.0 binatextrades.com
@@ -2492,6 +2516,7 @@
 0.0.0.0 bitelity.cc
 0.0.0.0 bitelity.com
 0.0.0.0 bitelity.net
+0.0.0.0 bitelon.com
 0.0.0.0 bitenyx.com
 0.0.0.0 biteqs.com
 0.0.0.0 biterest.com
@@ -2556,6 +2581,7 @@
 0.0.0.0 bitfpro.org
 0.0.0.0 bitfund-invest.org
 0.0.0.0 bitfundpays.com
+0.0.0.0 bitfxmarkets.com
 0.0.0.0 bitgainoptions.com
 0.0.0.0 bitgaintrade.com
 0.0.0.0 bitgapsai.com
@@ -3029,6 +3055,7 @@
 0.0.0.0 blueportinvest.com
 0.0.0.0 blueprimecapitals.com
 0.0.0.0 blueprint-world.com
+0.0.0.0 blueprintglobalpartners.com
 0.0.0.0 bluequbit.org
 0.0.0.0 bluequbitai.ca
 0.0.0.0 bluerik-capitals.xyz
@@ -3184,6 +3211,7 @@
 0.0.0.0 braveminerlimited.com
 0.0.0.0 bravermere-trust.org
 0.0.0.0 braviatrade.org
+0.0.0.0 bravoinvest.ltd
 0.0.0.0 bravonexmarkets.com
 0.0.0.0 bravoraexpert.com
 0.0.0.0 bravotradex.live
@@ -3566,6 +3594,7 @@
 0.0.0.0 caglobalchain.com
 0.0.0.0 cairnloan.com
 0.0.0.0 caixa-casino.com
+0.0.0.0 caladium.lu
 0.0.0.0 calcivisltd.com
 0.0.0.0 caldera.trade
 0.0.0.0 calderawin.co.uk
@@ -3577,6 +3606,7 @@
 0.0.0.0 caligo.top
 0.0.0.0 calistatrade.com
 0.0.0.0 call4trade.com
+0.0.0.0 callanor.com
 0.0.0.0 callassists.com
 0.0.0.0 callistofx.com
 0.0.0.0 calowex.com
@@ -3637,6 +3667,7 @@
 0.0.0.0 capital-liquidity.com
 0.0.0.0 capital-oilenergy.net
 0.0.0.0 capital-point.net
+0.0.0.0 capital-trade.eu
 0.0.0.0 capital-tradefund.net
 0.0.0.0 capital-tradenergy.com
 0.0.0.0 capital-trading-group.com
@@ -3647,6 +3678,7 @@
 0.0.0.0 capital20online.com
 0.0.0.0 capital360.ru
 0.0.0.0 capital4x.com
+0.0.0.0 capital88.com
 0.0.0.0 capitalaccessreturns.com
 0.0.0.0 capitalaegistrad.com
 0.0.0.0 capitalai-ltd.com
@@ -3706,6 +3738,7 @@
 0.0.0.0 capitalpayinc.com
 0.0.0.0 capitalpaytrades.org
 0.0.0.0 capitalpeak.com.au
+0.0.0.0 capitalprotrade.com
 0.0.0.0 capitalracegloballtd.ltd
 0.0.0.0 capitalremithub.com
 0.0.0.0 capitalreserveltd.com
@@ -3831,6 +3864,7 @@
 0.0.0.0 cassia-specials.com
 0.0.0.0 castilage.com
 0.0.0.0 castlecoin.online
+0.0.0.0 castleforbeswealth.com
 0.0.0.0 castlestradefx.com
 0.0.0.0 castlewoodestateslimited.com
 0.0.0.0 casvax.com
@@ -3919,6 +3953,7 @@
 0.0.0.0 celfixup.org
 0.0.0.0 celflixup.org
 0.0.0.0 celibit.com
+0.0.0.0 celineinvest.pro
 0.0.0.0 celorintrade.fyi
 0.0.0.0 celtaforgecapital.com
 0.0.0.0 cenatsino.com
@@ -4297,6 +4332,7 @@
 0.0.0.0 coinbasix.com
 0.0.0.0 coinbaze.click
 0.0.0.0 coinbct.com
+0.0.0.0 coinbe.net
 0.0.0.0 coinbellfct.com
 0.0.0.0 coinbene.io
 0.0.0.0 coinbitlotr.com
@@ -4815,6 +4851,7 @@
 0.0.0.0 crogrew.com
 0.0.0.0 cronetrium-system-fr.com
 0.0.0.0 crontix.com
+0.0.0.0 croowdfund.pl
 0.0.0.0 cropmine.com
 0.0.0.0 cropmines.com
 0.0.0.0 crowd-base.com
@@ -5040,6 +5077,7 @@
 0.0.0.0 cryptotoptrade.com
 0.0.0.0 cryptotrad.vip
 0.0.0.0 cryptotrade.company
+0.0.0.0 cryptotradecorp.com
 0.0.0.0 cryptotradepro.org
 0.0.0.0 cryptotradon.com
 0.0.0.0 cryptotrust.vip
@@ -5263,6 +5301,7 @@
 0.0.0.0 daws69.it
 0.0.0.0 dax-open.com
 0.0.0.0 daxiapro.com
+0.0.0.0 daxiron.com
 0.0.0.0 daxlorizsweden.com
 0.0.0.0 daxopen-app.com
 0.0.0.0 daxopen.com
@@ -5522,6 +5561,7 @@
 0.0.0.0 dgecoins.top
 0.0.0.0 dgqex.com
 0.0.0.0 dgqexek.com
+0.0.0.0 dgxltd.com
 0.0.0.0 diabasecoin.com
 0.0.0.0 diablocrypt.com
 0.0.0.0 diafanopermutazgo.com
@@ -5642,11 +5682,13 @@
 0.0.0.0 dinarvest.com
 0.0.0.0 dincvadesem.com
 0.0.0.0 dineroextractors.com
+0.0.0.0 dinerolibre.com
 0.0.0.0 dineromarkets.com
 0.0.0.0 dinexion-official.org
 0.0.0.0 dinwex.com
 0.0.0.0 direct-lening.com
 0.0.0.0 direct-web.su
+0.0.0.0 directasim.top
 0.0.0.0 directbullion-official.com
 0.0.0.0 directdeliveryofficaillogistics.com
 0.0.0.0 directiveex.com
@@ -5788,6 +5830,7 @@
 0.0.0.0 dovmarkets.org
 0.0.0.0 dovvvo.com
 0.0.0.0 dowcoin.io
+0.0.0.0 dowmarkets.com
 0.0.0.0 downbitexperts.ltd
 0.0.0.0 doxfundchain.net
 0.0.0.0 doyos.com
@@ -6014,6 +6057,7 @@
 0.0.0.0 earnmatrixpro.com
 0.0.0.0 earnstock.org
 0.0.0.0 earnwealthtrades.org
+0.0.0.0 earston.com
 0.0.0.0 eastgateinvestment.com
 0.0.0.0 eastvex.com
 0.0.0.0 easy-algox.com
@@ -6036,6 +6080,7 @@
 0.0.0.0 easynetfinancebnk.com
 0.0.0.0 easyoptiontrade.live
 0.0.0.0 easystocks.org
+0.0.0.0 easytrade.biz
 0.0.0.0 easytrademarkets.com
 0.0.0.0 easytradeus.com
 0.0.0.0 easytradingol.com
@@ -6117,6 +6162,7 @@
 0.0.0.0 edxmhubs.com
 0.0.0.0 edxmvip.com
 0.0.0.0 edxmxicc.com
+0.0.0.0 eeee.com
 0.0.0.0 eegox.com
 0.0.0.0 een.cc
 0.0.0.0 eetxkk.com
@@ -6146,8 +6192,10 @@
 0.0.0.0 ehoxohsk.top
 0.0.0.0 eicash.com
 0.0.0.0 eiczp.com
+0.0.0.0 eigercinc.com
 0.0.0.0 eightcap.com
 0.0.0.0 eightcap.ltd
+0.0.0.0 eigkker.com
 0.0.0.0 einteractivecopy.com
 0.0.0.0 eiowertyu.top
 0.0.0.0 eireloans.com
@@ -6342,6 +6390,7 @@
 0.0.0.0 emberprime.com
 0.0.0.0 embessin.com
 0.0.0.0 emctrading.com
+0.0.0.0 emdcapital.com
 0.0.0.0 emerald-invests.com
 0.0.0.0 emeraldglobal-investment.com
 0.0.0.0 emeraldholdingsltd.com
@@ -6550,6 +6599,7 @@
 0.0.0.0 eternalslots-australia.com
 0.0.0.0 eterwealthltd.cc
 0.0.0.0 etfcoin.co
+0.0.0.0 etfmatic.com
 0.0.0.0 etfswappresale.com
 0.0.0.0 etgny.com
 0.0.0.0 eth-99.vip
@@ -6604,12 +6654,15 @@
 0.0.0.0 eurocorporate-asset-management.com
 0.0.0.0 eurocorporatebank.com
 0.0.0.0 eurofins-agence.com
+0.0.0.0 eurofx.trade
 0.0.0.0 eurogpb.com
+0.0.0.0 euroinvests.com
 0.0.0.0 euronovaaiie.com
 0.0.0.0 europe-coins.ltd
 0.0.0.0 euroquantumsweden.com
 0.0.0.0 eurotrade.finance
 0.0.0.0 eurotrade24-cfds.com
+0.0.0.0 eurotrades.com
 0.0.0.0 eutradex.cc
 0.0.0.0 euu.cc
 0.0.0.0 euv.cc
@@ -6629,10 +6682,12 @@
 0.0.0.0 everalrising.com
 0.0.0.0 evercredpartners.com
 0.0.0.0 evercrest-investments.com
+0.0.0.0 evercrest.capital
 0.0.0.0 evercrestmarket.com
 0.0.0.0 evercrestmiming.com
 0.0.0.0 evercrestmining.com
 0.0.0.0 everdaleholdingslimited.org
+0.0.0.0 everestbtc.com
 0.0.0.0 everestdigital.xyz
 0.0.0.0 everestrust.blogspot.com
 0.0.0.0 everesttradingltd.com
@@ -6691,6 +6746,7 @@
 0.0.0.0 evsstackingtrade.com
 0.0.0.0 evulus.org
 0.0.0.0 ew-investment.com
+0.0.0.0 ewa-trading.com
 0.0.0.0 ewallet-meta.com
 0.0.0.0 ewaxbit.net
 0.0.0.0 ewealth-investment.com
@@ -6702,6 +6758,7 @@
 0.0.0.0 exaclbwebs.com
 0.0.0.0 exakubusinessclub.com
 0.0.0.0 exbep.com
+0.0.0.0 exbino.com
 0.0.0.0 exbiom.com
 0.0.0.0 exbitco.com
 0.0.0.0 excaliburx.live
@@ -7181,6 +7238,7 @@
 0.0.0.0 finapactglobal.net
 0.0.0.0 finariagroup.com
 0.0.0.0 finarionaxi.fr
+0.0.0.0 finarix.com
 0.0.0.0 finaso.se
 0.0.0.0 finassetsco.com
 0.0.0.0 finassetshub.com
@@ -7196,6 +7254,7 @@
 0.0.0.0 finbridge.one
 0.0.0.0 finbridge.tw
 0.0.0.0 fincarefxpro.com
+0.0.0.0 fincloud.center
 0.0.0.0 fincngroups.space
 0.0.0.0 fincoinax.com
 0.0.0.0 fincolawct.com
@@ -7218,6 +7277,7 @@
 0.0.0.0 finetcapitals.com
 0.0.0.0 finetras.app
 0.0.0.0 finetras.com
+0.0.0.0 finetras.net
 0.0.0.0 finex.markets
 0.0.0.0 finexa.me
 0.0.0.0 finexbox.com
@@ -7233,17 +7293,21 @@
 0.0.0.0 finio24.com
 0.0.0.0 finitefin.com
 0.0.0.0 finitestrides.com
+0.0.0.0 finixcapital.com
 0.0.0.0 finixobrain.net
 0.0.0.0 finixtopmarkets.live
 0.0.0.0 finixure.com
+0.0.0.0 finlay.io
 0.0.0.0 finlenddach.de
 0.0.0.0 finloyren.com
+0.0.0.0 finmaxbo.com
 0.0.0.0 finmost24.ru
 0.0.0.0 finnosure.com
 0.0.0.0 finnova-limited.com
 0.0.0.0 finnova-limited.net
 0.0.0.0 finnova-limited.org
 0.0.0.0 finnvera500plus.com
+0.0.0.0 finoafx.com
 0.0.0.0 finoglob.com
 0.0.0.0 finoprise-gruppen.com
 0.0.0.0 finoracapitalmarkets.com
@@ -7554,6 +7618,7 @@
 0.0.0.0 forexcleantrading.com
 0.0.0.0 forexfuturesmarket.com
 0.0.0.0 forexfxm.com
+0.0.0.0 forexgrand.com
 0.0.0.0 forexhesap.com
 0.0.0.0 forexlions.com
 0.0.0.0 forexlistenoire.fr
@@ -7597,6 +7662,7 @@
 0.0.0.0 fortismarket.com
 0.0.0.0 fortismeridiancapital.com
 0.0.0.0 fortispar.com
+0.0.0.0 fortissio.com
 0.0.0.0 fortivestcapital.com
 0.0.0.0 fortivesttrade.org
 0.0.0.0 fortivestx.com
@@ -7746,6 +7812,7 @@
 0.0.0.0 fruenza.info
 0.0.0.0 fruenza.net
 0.0.0.0 fruiter-resso-ai.com
+0.0.0.0 frun-invest.com
 0.0.0.0 frusp.cc
 0.0.0.0 fs2969.com
 0.0.0.0 fsasvg.com
@@ -7886,6 +7953,7 @@
 0.0.0.0 fxcentrolt.com
 0.0.0.0 fxcg.com
 0.0.0.0 fxcglobal.net
+0.0.0.0 fxcm.com
 0.0.0.0 fxcmab.com
 0.0.0.0 fxcmarketltdcomp.com
 0.0.0.0 fxcmaxx.com
@@ -7978,6 +8046,7 @@
 0.0.0.0 gainwhealfundslimited.com
 0.0.0.0 gaitameonlinenex.com
 0.0.0.0 galacapital.net
+0.0.0.0 galafee.com
 0.0.0.0 galaticexchange.com
 0.0.0.0 galatraders.com
 0.0.0.0 galawork.site
@@ -8031,6 +8100,7 @@
 0.0.0.0 gateexwebs.com
 0.0.0.0 gateinsure.co.uk
 0.0.0.0 gatekept.io
+0.0.0.0 gatesib.com
 0.0.0.0 gatesprof.com
 0.0.0.0 gatewayat.com
 0.0.0.0 gatrixcapital.com
@@ -8470,6 +8540,7 @@
 0.0.0.0 goexbit.com
 0.0.0.0 goferex.com
 0.0.0.0 gofrontiercapitals.com
+0.0.0.0 gofx.com
 0.0.0.0 gogamb.at
 0.0.0.0 gogoaitrading.com
 0.0.0.0 gogohsk.top
@@ -9064,6 +9135,7 @@
 0.0.0.0 handsworthadvisory.com
 0.0.0.0 hanfcl.com
 0.0.0.0 hankofxmarket.com
+0.0.0.0 hansainvestment.com
 0.0.0.0 hanse-kapital.com
 0.0.0.0 happylife.pro
 0.0.0.0 hapsengconsolidateberhad.com
@@ -9275,6 +9347,7 @@
 0.0.0.0 hgagencypro.com
 0.0.0.0 hgp9k7z8d.vip
 0.0.0.0 hgtradingca.com
+0.0.0.0 hh-beratung.com
 0.0.0.0 hh2020.net
 0.0.0.0 hhhe.bar
 0.0.0.0 hhhe.fyi
@@ -9667,6 +9740,7 @@
 0.0.0.0 illuminatetrade.com
 0.0.0.0 ilumaconcept.com
 0.0.0.0 ilumaconcept.net
+0.0.0.0 im-global.cm
 0.0.0.0 im-vivo.org
 0.0.0.0 imacadworldwide.com
 0.0.0.0 imanis-group.com
@@ -9767,6 +9841,7 @@
 0.0.0.0 infinites-trade.net
 0.0.0.0 infinitetradesco.com
 0.0.0.0 infinitexis.com
+0.0.0.0 infinitrade.com
 0.0.0.0 infinityinsurance.eu
 0.0.0.0 infinityinvest.io
 0.0.0.0 infinitymaxedge.co
@@ -9922,6 +9997,7 @@
 0.0.0.0 invest-bank.net
 0.0.0.0 invest-cmc20.com
 0.0.0.0 invest-ehub.com
+0.0.0.0 invest-flow.io
 0.0.0.0 invest-loan.com
 0.0.0.0 invest-page.ru
 0.0.0.0 invest-prime.io
@@ -9950,6 +10026,7 @@
 0.0.0.0 investime-capital.ru
 0.0.0.0 investing-coin.com
 0.0.0.0 investing-in.ltd
+0.0.0.0 investingcapital.com
 0.0.0.0 investingclever.com
 0.0.0.0 investingib.com
 0.0.0.0 investio-ai.com
@@ -10129,6 +10206,7 @@
 0.0.0.0 ivelistrade72.com
 0.0.0.0 ivgcapital.com
 0.0.0.0 ivorykapitmoor.trade
+0.0.0.0 ivoryoption.com
 0.0.0.0 ivotesr.com
 0.0.0.0 iwebcoin.com
 0.0.0.0 iwifinancial.com
@@ -10151,6 +10229,7 @@
 0.0.0.0 jacksy777.us
 0.0.0.0 jadebet.gl
 0.0.0.0 jadetrax.live
+0.0.0.0 jafx.com
 0.0.0.0 jagotrack.com
 0.0.0.0 jambowallet.one
 0.0.0.0 jamestradinggroup.com
@@ -10358,6 +10437,7 @@
 0.0.0.0 kazewin.io
 0.0.0.0 kazowin.com
 0.0.0.0 kbcapitalltd.com
+0.0.0.0 kbcapitals.com
 0.0.0.0 kcapital.net
 0.0.0.0 kcex-eth.com
 0.0.0.0 kdn28b.icu
@@ -10458,6 +10538,7 @@
 0.0.0.0 kingstontrading.com
 0.0.0.0 kingswellglobal.com
 0.0.0.0 kinvaex.com
+0.0.0.0 kinzey.com
 0.0.0.0 kiomg.com
 0.0.0.0 kirenagainvest.com
 0.0.0.0 kiropex.com
@@ -10594,6 +10675,8 @@
 0.0.0.0 kroi-invest.com
 0.0.0.0 kronex.top
 0.0.0.0 kronexcapital.com
+0.0.0.0 kronhorst-kredit.de
+0.0.0.0 kronhorst-online.de
 0.0.0.0 kronxkings.us
 0.0.0.0 kronxslot.us
 0.0.0.0 krug-ulagrina.co
@@ -10632,6 +10715,7 @@
 0.0.0.0 kuamax.com
 0.0.0.0 kuavdin.info
 0.0.0.0 kuberamarkets.com
+0.0.0.0 kucoin.com
 0.0.0.0 kudrex.com
 0.0.0.0 kuecex.com
 0.0.0.0 kuehax.com
@@ -10682,6 +10766,7 @@
 0.0.0.0 labrotex.com
 0.0.0.0 labrys-pro.io
 0.0.0.0 laburberhemah-my.com
+0.0.0.0 lacambreassetmgt.com
 0.0.0.0 laedfordkey.com
 0.0.0.0 lafcb.com
 0.0.0.0 lafontaine.finance
@@ -10729,6 +10814,7 @@
 0.0.0.0 lbma-xau.pro
 0.0.0.0 lbnqyib.top
 0.0.0.0 lbx.com
+0.0.0.0 lcm-global.com
 0.0.0.0 lcode.ma
 0.0.0.0 lcp.global
 0.0.0.0 ldfx.net
@@ -10797,6 +10883,7 @@
 0.0.0.0 legitcryptoexchange.com
 0.0.0.0 legitdogemining.com
 0.0.0.0 legitpromining.com
+0.0.0.0 leinegroup.org
 0.0.0.0 lemebit.com
 0.0.0.0 lemofax.com
 0.0.0.0 lemopex.com
@@ -10850,6 +10937,7 @@
 0.0.0.0 lftrade.co
 0.0.0.0 lgmcorp.com
 0.0.0.0 lgmmarkets.com
+0.0.0.0 lgquantichft-fund.com
 0.0.0.0 lgquantichft.com
 0.0.0.0 lhoui.cc
 0.0.0.0 lhpireland.com
@@ -11244,6 +11332,8 @@
 0.0.0.0 m1vest-portal.ltd
 0.0.0.0 m2.sale
 0.0.0.0 m2recovered.com
+0.0.0.0 m4-markets-latam.vercel.app
+0.0.0.0 m4-platform.com
 0.0.0.0 maca-group.org
 0.0.0.0 maclear.ch
 0.0.0.0 macquariecapital.netlify.app
@@ -11340,6 +11430,7 @@
 0.0.0.0 mappedswap.com
 0.0.0.0 marathonminer.com
 0.0.0.0 marblezinsara.net
+0.0.0.0 marbrisse.com
 0.0.0.0 marcjacobsm.top
 0.0.0.0 marenvault-institute.com
 0.0.0.0 marewin.com
@@ -11370,6 +11461,7 @@
 0.0.0.0 marketaccesslimited.net
 0.0.0.0 marketbridgeltd.com
 0.0.0.0 marketcapitalpro.com
+0.0.0.0 marketdirectlimited.com
 0.0.0.0 marketexpertgroup.co.uk
 0.0.0.0 marketflowgridz.top
 0.0.0.0 marketflows.icu
@@ -11860,6 +11952,7 @@
 0.0.0.0 mirrormoontrading.com
 0.0.0.0 mirrubinotrx.com
 0.0.0.0 mirwd.com
+0.0.0.0 mistral-hldg-gestion.com
 0.0.0.0 mistyswap.com
 0.0.0.0 mitaxcoin.com
 0.0.0.0 miterlypro.com
@@ -12094,6 +12187,7 @@
 0.0.0.0 mugamb.com
 0.0.0.0 mukah-rendholm.com
 0.0.0.0 mulastar.com
+0.0.0.0 mullandfraser.com
 0.0.0.0 multi-miner.biz
 0.0.0.0 multiaccuratetradeworld.com
 0.0.0.0 multiassetfirm.com
@@ -12541,6 +12635,7 @@
 0.0.0.0 nextradeltd.com
 0.0.0.0 nextradextra.com
 0.0.0.0 nextrading.ai
+0.0.0.0 nextrize.org
 0.0.0.0 nexturebit.xyz
 0.0.0.0 nextwaymkt.com
 0.0.0.0 nextwealthprofit.org
@@ -12787,6 +12882,7 @@
 0.0.0.0 novaquantpro.com
 0.0.0.0 novaridgeassets.com
 0.0.0.0 novariontrade.icu
+0.0.0.0 novaris-capitallimited.cfd
 0.0.0.0 novarisecapital.pro
 0.0.0.0 novarispoint.live
 0.0.0.0 novarixflexai.net
@@ -12815,6 +12911,7 @@
 0.0.0.0 novavestcapital.net
 0.0.0.0 novaxchange.live
 0.0.0.0 novaxplay.com
+0.0.0.0 novelli365.com
 0.0.0.0 novelvico.com
 0.0.0.0 noven-trix.com
 0.0.0.0 novenance.us
@@ -12944,6 +13041,7 @@
 0.0.0.0 obmenik.org
 0.0.0.0 obmenza.com
 0.0.0.0 obohfx.com
+0.0.0.0 obsidian-group.org
 0.0.0.0 ocbc-malaysia.com
 0.0.0.0 oceanfx.io
 0.0.0.0 oceanictrustholdings.com
@@ -13056,6 +13154,7 @@
 0.0.0.0 omlacoins.com
 0.0.0.0 omnex.vip
 0.0.0.0 omniprimeswap.com
+0.0.0.0 omnis-invest.xyz
 0.0.0.0 omnitrdex.com
 0.0.0.0 omnivesta.ltd
 0.0.0.0 omnixbits.com
@@ -13093,6 +13192,7 @@
 0.0.0.0 onechaincapital.com
 0.0.0.0 oneclickinvest.org
 0.0.0.0 onedice.pro
+0.0.0.0 onefutursociety.com
 0.0.0.0 onefxclub.info
 0.0.0.0 onefxclub.net
 0.0.0.0 onegamb.at
@@ -13130,6 +13230,7 @@
 0.0.0.0 onlineprotrade.com
 0.0.0.0 onlineprotrades.com
 0.0.0.0 onlinetims-tvglobal.com
+0.0.0.0 onlinetraderacademy.com
 0.0.0.0 onltrdpro.com
 0.0.0.0 onnchainn.com
 0.0.0.0 onocafb.top
@@ -13214,6 +13315,7 @@
 0.0.0.0 optimaxtrd.online
 0.0.0.0 optimining.live
 0.0.0.0 optimumfinancehub.com
+0.0.0.0 optimumtradefinance.com
 0.0.0.0 optimusaltrd.com
 0.0.0.0 optimusproftx.com
 0.0.0.0 optimuswealth-limited.com
@@ -13279,10 +13381,12 @@
 0.0.0.0 orbitxassets.com
 0.0.0.0 orbitxtradingfx.com
 0.0.0.0 orbstrategies.com
+0.0.0.0 orchaintrade.com
 0.0.0.0 ordefocoassetmanagement.com
 0.0.0.0 order-trezor.io
 0.0.0.0 ordertask.cc
 0.0.0.0 ordertasks.shop
+0.0.0.0 oreamarkets.com
 0.0.0.0 oreodex.com
 0.0.0.0 oreon.dev
 0.0.0.0 orevance.com
@@ -13350,6 +13454,7 @@
 0.0.0.0 ovaroexg.com
 0.0.0.0 oveodex.com
 0.0.0.0 overpago.com
+0.0.0.0 overseatrades.com
 0.0.0.0 ovexbet.com
 0.0.0.0 ovfinance.com
 0.0.0.0 oviolimp.com
@@ -13580,6 +13685,7 @@
 0.0.0.0 pelaburan-maraberhad.com
 0.0.0.0 pelbrw.top
 0.0.0.0 pelkruvilanz.es
+0.0.0.0 pellegrincorp.com
 0.0.0.0 pembal-holdings.com
 0.0.0.0 penbit.io
 0.0.0.0 pendoxa.com
@@ -13613,6 +13719,7 @@
 0.0.0.0 perobit.com
 0.0.0.0 perotex.com
 0.0.0.0 perpflow.top
+0.0.0.0 perry-martin.com
 0.0.0.0 persimmontrades.com
 0.0.0.0 persius-ag.com
 0.0.0.0 personal-room24.com
@@ -13687,6 +13794,7 @@
 0.0.0.0 pimmtf.com
 0.0.0.0 pimpyourtradingtradingroom.com
 0.0.0.0 pinaccle-crestinvestment.com
+0.0.0.0 pinacle-cresstinvestment.com
 0.0.0.0 pinacletrade.co
 0.0.0.0 pinakineliquidity.com
 0.0.0.0 pinance.io
@@ -13707,6 +13815,7 @@
 0.0.0.0 pinnaclepurex.com
 0.0.0.0 pinnacletradesnet.com
 0.0.0.0 pinnacletrustfx.com
+0.0.0.0 pinnacletrustmarkets.com
 0.0.0.0 pinnaclewealth.trade
 0.0.0.0 pinnu.com
 0.0.0.0 pintailglove.today
@@ -14008,6 +14117,7 @@
 0.0.0.0 prevvault.com
 0.0.0.0 prexxbank.com
 0.0.0.0 pri-markets.io
+0.0.0.0 priemuskred.de
 0.0.0.0 primacourierservice.com
 0.0.0.0 primacryptos.com
 0.0.0.0 primalvalue.com
@@ -14031,11 +14141,15 @@
 0.0.0.0 primeapextrade.com
 0.0.0.0 primearb-crypto.com
 0.0.0.0 primeart.org
+0.0.0.0 primeassetholdings.ltd
 0.0.0.0 primeassets-trading.net
+0.0.0.0 primeassetshl.com
 0.0.0.0 primeassetunion.com
 0.0.0.0 primeaura.fi
 0.0.0.0 primeaurasweden.com
 0.0.0.0 primeautoinvest.ru
+0.0.0.0 primeaxismarket.live
+0.0.0.0 primeaxismarkets.net
 0.0.0.0 primeaxismkt.com
 0.0.0.0 primeber-group.com
 0.0.0.0 primebergroup.com
@@ -14065,6 +14179,7 @@
 0.0.0.0 primefinancelimited.net
 0.0.0.0 primefinancetrades.com
 0.0.0.0 primefredium.com
+0.0.0.0 primefrontiercapitals.live
 0.0.0.0 primefunds.net
 0.0.0.0 primefutureassets.com
 0.0.0.0 primefxholdings.com
@@ -14136,6 +14251,7 @@
 0.0.0.0 primeventure.org
 0.0.0.0 primeversebrokerage.com
 0.0.0.0 primevestcopytrd.com
+0.0.0.0 primevestdxcap.com
 0.0.0.0 primevestequity.com
 0.0.0.0 primevestfin.com
 0.0.0.0 primevesthub.com
@@ -14161,6 +14277,7 @@
 0.0.0.0 primeyieldassets.com
 0.0.0.0 primezaim.ru
 0.0.0.0 primostratique.com
+0.0.0.0 primskred.de
 0.0.0.0 primuspacificpartners.com
 0.0.0.0 primuspacificpartners.net
 0.0.0.0 primustradefin.pro
@@ -14176,6 +14293,7 @@
 0.0.0.0 privat-equity.com
 0.0.0.0 privatemarketunlock.uk
 0.0.0.0 prixcoinassets.com
+0.0.0.0 prkred.de
 0.0.0.0 prmledgax.online
 0.0.0.0 prmshareslimited.com
 0.0.0.0 pro-divv.com
@@ -14248,9 +14366,11 @@
 0.0.0.0 profitxbt.pro
 0.0.0.0 profitzen.org
 0.0.0.0 proflippedcoin.com
+0.0.0.0 profundx-vault.click
 0.0.0.0 profundx-vaults.com
 0.0.0.0 profx.ae
 0.0.0.0 profx.pro
+0.0.0.0 profxconnect.com
 0.0.0.0 progaintradex.com
 0.0.0.0 progestrade.com
 0.0.0.0 progressivetrustholdings.com
@@ -14311,6 +14431,7 @@
 0.0.0.0 proxy-77.com
 0.0.0.0 prozyptotrade.com
 0.0.0.0 prplife.com
+0.0.0.0 prudentstockcapital.com
 0.0.0.0 prulkovizan.cfd
 0.0.0.0 prunkelvor-nl.com
 0.0.0.0 prymex-trade.com
@@ -14470,6 +14591,7 @@
 0.0.0.0 quanstumcore.org
 0.0.0.0 quanta-pulse.com
 0.0.0.0 quantacapmarket.trade
+0.0.0.0 quantacfd.com
 0.0.0.0 quantalgometrics.com
 0.0.0.0 quantamcrypto.com
 0.0.0.0 quantango.tech
@@ -14711,8 +14833,10 @@
 0.0.0.0 rare-sats.com
 0.0.0.0 rariblevaultwallet.com
 0.0.0.0 rasewin.gl
+0.0.0.0 rassetmanagement.finance
 0.0.0.0 raster.finance
 0.0.0.0 ratebridge.co.uk
+0.0.0.0 ratesfinder.co.uk
 0.0.0.0 rating-broker.com
 0.0.0.0 ratos.capital
 0.0.0.0 ravioncryptiqai.live
@@ -14828,6 +14952,7 @@
 0.0.0.0 reelveo.org
 0.0.0.0 reevetelssshares.com
 0.0.0.0 reffinessltd.com
+0.0.0.0 reflex-commerce.co
 0.0.0.0 reflex-minepro.org
 0.0.0.0 refundyoursol.com
 0.0.0.0 regal-chains.com
@@ -14842,6 +14967,7 @@
 0.0.0.0 reidax.com
 0.0.0.0 reinefondange.com
 0.0.0.0 rektwin.com
+0.0.0.0 reliaasset.com
 0.0.0.0 relianceforces.net
 0.0.0.0 reliancefxholdings.com
 0.0.0.0 reliancefxmarkets.com
@@ -14864,6 +14990,7 @@
 0.0.0.0 remyinvestments.com
 0.0.0.0 rendaxo.com
 0.0.0.0 rendelioai.net
+0.0.0.0 renditanziait.com
 0.0.0.0 renditix-ai.net
 0.0.0.0 renditixpro.space
 0.0.0.0 rendwex.com
@@ -15094,6 +15221,7 @@
 0.0.0.0 rocketjung.io
 0.0.0.0 rocketshiba.cc
 0.0.0.0 rocketstake.net
+0.0.0.0 rocketstockcapital.com
 0.0.0.0 rocketta.io
 0.0.0.0 rockettoken.trade
 0.0.0.0 rocketzone.net
@@ -15199,6 +15327,7 @@
 0.0.0.0 rrenditixai.it
 0.0.0.0 rrjpro.com
 0.0.0.0 rrtxqq.com
+0.0.0.0 rsb-gmbh.org
 0.0.0.0 rsbond.net
 0.0.0.0 rsinvestlimited.com
 0.0.0.0 rsx.pro
@@ -15252,6 +15381,7 @@
 0.0.0.0 ry1wtjtk.com
 0.0.0.0 ry2ewfpn.com
 0.0.0.0 rydeglobex.com
+0.0.0.0 rydepost.com
 0.0.0.0 rydexcoin.com
 0.0.0.0 ryedex.com
 0.0.0.0 rylmextronuk.com
@@ -15265,6 +15395,7 @@
 0.0.0.0 s9trader.com
 0.0.0.0 saasgov.org
 0.0.0.0 saaxotrade.com
+0.0.0.0 saba.my
 0.0.0.0 sabahi-yieldstead.com
 0.0.0.0 sabiovip7.online
 0.0.0.0 sabitcift-hisse.ltd
@@ -15354,10 +15485,12 @@
 0.0.0.0 sarmat.top
 0.0.0.0 sarodex.com
 0.0.0.0 saros-exchange.com
+0.0.0.0 sartafe-finance.lu
 0.0.0.0 sarvexid.io
 0.0.0.0 sashatrading.com
 0.0.0.0 sasowin.com
 0.0.0.0 satbit.com
+0.0.0.0 satbitprofits.com
 0.0.0.0 satoby.com
 0.0.0.0 satodex.top
 0.0.0.0 satoprotrader.com
@@ -15454,6 +15587,7 @@
 0.0.0.0 secureassetstrading.com
 0.0.0.0 securecryptotrade.com
 0.0.0.0 securedassetvault.com
+0.0.0.0 securedcreditunion.net
 0.0.0.0 secureddex.com
 0.0.0.0 securedfxtplatform.com
 0.0.0.0 securedmcu.com
@@ -15464,7 +15598,9 @@
 0.0.0.0 securefinflows.com
 0.0.0.0 secureinvest.org
 0.0.0.0 securelifedigitalassets.com
+0.0.0.0 secureminefinance.com
 0.0.0.0 secureport-wealth.com
+0.0.0.0 securestockfx.com
 0.0.0.0 securesynthesisevm.io
 0.0.0.0 secureusdt.live
 0.0.0.0 securevaultin.com
@@ -15516,6 +15652,7 @@
 0.0.0.0 senoex.pro
 0.0.0.0 senovan.online
 0.0.0.0 sentimentowl.com
+0.0.0.0 sentinel-capital.co.uk
 0.0.0.0 sentinelcapitalresearch.com
 0.0.0.0 sentlotrade.com
 0.0.0.0 sentryvantagehack.site
@@ -15549,6 +15686,7 @@
 0.0.0.0 setiacapitaltrading.com
 0.0.0.0 setiacorps.com
 0.0.0.0 setronshares.com
+0.0.0.0 settecm-group.io
 0.0.0.0 settecmanagement.cm
 0.0.0.0 setup-ledger.live
 0.0.0.0 seugax.com
@@ -15663,6 +15801,7 @@
 0.0.0.0 silverforgenetwork.org
 0.0.0.0 silverglobalinvestment.com
 0.0.0.0 silverglobalinvestments.com
+0.0.0.0 silverglobe.ltd
 0.0.0.0 silverlinepartners.net
 0.0.0.0 silversigs-innovation.live
 0.0.0.0 silvertret.com
@@ -15733,6 +15872,7 @@
 0.0.0.0 skycrestvaltrio.org
 0.0.0.0 skyerabank.com
 0.0.0.0 skyfortprimex.net
+0.0.0.0 skyglobalcap.co
 0.0.0.0 skygrandlegacy.com
 0.0.0.0 skyhigh-traders.com
 0.0.0.0 skyiong.com
@@ -15743,6 +15883,7 @@
 0.0.0.0 skylinefx.org
 0.0.0.0 skylinewavefortress.online
 0.0.0.0 skylinkmarkets.com
+0.0.0.0 skymont-investimenti.com
 0.0.0.0 skynexflow.com
 0.0.0.0 skypacts.com
 0.0.0.0 skyren.io
@@ -15759,6 +15900,7 @@
 0.0.0.0 skyybluetrades.com
 0.0.0.0 skz.cc
 0.0.0.0 slabu.com
+0.0.0.0 sleefe-knetium.com
 0.0.0.0 sljuie.com
 0.0.0.0 slogem.com
 0.0.0.0 slotcas.com
@@ -15811,6 +15953,7 @@
 0.0.0.0 smartinvestinit.net
 0.0.0.0 smartinvestment-solution.cc
 0.0.0.0 smartinvestment-solution.org
+0.0.0.0 smartlivetrades.live
 0.0.0.0 smartmagnetic.net
 0.0.0.0 smartmegaexpert.pro
 0.0.0.0 smartminers.biz
@@ -15929,6 +16072,7 @@
 0.0.0.0 solidrockes.com
 0.0.0.0 solidstable-growth.com
 0.0.0.0 solidstockltd.com
+0.0.0.0 solidumlucrative.com
 0.0.0.0 solitudedigital.com
 0.0.0.0 sollayer.xyz
 0.0.0.0 solming.com
@@ -16343,10 +16487,12 @@
 0.0.0.0 stako365.com
 0.0.0.0 staloncreditsu.net
 0.0.0.0 stanance.com
+0.0.0.0 stanbicfxtrade.click
 0.0.0.0 stanbicprimetrade.com
 0.0.0.0 standardassetlimited.com
 0.0.0.0 standardassetsfin.com
 0.0.0.0 standardassettrade.com
+0.0.0.0 standardcitiunions.com
 0.0.0.0 standardcreditaccess.cv
 0.0.0.0 standardcyberbanking.com
 0.0.0.0 standardfxasset.com
@@ -16354,7 +16500,9 @@
 0.0.0.0 standardlegacygroup.org
 0.0.0.0 standardmarketexchange.com
 0.0.0.0 standardsreliance.com
+0.0.0.0 standardsunioncredit.com
 0.0.0.0 standardtrades.online
+0.0.0.0 standardtradings.live
 0.0.0.0 standardtrusteeb.com
 0.0.0.0 standfordmarkets.com
 0.0.0.0 stanford-markets.com
@@ -16405,6 +16553,7 @@
 0.0.0.0 starslinkingtrade.com
 0.0.0.0 starspangled.vip
 0.0.0.0 starstone-wealth.com
+0.0.0.0 startersoptionmt5.com
 0.0.0.0 startex.pro
 0.0.0.0 startlighttrade.com
 0.0.0.0 startradefinance.net
@@ -16422,6 +16571,7 @@
 0.0.0.0 stcbcoin.com
 0.0.0.0 stckmrktngteq.com
 0.0.0.0 steadfastdigitalboost.com
+0.0.0.0 steadyfinancemarket.com
 0.0.0.0 steadygrant.com
 0.0.0.0 stealthfinex.com
 0.0.0.0 steamrefund.top
@@ -16450,6 +16600,7 @@
 0.0.0.0 sterkfundalis-be.com
 0.0.0.0 sterkkalvix-es.live
 0.0.0.0 sterlingassetmgt.org
+0.0.0.0 sterlingavecpt.com
 0.0.0.0 sterlingbridgemarkets.com
 0.0.0.0 sterlingcapitalhub.com
 0.0.0.0 sterlingconsortium.co.uk
@@ -16567,6 +16718,7 @@
 0.0.0.0 stratosmarkets.net
 0.0.0.0 stratoswealthpartner.pro
 0.0.0.0 stratversity.com
+0.0.0.0 straventracap.com
 0.0.0.0 stravonltd.com
 0.0.0.0 strcnics.com
 0.0.0.0 streaminvestpro.com
@@ -16639,11 +16791,14 @@
 0.0.0.0 suokex.com
 0.0.0.0 suokix.com
 0.0.0.0 suopox.com
+0.0.0.0 sup-egnit-dex.com
 0.0.0.0 supabinancess.com
 0.0.0.0 supatradepro.net
 0.0.0.0 supccustomers.com
 0.0.0.0 super-xe.com
+0.0.0.0 super-xe.io
 0.0.0.0 superai7.top
+0.0.0.0 superautonetworktrade.com
 0.0.0.0 superciw.com
 0.0.0.0 supercryptiva.com
 0.0.0.0 superdaily-income.com
@@ -16664,6 +16819,7 @@
 0.0.0.0 surecovergroup.co.uk
 0.0.0.0 sureiminvestmentguild.com
 0.0.0.0 sureplanfinance.com
+0.0.0.0 surequestfund.com
 0.0.0.0 sureshotfx.com
 0.0.0.0 suresolidtrust.com
 0.0.0.0 surestgloprof.live
@@ -16691,6 +16847,7 @@
 0.0.0.0 suwau.com
 0.0.0.0 suxxessfx.com
 0.0.0.0 suzewin.com
+0.0.0.0 svavermoegensverwaltung.com
 0.0.0.0 svbbespoke.com
 0.0.0.0 svcapitalists.com
 0.0.0.0 sverilan.online
@@ -16811,6 +16968,7 @@
 0.0.0.0 swisswealth.org
 0.0.0.0 swisswealthm.com
 0.0.0.0 switcher.finance
+0.0.0.0 switchfund.pro
 0.0.0.0 switchfunds.pro
 0.0.0.0 switchledger.com
 0.0.0.0 switchx23.com
@@ -16927,6 +17085,8 @@
 0.0.0.0 tasmanasset.org
 0.0.0.0 tasowin.com
 0.0.0.0 tasteetrade.com
+0.0.0.0 taunus-capital.ltd
+0.0.0.0 taunuscap.com
 0.0.0.0 taureanpal.com
 0.0.0.0 taururchl.com
 0.0.0.0 taurus-totc.com
@@ -16956,6 +17116,7 @@
 0.0.0.0 tdinglitx.com
 0.0.0.0 tdw-online.com
 0.0.0.0 tdxex.com
+0.0.0.0 teacheablemass.com
 0.0.0.0 teatimefinance.com
 0.0.0.0 teavex.com
 0.0.0.0 tech-vestment.com
@@ -17161,6 +17322,7 @@
 0.0.0.0 themodenaapexgpt.net
 0.0.0.0 themoneycompass.net
 0.0.0.0 themoneydetectives.com
+0.0.0.0 thenexify.pro
 0.0.0.0 thenexvara.com
 0.0.0.0 thenhlglobal.com
 0.0.0.0 thenorthernmarkets.com
@@ -17171,6 +17333,7 @@
 0.0.0.0 therealtradesignal.com
 0.0.0.0 therealworldunplugged.com
 0.0.0.0 therrafirm.com
+0.0.0.0 thessaronvision.com
 0.0.0.0 thetatrade.org
 0.0.0.0 theteai.ink
 0.0.0.0 thetoro-global.com
@@ -17391,6 +17554,7 @@
 0.0.0.0 topraceglobal.com
 0.0.0.0 topscas.com
 0.0.0.0 topstepprime.live
+0.0.0.0 topstocks-capital.com
 0.0.0.0 topta1.com
 0.0.0.0 toptier-finance.com
 0.0.0.0 toptiermngt.com
@@ -17499,6 +17663,7 @@
 0.0.0.0 trade-vo-solutions.top
 0.0.0.0 trade-zonex.com
 0.0.0.0 trade26.com
+0.0.0.0 trade2wealthinvestment.ltd
 0.0.0.0 trade2wealthinvestments.pro
 0.0.0.0 trade360hq.com
 0.0.0.0 trade4worldfx.com
@@ -17609,6 +17774,7 @@
 0.0.0.0 tradepilotai.live
 0.0.0.0 tradepluspro.com
 0.0.0.0 tradeplux.com
+0.0.0.0 tradepointmarket.com
 0.0.0.0 tradepointplc.com
 0.0.0.0 tradeprimefex.sbs
 0.0.0.0 tradeqfs.com
@@ -17776,6 +17942,7 @@
 0.0.0.0 tradock.tech
 0.0.0.0 tradock.vip
 0.0.0.0 tradopex.com
+0.0.0.0 tradoplux.com
 0.0.0.0 tradora-holdings.com
 0.0.0.0 tradovalx.com
 0.0.0.0 tradovex.pro
@@ -17877,6 +18044,8 @@
 0.0.0.0 trionbase.com
 0.0.0.0 tritondex.com
 0.0.0.0 tritondex.live
+0.0.0.0 tritondex.ltd
+0.0.0.0 tritondex.world
 0.0.0.0 tritonforex-innovationmarket.net
 0.0.0.0 tritonsprime.com
 0.0.0.0 triumpaccession.com
@@ -17898,6 +18067,7 @@
 0.0.0.0 trons.sale
 0.0.0.0 tronsbase.com
 0.0.0.0 tronusdtbridge.com
+0.0.0.0 tronvestfinance.com
 0.0.0.0 trony.live
 0.0.0.0 troopwhaleapp.com
 0.0.0.0 tropicaltradefinance.com
@@ -17937,10 +18107,12 @@
 0.0.0.0 truscoitra.online
 0.0.0.0 trust-assets.org
 0.0.0.0 trust-bridge-capital.com
+0.0.0.0 trust-crystal.org
 0.0.0.0 trust-exd.com
 0.0.0.0 trust-profinvest.com
 0.0.0.0 trust-wallet.global
 0.0.0.0 trust-xv.com
+0.0.0.0 trustassettrading.com
 0.0.0.0 trustbankonline.com
 0.0.0.0 trustbase.top
 0.0.0.0 trustcapitalinv.ltd
@@ -18004,6 +18176,7 @@
 0.0.0.0 trustsasset.com
 0.0.0.0 trustseedgrowth.cc
 0.0.0.0 trustsinc.com
+0.0.0.0 trustskystandards.com
 0.0.0.0 truststockteq.com
 0.0.0.0 trusttradcap.com
 0.0.0.0 trusturat.com
@@ -18887,7 +19060,9 @@
 0.0.0.0 velstrade.co
 0.0.0.0 velthorneassetmanagement.com
 0.0.0.0 veltisora.info
+0.0.0.0 veltixort.ltd
 0.0.0.0 veltnel.com
+0.0.0.0 veltnel.org
 0.0.0.0 velto-banque.com
 0.0.0.0 veltomarkets.net
 0.0.0.0 veltrionglobal.com
@@ -18940,6 +19115,7 @@
 0.0.0.0 verdantam.com
 0.0.0.0 verdanx.com
 0.0.0.0 verfins.com
+0.0.0.0 vergepoints.com
 0.0.0.0 veriasset.com
 0.0.0.0 veridexmarkets.com
 0.0.0.0 verifyiconchoice.com
@@ -18950,6 +19126,7 @@
 0.0.0.0 veritelfx.com
 0.0.0.0 veritycopyoption.com
 0.0.0.0 verogreatnest.com
+0.0.0.0 verola-prime.org
 0.0.0.0 verowave.online
 0.0.0.0 versamind.io
 0.0.0.0 versoinvestments.com
@@ -19005,6 +19182,7 @@
 0.0.0.0 vestoai.net
 0.0.0.0 vestofx.net
 0.0.0.0 vestoraholding.com
+0.0.0.0 vestorapinnacle.online
 0.0.0.0 vestoraxcap.online
 0.0.0.0 vestorchoice.com
 0.0.0.0 vestorholding.com
@@ -19017,6 +19195,7 @@
 0.0.0.0 vestrecapital.pro
 0.0.0.0 vestroassets.com
 0.0.0.0 vestyields.com
+0.0.0.0 vesunix.com
 0.0.0.0 vesxbit.com
 0.0.0.0 vetafro.com
 0.0.0.0 veterancredittunionbnk.com
@@ -19024,9 +19203,11 @@
 0.0.0.0 vetipay.net
 0.0.0.0 vetipays.com
 0.0.0.0 vetirex.com
+0.0.0.0 vetrixcapital.net
 0.0.0.0 veusux.com
 0.0.0.0 vevrecapital.net
 0.0.0.0 vex-group.pro
+0.0.0.0 vexa-growth-inc.biz
 0.0.0.0 vexainvestment.com
 0.0.0.0 vexalite.cfd
 0.0.0.0 vexatrade.capital
@@ -19064,6 +19245,7 @@
 0.0.0.0 vicpayments.com
 0.0.0.0 victoryautomatic.com
 0.0.0.0 victorycharts.com
+0.0.0.0 victoryexchange.org
 0.0.0.0 victorysec.pro
 0.0.0.0 victorystr.top
 0.0.0.0 victoryxcap.com
@@ -19081,6 +19263,7 @@
 0.0.0.0 vinancee.app
 0.0.0.0 vinancee.com
 0.0.0.0 vinancerealm.top
+0.0.0.0 vincileonardo.com
 0.0.0.0 vineglobalmarket.com
 0.0.0.0 vinepathsignal.pro
 0.0.0.0 vinepathsignals.live
@@ -19223,6 +19406,7 @@
 0.0.0.0 vortexwealthbrokers.com
 0.0.0.0 vortxcapita.com
 0.0.0.0 vorvexcloud.pro
+0.0.0.0 vorynixtrade.com
 0.0.0.0 vossencapitalmanagement.com
 0.0.0.0 votdexoption.com
 0.0.0.0 votexplay.com
@@ -19260,6 +19444,7 @@
 0.0.0.0 vstsa7.com
 0.0.0.0 vstsa8.com
 0.0.0.0 vstsa9.com
+0.0.0.0 vtcinvest.it.com
 0.0.0.0 vtexcrypto.com
 0.0.0.0 vtexpressrio.com
 0.0.0.0 vtlteglobal.com
@@ -19306,6 +19491,7 @@
 0.0.0.0 vxinstitution.com
 0.0.0.0 vyberfx.net
 0.0.0.0 vynectiscapital.com
+0.0.0.0 vyntagroup.com
 0.0.0.0 vyntor.net
 0.0.0.0 vyogroup.com
 0.0.0.0 vyroget.com
@@ -19339,6 +19525,7 @@
 0.0.0.0 wallsmetrocap.com
 0.0.0.0 wallstreetpepe.com
 0.0.0.0 wallxtrade.com
+0.0.0.0 walshtrust.com
 0.0.0.0 waltbit.com
 0.0.0.0 walterinternational.com
 0.0.0.0 waltonmarketltd.com
@@ -19408,6 +19595,7 @@
 0.0.0.0 wealthbullcapitals.net
 0.0.0.0 wealthcapital.fm
 0.0.0.0 wealthcapital.live
+0.0.0.0 wealthcrests.com
 0.0.0.0 wealthengine-ai.com
 0.0.0.0 wealthexpertex.com
 0.0.0.0 wealthexpertise.live
@@ -19460,6 +19648,7 @@
 0.0.0.0 wealthw-group.cc
 0.0.0.0 wealthw-group.org
 0.0.0.0 wealthwavefinacellc.com
+0.0.0.0 wealthwavefx.com
 0.0.0.0 wealthwaveprofit.com
 0.0.0.0 wealthwavesglobal.net
 0.0.0.0 wealthwavestart.info
@@ -19561,10 +19750,12 @@
 0.0.0.0 westaridges.ltd
 0.0.0.0 westbournewealthproperty.com
 0.0.0.0 westernaitraders.com
+0.0.0.0 westernaitrades.com
 0.0.0.0 westerncapitalslimited.ltd
 0.0.0.0 westernmarkettrade.com
 0.0.0.0 westernstandard.vip
 0.0.0.0 westiquant.com
+0.0.0.0 westline-capital.com
 0.0.0.0 westlinefund.com
 0.0.0.0 westpaylite.com
 0.0.0.0 westrisecorebit.live
@@ -19666,6 +19857,7 @@
 0.0.0.0 winningpips.com
 0.0.0.0 winnoty.com
 0.0.0.0 winnsi.com
+0.0.0.0 winpluxglobal.com
 0.0.0.0 winportal.me
 0.0.0.0 winseterra.com
 0.0.0.0 winstonpierce.com
@@ -19759,6 +19951,7 @@
 0.0.0.0 worldrobotmininglobal.com
 0.0.0.0 worldsafetrade.com
 0.0.0.0 worldtether.com
+0.0.0.0 worldtrade-invest.com
 0.0.0.0 worldtradedynasty.com
 0.0.0.0 wormwin.com
 0.0.0.0 worthbet.info
@@ -19769,6 +19962,7 @@
 0.0.0.0 woxdep.com
 0.0.0.0 wozdex.com
 0.0.0.0 wpfinvestment.com
+0.0.0.0 wpipsx.com
 0.0.0.0 wrensterlingassets.com
 0.0.0.0 writerwibe.com
 0.0.0.0 wrxmdefi.top
@@ -19959,6 +20153,7 @@
 0.0.0.0 xmarketcoin.com
 0.0.0.0 xmarketmasters.com
 0.0.0.0 xmaspot.com
+0.0.0.0 xmax-surefinancial.com
 0.0.0.0 xmaxe.bet
 0.0.0.0 xmeryf.com
 0.0.0.0 xmeta-fund.com
@@ -19998,6 +20193,7 @@
 0.0.0.0 xpdd.xyz
 0.0.0.0 xpert-fintech.com
 0.0.0.0 xpertcapitals.com
+0.0.0.0 xpexprofits.org
 0.0.0.0 xplicitplc.com
 0.0.0.0 xploradex.io
 0.0.0.0 xploretx.org
@@ -20020,6 +20216,7 @@
 0.0.0.0 xrpprices.co
 0.0.0.0 xrprates.com
 0.0.0.0 xrpseason.com
+0.0.0.0 xrunpelyx.it
 0.0.0.0 xryptor.com
 0.0.0.0 xsboom.com
 0.0.0.0 xscalp.pro
@@ -20104,6 +20301,7 @@
 0.0.0.0 xypherpro.com
 0.0.0.0 xyracapital.net
 0.0.0.0 xyrion.site
+0.0.0.0 xyvotrades.com
 0.0.0.0 xyzserverdomain.com
 0.0.0.0 xyzverse.io
 0.0.0.0 xzn.cc
@@ -20259,6 +20457,7 @@
 0.0.0.0 zekdex.com
 0.0.0.0 zekerlenen.com
 0.0.0.0 zekwin.com
+0.0.0.0 zelafunds.ltd
 0.0.0.0 zelonux.com
 0.0.0.0 zeltixai.ch
 0.0.0.0 zeltixainorway.com
@@ -20293,7 +20492,9 @@
 0.0.0.0 zenithloom.org
 0.0.0.0 zenithpoints.ltd
 0.0.0.0 zenithprimeltd.com
+0.0.0.0 zenithsignslimited.com
 0.0.0.0 zenithsignsltd.com
+0.0.0.0 zenithsoptimamining.live
 0.0.0.0 zenithtradesiq.com
 0.0.0.0 zenithtradingcapital.com
 0.0.0.0 zenithxcenter.com
@@ -20428,6 +20629,7 @@
 0.0.0.0 zonetreadings.top
 0.0.0.0 zonverzeker.com
 0.0.0.0 zootamagochi.ru
+0.0.0.0 zorafraccapital.com
 0.0.0.0 zorafx.io
 0.0.0.0 zoridex.com
 0.0.0.0 zorluholdingroup.com
