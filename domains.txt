@@ -753,6 +753,8 @@ alpatrexco.com
 alpcaps.com
 alpen-advisors.com
 alpenadvisors.io
+alpenberg.at
+alpenbergkredit.at
 alpenburg.net
 alpenstark.com
 alpenstark.online
@@ -1636,6 +1638,8 @@ aurealone.com
 aureatelift.com
 aureclimited.org
 aurecrin.com
+aurelius-consult.net
+aurelius-consulting.net
 aurelius-hub.com
 aureliushub.org
 aureliusledger.com
@@ -1946,6 +1950,7 @@ bankingcircle.org
 bankiview.com
 banklondongroup.uk
 banktrustcoin.com
+banqpublique.cc
 banquefinancier.com
 baoruiac.com
 baoruiav.com
@@ -2068,6 +2073,7 @@ beastxbet.com
 beastxcaz.com
 beatsmo.com
 beaumontltd.net
+beaverdealer.com
 beawex.com
 beckontrade.com
 becoinerd.com
@@ -2165,6 +2171,7 @@ bestminers.pro
 bestmining.top
 bestminner.org
 bestonbinary.online
+bestonfx.com
 bestoptionwave.live
 beststockgainer.com
 besttechltd.com
@@ -2829,7 +2836,10 @@ bitventurefx.live
 bitvenusm.com
 bitvestment.top
 bitvev.com
+bitvolut-th.com
+bitvolut.com
 bitvoluthk.com
+bitvolutth.com
 bitvosk.com
 bitvros.com
 bitwade.com
@@ -2891,6 +2901,7 @@ black-oak.ltd
 blackbear-ecapital.com
 blackbullmarkets.com
 blackbullsols.fun
+blackfortpay.com
 blackgoldtex.net
 blackma333zetynnrblc7uidfp2tewhtwpojxxvmty3n4cdsc7iyukad.onion
 blackpearlcasa.com
@@ -3099,6 +3110,7 @@ bnbtrustedzone.com
 bncmining.com
 bncwealths.com
 bnextrade.com
+bnfex.com
 bng180.vip
 bnineamo.vip
 bnineuap.vip
@@ -3155,6 +3167,7 @@ bonzova.com
 booktradefx.com
 boomaccessslimited.com
 boomwex.com
+boonshoes.market
 boosterapp.ai
 boostincs.com
 boostkrediet-dienst.com
@@ -3280,6 +3293,7 @@ brilionxinv.com
 brilliancebrokers.live
 brilliantscopetradinglimited.com
 brimoidfunds.com
+brinex.io
 brintaxio-flarvix.biz
 brispin.com
 britexoption.pro
@@ -3354,6 +3368,7 @@ btcchimp.com
 btccoin.biz
 btccoin.site
 btcflashcore.com
+btchomemining.com
 btcily.com
 btcion315.com
 btckong.live
@@ -3378,6 +3393,7 @@ btpex.net
 btpm.net
 btpmtrade.com
 btradecenter.com
+btraders.com
 btrd-admin.com
 btrtoken.shop
 bttfinancelimited.ltd
@@ -3721,6 +3737,7 @@ capitalix.com
 capitalmanagementgroupaustralia.com
 capitalmargintrade.com
 capitalmarket-ai.com
+capitalmarketbanc.com
 capitalmarketcenter.pro
 capitalmarketinsider.com
 capitalmarketsauto.com
@@ -3813,6 +3830,7 @@ cargilfse.ltd
 cargillfse.ltd
 caribexploresystem.com
 caribprosystem.com
+carioro.com
 carlislecapx.com
 carnegiefinanceco.uk
 carrendorgroup.com
@@ -4343,6 +4361,7 @@ coinccxu.cc
 coincheckine.com
 coinchecks.sbs
 coinchil.com
+coincierge.io
 coincloudtrades.com
 coinconcord.net
 coincorner.trade
@@ -4942,6 +4961,7 @@ crypto-tradeflow.org
 crypto-trust-chain.com
 crypto-vault.top
 crypto-yielder.com
+crypto5.com
 cryptoadm.com
 cryptoaiml.vip
 cryptoaitradinglimited.com
@@ -4988,6 +5008,7 @@ cryptoexeth.com
 cryptofast-trade.org
 cryptofastrpc.top
 cryptofeliz.com
+cryptofg.com
 cryptofixeddeposite.com
 cryptoflex.org
 cryptoforensicsoffice.com
@@ -5171,6 +5192,7 @@ custodyofwealth.cloud
 customcommunitycentre.com
 cuttingedgesgbl.com
 cuzwin.com
+cvetpay.com
 cvprimepro.com
 cw-management.cc
 cw-management.co
@@ -5784,6 +5806,7 @@ doldex.com
 dolomiteusa.us
 dolosdiary.com
 domainglobecapital.com
+domemarkets.com
 domesticcareandrepair.co.uk
 domexglobal.com
 dominanrise.com
@@ -5800,6 +5823,7 @@ dominionvirtualassets.com
 domtradesx.com
 don-vpn.shop
 donatamoneybk.com
+donausteinkredit.at
 dontoverthinktrading.com
 donutbit.com
 dookcoin.com
@@ -5845,6 +5869,10 @@ drakeowl.com
 drakeshark.com
 draketake.com
 drakewhale.com
+drauhof-kredit.at
+drauhof-online.at
+drauhof.at
+drauhofkredit.at
 dravan-exchange.com
 dravexolysweden.com
 draxilux.com
@@ -6025,6 +6053,7 @@ dysart-capital.com
 dzensafari.ru
 e-commercecapital247.com
 e-fastservice.com
+e-gates.io
 e-tokenbridge.com
 e-tradecapitalpro.com
 e-tradeservice.ltd
@@ -6052,6 +6081,7 @@ earnmatrixpro.com
 earnstock.org
 earnwealthtrades.org
 earston.com
+earzle.com
 eastgateinvestment.com
 eastvex.com
 easy-algox.com
@@ -7084,6 +7114,7 @@ fgjg65.it
 fgl.cc
 fgmarketsai.com
 fgovidwbb.bond
+fgsmarkets.com
 fgtglobals.com
 fgth57.it
 fgtpro.online
@@ -7500,6 +7531,7 @@ flightpatzvip.com
 flimeo.com
 flintmall.digital
 flintrade.site
+flipchain.io
 flipghost.life
 flipido.com
 flipraid.com
@@ -7811,6 +7843,7 @@ frusp.cc
 fs2969.com
 fsasvg.com
 fse.cc
+fsinvestmentservices.co.uk
 fstrade.market
 fststunion.com
 ft-group.co
@@ -7823,6 +7856,7 @@ ftifinancelimited.com
 ftifinanceltd.com
 ftmxglobal.com
 ftnxcrypto.shop
+ftocapital.com
 ftokrenix-es.net
 ftokrenix.com
 ftrader-us.com
@@ -7854,6 +7888,7 @@ fundfinance.io
 fundfixpro.com
 fundfusion.live
 fundfuson.com
+fundfy.io
 fundnestholding.org
 fundora-app.live
 fundoraq.com
@@ -7960,8 +7995,11 @@ fxeasybot.com
 fxfinex.co
 fxgenix.com
 fxglory.com
+fxgm.com
 fxgss.com
+fxgt-platform.co.za
 fxgt.com
+fxgtrade.com
 fxhorizonpro.net
 fxifinancials.com
 fxinvest.co
@@ -8113,6 +8151,7 @@ gbpxo.com
 gbs-invests.com
 gbt.limited
 gbtcmarkets.com
+gccinvesting.com
 gchainfi.com
 gcm-ppro.com
 gdcecusd.com
@@ -8232,6 +8271,7 @@ geyser-sparrow.com
 gezorex.com
 gezowin.com
 gf-limited.co
+gfefx.com
 gfhinvest.com
 gfihksecurities.cc
 gfihksecurities.shop
@@ -8338,6 +8378,7 @@ globalcrownstone.com
 globalcryptofinnex.live
 globalcryptosfx.space
 globalcryptoyield.com
+globalctb.com
 globaldiamondlmt.com
 globaldigitalmarketonline.com
 globaldigitaltrades.com
@@ -8383,6 +8424,7 @@ globalmarketrades.com
 globalmarketsdex.com
 globalmarketsltd.org
 globalmarkettrades.com
+globalmaxis.com
 globalmers.com
 globalmetainvest.com
 globalmetatrading.pro
@@ -8425,6 +8467,7 @@ globalstockspro.com
 globalstocksrenewedcentre.com
 globalstockst.com
 globalstocksvest.com
+globalsuccessmanagement.com
 globalswifttrade.com
 globalsynergy.ch
 globaltargetfx.io
@@ -8433,6 +8476,7 @@ globalteslamarket.com
 globaltimeinvest.com
 globaltradeassets.com
 globaltradeautofx.net
+globaltrader.io
 globaltraders.capital
 globaltradesmarkets.com
 globaltradespot.com
@@ -8490,6 +8534,7 @@ globyscm.com
 globyx.net
 glodbittrade.com
 glofen.com
+gloffix.com
 glofintrust.com
 glomartde.online
 gloprime.live
@@ -8533,6 +8578,7 @@ gocreditfunds.online
 goerox.com
 goexbit.com
 goferex.com
+gofinans.com
 gofrontiercapitals.com
 gofx.com
 gogamb.at
@@ -8604,6 +8650,7 @@ goldenworldstock.com
 goldenxmarket.live
 goldextrade.com
 goldfinanceltd.com
+goldflame.com
 goldflix-group.ltd
 goldflow-4301.myshopify.com
 goldfuture.vip
@@ -8673,6 +8720,7 @@ goqohsk.top
 gordiancorporate.com
 gordianscorporate.ltd
 goshillsfinance.com
+gospodarczybk.com
 gostonemax.com
 goteex.com
 gotempcover.com
@@ -8696,6 +8744,7 @@ goweu.com
 goxcoinss.com
 goxeu.com
 goyra.com
+gpbbank.pl
 gpbcoreinvs.com
 gpbinvfnncl.com
 gpclite-app.com
@@ -9111,6 +9160,7 @@ hamitagemining.com
 hamowex.com
 hamptoninvesting.io
 handel-avkastor.com
+handelpro.com
 handelsexpertenmarket.com
 handelsrummet.se
 handelstorget.com
@@ -9329,6 +9379,7 @@ hexwallet.pro
 hezawin.com
 hfgoldexchange.com
 hfhrhrd9655.com
+hfinvest.net
 hfm.com
 hfmarketstrade.com
 hforexpro.com
@@ -9337,6 +9388,7 @@ hft-markets.com
 hftcex.com
 hftrade.com
 hfx-altrexcapita.com
+hfx.com
 hfxt.com
 hgagencypro.com
 hgp9k7z8d.vip
@@ -9445,6 +9497,7 @@ holdapex.com
 holdgabox.com
 holding-capitals.com
 holding-solution.net
+holdings-ms.com
 holosailtechnologies.com
 holsteinerassetmgt.com
 holtixbitplus.live
@@ -9555,6 +9608,7 @@ huesox.com
 hugamb.at
 hugosway.com
 huiusdt.com
+humb.io
 humble4xtrade.online
 hunnidtrades.com
 hunoex.com
@@ -9942,6 +9996,7 @@ interactivecrypto.net
 interactiveetrader.com
 interactiveetraders.com
 interactivestocksmarkets.com
+interactivetrade.com
 interchainbroker.com
 intercitygain.com
 intercontinentalexchange.finance
@@ -10011,6 +10066,7 @@ investeceurope.co
 investedgepros.com
 investeurope.cc
 investfinsphere.live
+investflow.trade
 investforyou.net
 investgalaxypro.us
 investhelm.com
@@ -10047,6 +10103,7 @@ investmentsoverview.com
 investmentwave.net
 investmoney.live
 investnestglobal.com
+investo.tech
 investofx.xyz
 investomania.ink
 investorsgate.com
@@ -10266,6 +10323,7 @@ jetbix.com
 jetfixloxiglobal.net
 jetlagstock.com
 jetloxifixglobal.com
+jeton.com
 jetovex.com
 jetowex.com
 jettwex.com
@@ -10324,6 +10382,7 @@ jsasesoresfinancieros.es
 jsinvestments.ch
 jss-investment.com
 jsyd.art
+jtcatlantics.com
 jtfinuk.com
 jtmlgpro.com
 jtrezor.com
@@ -10387,9 +10446,12 @@ kameleoonworking.com
 kamextrading.com
 kamo-vex.com
 kamoxe.com
+kampbrunn-online.at
+kampbrunnkredit.at
 kanakmarkets.com
 kanbilu.net
 kantfinance.pro
+kantor.pl
 kanz-group.ch
 kaolax.com
 kaopex.com
@@ -10500,6 +10562,8 @@ keyfund.net
 keyglo.com
 keylinefinance.com
 keymine.cc
+keyoption.com
+keystock.com
 keystone-assets.com
 keystone-io.net
 keystonetrades.net
@@ -10566,6 +10630,7 @@ klaycap.com
 klayporten.org
 klever-traders.org
 klicvenue.com
+klimexcm.com
 klugbuchzahlenz.com
 kluisterdom.com
 klydexelite.com
@@ -10655,6 +10720,7 @@ kredietpunt.com
 kredietzeker.com
 kreditkasse.no
 kredoxpro.com
+kredyty-bank.pl
 kreminer.org
 kreolbit.com
 krestfodler.com
@@ -10911,6 +10977,7 @@ levrix.com
 levrix.net
 lewycon.cc
 lexaprime-pro.com
+lexatrade.com
 lexcapital-group.com
 lexenbank.com
 lexidexti.com
@@ -11008,6 +11075,7 @@ litebasefinances.live
 litetradespro.com
 lithostandardskz.com
 litmusignals.com
+littinvest.com
 littlepepe.com
 littoncapitalgroup.com
 litwave.live
@@ -11267,6 +11335,7 @@ luxorkrypt.com
 luxury-trade.io
 luxurygoldsitebe.com
 luxurytrade.com
+lvgrowmarkets.com
 lvgtur.com
 lvna-deploy.com
 lvnadeploy.com
@@ -11454,7 +11523,10 @@ market1.co.uk
 market24trades.com
 marketaccesslimited.net
 marketbridgeltd.com
+marketbull.co.uk
 marketcapitalpro.com
+marketcfd.com
+marketcoin-global.com
 marketdirectlimited.com
 marketexpertgroup.co.uk
 marketflowgridz.top
@@ -11474,15 +11546,19 @@ marketmasterpros.net
 marketmavenpro.com
 marketmindsledger.live
 marketorbitlabs.it.com
+marketpluse.com
 marketpulsehubx.top
 marketpulsepro.live
 marketpulsepro.today
 marketpulserf.info
 marketpulsetrading.today
+marketrip.com
 marketrocks.com
 markets-vipaims.com
 markets4you.asia
+marketscube.com
 marketsecuritiesllc.com
+marketsfx.com
 marketsguru.live
 marketshelp.com
 marketside.uk
@@ -11499,6 +11575,7 @@ marketstep.io
 marketsview.io
 marketsvip.com
 marketsvox.com
+marketsxpert.co
 marketvesta.com
 marketvisionpro.live
 marketwaves.net
@@ -11568,6 +11645,7 @@ maxifxnft.com
 maximumprofitstrade.com
 maxipeakunity.com
 maxipeakunity.net
+maxiplus.trade
 maxistocktrade.com
 maxitfstrd.com
 maxiwebdigitals.com
@@ -11609,6 +11687,7 @@ mcafinances.com
 mccinvestors.com
 mcdmaxa.cc
 mcexexchange.com
+mciinvestments.com
 mcoinners.com
 mcroam.top
 mctrading.pro
@@ -11624,6 +11703,7 @@ meche.vip
 mecurystocks.com
 mecxtrade.com
 medicalnegligenceconsultants.site
+mediumfx.com
 medmeraabbankengroup.com
 medmerashore.com
 medusdt.com
@@ -11779,6 +11859,8 @@ metaprocopytd.com
 metapromarkets.com
 metasignaltrade.com
 metasingle.id
+metastocks.in
+metastocks.org
 metaswapex.com
 metatargetgrowth.com
 metato-defi.xyz
@@ -11854,7 +11936,9 @@ mgmluck.cc
 mgmslots.co
 mgmslots.fun
 mgmslots.one
+mgp-wallet.com
 mgportfoliomgmt.com
+mgpswap.com
 mgsfin.com
 mhayatrade.com
 mibinvestcfd.com
@@ -11964,6 +12048,7 @@ mizankanzbk.com
 mizes.biz
 mizinlolom.cyou
 mjackswap.com
+mjcms.com
 mjlifepensionsltd.com
 mjmconseil.fr
 mk-alternativa.ru
@@ -12059,6 +12144,7 @@ moneyin.pro
 moneymania.ru
 moneysnel-service.com
 moneyupper.com
+monfex.com
 monify.expert
 monitrexai.live
 monkeyneo.com
@@ -12153,6 +12239,7 @@ msblockworks.com
 msf.global
 msfunitedoption.com
 mskbn.vip
+msp-lmtd.net
 mspins.cc
 msqrtrade.com
 msseon.com
@@ -12187,6 +12274,7 @@ multiaccuratetradeworld.com
 multiassetfirm.com
 multiassethub.com
 multicoin-capital.com
+multiexc.com
 multifinanceltd.com
 multifinas.com
 multifivetrade.com
@@ -12283,6 +12371,7 @@ mypaygo.io
 mypinnacleglobalcapital.cfd
 mypolatrad.com
 myprize.us
+myprofitlive.com
 myprtal.com
 myqbn.com
 myquoteswiss.com
@@ -12410,6 +12499,7 @@ neonx-exchange.com
 neoriseway.com
 neoriseway.net
 neoswiss-trade.com
+neotrade.pro
 neotradeforge.com
 neouro.xyz
 neowaysolution.net
@@ -12522,6 +12612,7 @@ newsingermany.com
 newslinxo.net
 newstartgsb.com
 newtech-finance.com
+newton-corp.com
 newwale.com
 newworldxm.com
 newworldxms.com
@@ -12583,6 +12674,7 @@ nexinks.com
 nexipesso.es
 nexium-markets.com
 nexivob.com
+nexo.io
 nexobit.us
 nexobtc.net
 nexobtc.vip
@@ -12617,6 +12709,7 @@ nexpointasset.com
 nexprimevault.live
 nextbitlyn80.fi
 nextchainbt.com
+nextcoinmarket.com
 nexte-amm.com
 nextfielddelivery.com
 nextgensmarttrading.live
@@ -12699,6 +12792,7 @@ niphertrading.org
 nips.pro
 nirdex.com
 nirise.com
+nirotrade.com
 nisbatx.com
 nissgreenprofit.com
 nistbit.com
@@ -13140,9 +13234,11 @@ olympicoptionsmarkets.live
 olympstradeltd.com
 olympus-capitallimited.com
 olympus-games.net
+olympusmarkets.com
 omchain.io
 omega-smart.net
 omega-trade.com
+omegafx.io
 omegatons.com
 omenyxgroup.com
 omlacoins.com
@@ -13213,6 +13309,7 @@ oneworldglobalmarket.co
 onexmusk.com
 onfin-genesis.com
 onidscapitals.com
+onilx.com.br
 onivx.com
 onkelinvest.org
 onl-co.com
@@ -13234,6 +13331,7 @@ onthestay.com
 onthewonderfulchain.com
 onyxex.co
 onyxopthoin.com
+onyxprofit.com
 oostrijlai.net
 ootxjj.com
 opal-markets.com
@@ -13397,6 +13495,7 @@ orionpeakmarkets.com
 oriontradeinvest.com
 oriontradings.com
 oristanirelanddac.com
+orizon.finance
 orizon.vip
 orizoninvest.app
 orkmark.com
@@ -13560,6 +13659,7 @@ pariscoin.vip
 parmtex7.com
 parthenongrpllc.com
 partivest.com
+partofdream.io
 pasobamine.net
 pasopay.org
 passendlenen.com
@@ -13612,6 +13712,7 @@ paztrade.com
 pb-inv.com
 pbdexapp.vip
 pbkminer.com
+pbninvest.com
 pboga.com
 pboga.org
 pbsmethod.com
@@ -13686,6 +13787,7 @@ pendoxa.com
 pendulumat.pro
 penguinonsolana.app
 penguonbase.xyz
+penoxcapitalfund.ltd
 pension-life.com
 pensionbees.net
 pensioninvest.org
@@ -13876,6 +13978,7 @@ platform-spacex.com
 platform.cfd
 platform.ong
 platformiumgroup.it.com
+platformsfx.com
 plati.digital
 platinum-finance.eu
 platinumblockcapital.com
@@ -14154,6 +14257,7 @@ primeblocktrade.com
 primebridgeltd.com
 primebridgevest.com
 primebx.com
+primecapital.pro
 primecapital.vc
 primecapitalasset.com
 primecapitalmarkets.org
@@ -14378,6 +14482,7 @@ prombitcoin.com
 promec-trade.online
 promentumlimited.net
 promerica-stocktrade.com
+promfx.com
 prominentcapital.net
 promotememes.fun
 propel-financial.fun
@@ -14738,6 +14843,7 @@ quintetcapitalsa.com
 quintustrade.com
 qumasai.org
 quocoin.com
+quomarkets.com
 quorix.best
 quorixtrading.com
 quorumcapitalltd.com
@@ -15163,6 +15269,7 @@ rivont-limited.icu
 rivontlimited.icu
 rivoprotocol.net
 rixfinance.com
+rize.hk
 rizobit.com
 rizq-nasional.com
 rizqfunds.com
@@ -15229,7 +15336,10 @@ rocktradeinvest.net
 rockwellintpartners.com
 roctec-europe.com
 rodaxo.ai
+rodopacapital.com
+rodotoken.com
 rogbo.bet
+roiteks.com
 roiwin.io
 rokawex.com
 rokewex.com
@@ -15409,6 +15519,7 @@ safefxtradings.pro
 safeguardx.net
 safehodl.org
 safeindextrade.top
+safemarkets.com
 safemining.cc
 safemining.online
 safenestplc.com
@@ -15465,6 +15576,7 @@ saodex.com
 saovex.com
 saoxdex.com
 sapety.com
+sapion.org
 sapotraders.com
 sapphire-view.com
 sapstockfortuneltd.cc
@@ -15688,6 +15800,7 @@ seunex.com
 seuvox.com
 sevenapexcapital.com
 sevenbank.pt
+sevenfinancialgroup.com
 sevenseas.exchange
 severwin.com
 sewou79.com
@@ -15710,6 +15823,7 @@ sgf-compagny.com
 sgfcompagnie.com
 sgfisgroup.com
 sginvt.com
+sgmaxda.com
 sgoldmanifa.net
 shadix.to
 shadowflux.vip
@@ -15809,6 +15923,7 @@ simna-ca.com
 simplefxcryptotrade.com
 simplepathtrading.com
 simpleswap.io
+simpleway.world
 simplewealthfx.com
 simplexcc.com
 simplexminers.com
@@ -16243,6 +16358,7 @@ spot15xdanrex.org
 spot6xnoris.net
 spot7xneraq.fr
 spotavagexrofficial.net
+spotchains.com
 spotexelonxp.com
 spotfex.com
 spotfinex.com
@@ -16538,6 +16654,7 @@ starlineunion.com
 starlingtradescapital.com
 starlinkchain.com
 starlinpay.com
+starmarkets.io
 starnetfx.com
 starpeakmarkets.com
 starpronto-prosperity.group
@@ -16556,6 +16673,7 @@ starwavefx.com
 stash-wallstreet.org
 statibet.com
 status.com
+statusmarkets.com
 statustips.com
 stavelux.net
 staxiafx.com
@@ -16590,6 +16708,7 @@ stellarvison.com
 stellarwealthadvisory.com
 stellarwealthadvisory.pro
 stellastocks.org
+stephenplattassociatesllp.com
 sterke-betalholm-ai.nl
 sterkfundalis-be.com
 sterkkalvix-es.live
@@ -16618,6 +16737,9 @@ sterwen-sa.com
 stetradingonline.com
 stevig-valtrion.com
 steymel.se
+steyrwies-online.at
+steyrwies.at
+steyrwiesonline.at
 stgenergy.cc
 stgenergy.com
 stifex.com
@@ -16675,6 +16797,7 @@ stone-ganvale.com
 stone-vest-ltd.com
 stone-vest.com
 stonebridgefunds.com
+stonecapitals.com
 stonecoins.info
 stonefinancehq.com
 stoneguardpartners.com
@@ -16899,6 +17022,7 @@ swiftfuturemarkets.com
 swiftfxbase247.click
 swiftglobaltrade.com
 swiftgrowthmgmt.com
+swifthorizon.net
 swiftinsightd.top
 swiftmarketexchange.live
 swiftomega.com
@@ -16931,6 +17055,7 @@ swingtradinglabpro.com
 swipecoin.live
 swipez.eu
 swiscoins.net
+swiss-capital.eu
 swiss-pay.io
 swiss-pwm.com
 swiss-quote.ltd
@@ -16957,6 +17082,7 @@ swissprimeofficial.ltd
 swissqb247.com
 swissremitcapital.com
 swissroyalcapital.ch
+swisstrade.exchange
 swissvantavest.pro
 swisswealth.io
 swisswealth.org
@@ -17026,6 +17152,7 @@ szjingyue.com
 szpjsvq.top
 szvon-ex.com
 szvon.com
+szybkopodzastaw.pl
 t-seedgrowth.com
 t100x.com
 t4trade.com
@@ -17137,6 +17264,8 @@ teemspace.co
 tefwex.com
 telaxplay.com
 telbtc.vip
+teletrade-dj.com
+teletrade.org
 teliacoinvest.com
 tellergain.com
 tellidex.io
@@ -17160,6 +17289,7 @@ tenetoption.com
 tenkort.com
 tenorcrest.com
 tenorox.com
+tenset.io
 tensocoin.com
 tensorhive.io
 tentron-minings.com
@@ -17295,7 +17425,9 @@ thecdrise.com
 thecelestialmind.com
 thecfglobal.net
 theclaimsgroup.co.uk
+thecointrust.com
 thecorpfinance.com
+thecryptonixteam.com
 thecybroxinvest.com
 thedsfinancial.net
 theeliteprime-max.com
@@ -17418,6 +17550,7 @@ titansalpha.com
 titanslphan.cc
 titansvest-limited.com
 titanswealthwhale.com
+titantrade.com
 titantraders.shop
 titanx-exchange.com
 titanxtss.com
@@ -17518,6 +17651,7 @@ topclassmines.com
 topdigitalinvest.com
 topearnerexchange.com
 topendexhub.com
+topeu.com
 topeurofx.com
 topexchangeinvestment.live
 topexpertminers24.live
@@ -17555,6 +17689,7 @@ toptiermngt.com
 toptiersafeshares.com
 toptiersilver.net
 toptocknetwork.com
+toptrade.fm
 toptradenova.net
 toptrades.co
 toptradevault.com
@@ -17736,6 +17871,7 @@ tradeliveventure.com
 tradelogicfx.com
 tradeluxx.org
 trademaniahorizon.org
+trademarket247.com
 trademarketcity.com
 trademarketfxpro.com
 trademarketing.cc
@@ -17780,11 +17916,21 @@ trader-member.com
 trader-stokbvest.live
 traderai.ai
 traderbasefx.com
+tradereu.com
 traderiza.com
 tradernbd.com
 traderpathfinder.com
 traderprime.com
 traderprobotic.com
+traderprof.best
+traderprof.biz
+traderprof.blog
+traderprof.club
+traderprof.com
+traderprof.live
+traderprof.online
+traderprof.website
+traderprof.xyz
 traders-flip.com
 traders-gain.com
 traders-matrix.com
@@ -17974,6 +18120,7 @@ traxprimeyield.com
 traydai.org
 trazor.io
 trazorio.com
+trbinaryoptions.com
 trbse.com
 trc20flash.net
 trc20flashers.com
@@ -18067,6 +18214,7 @@ troopwhaleapp.com
 tropicaltradefinance.com
 trowegroup.com
 trrexe.com
+trsmarkets.com
 trsone-official.com
 trubluefx.biz
 trueability.io
@@ -18475,6 +18623,7 @@ u6ex.pro
 u6ex.today
 u6ex.vip
 u6exsex61.com
+uabexchange.com
 uameshx.com
 uapavvsh.com
 uaspp-bex.com
@@ -18551,6 +18700,7 @@ uiu258.it
 ujhdhcvk.com
 uk-bbh.com
 uk099.com
+ukbtc.com
 ukclaims.org
 ukeprice.com
 ukinvestmentcentre.com
@@ -18563,6 +18713,7 @@ ultimate-traders.com
 ultimatecoindex.com
 ultimatedynamicfx.com
 ultimatefinancialmarket.com
+ultimatefinancialsolution.com
 ultimatefluxpro.com
 ultimatefrxelites.com
 ultimatefxbrokers.com
@@ -18589,6 +18740,9 @@ ultras-asset.com
 ultratradefinance.com
 ultraversecoin.com
 ultraxtrade.com
+umarkets.com
+umarkets.io
+umarkets.net
 umetinvestment.com
 umexgain-v4.com
 umexgain-v5.com
@@ -18605,6 +18759,7 @@ unexa.ai
 unfaileryx-worlmeix.com
 uni-group.com
 uniaxischain.co
+unich.com
 unicorntechnology.co
 unietrade.com
 unifiedfinance.ltd
@@ -18651,6 +18806,7 @@ unitfxtrade.ltd
 unitholdings.net
 unitrade-uni.com
 unitrading.biz
+unitscapital.com
 unity-funds.co
 unitybn-a.com
 unitygainlimited.com
@@ -18669,6 +18825,7 @@ universalstocktrading.com
 universalstudiovip.com
 universaltrust-capltal.com
 universalwealth.ltd
+universe.co.com
 unlimitedgroup.io
 unlimitedprotrd.online
 unlimitedtradingsession.xyz
@@ -18993,6 +19150,7 @@ vectororg.com
 vectrasecure.online
 veeagain.com
 veedcoin.com
+veetrblox.com
 vega-gainlux.com
 vegacapital.pro
 vegagainlux.com
@@ -19108,6 +19266,7 @@ veraxisgbs.com
 verbiter.com
 verdantam.com
 verdanx.com
+veremrwa.com
 verfins.com
 vergepoints.com
 veriasset.com
@@ -19321,6 +19480,7 @@ vistaglobalmarkets.com
 vistanova.io
 visteontrade.com
 vistexfxtrade.com
+vitacapitals.com
 vital.markets
 vitalartsie.com
 vitalasset.company
@@ -19374,6 +19534,7 @@ voltedgetrades.com
 voltenox.com
 voltera.vip
 voltextrd.top
+volthan.com
 voltifycapital.com
 voltizifxt.com
 voltradex.com
@@ -19556,6 +19717,7 @@ wbfzdefi.vip
 wbtradingeducation.com
 wci7.com
 wcsec.com
+wctpay.com
 wdd33.net
 we-bulls.art
 we-finance-group.com
@@ -19735,6 +19897,7 @@ wembit.com
 weogax.com
 weoplay.com
 weqbet.com
+wercrypto.com
 werodex.com
 wertoniox-app.com
 wes-invest.com
@@ -19844,6 +20007,7 @@ wingspanadvisors.com
 winimarkwealth.com
 winjai.com
 winkai.cc
+winmarket.io
 winners-golden.com
 winnerslive.at
 winnerslives.com
@@ -19871,6 +20035,7 @@ wirenow.app
 wirezee-ltd.co
 wisdomelite-pro.com
 wisdomelite.top
+wisebanc.com
 wisecloud.fun
 wisedatarec.com
 wiseequites.com
@@ -19909,6 +20074,7 @@ woanax.com
 wodcas.com
 woedox.com
 wofi.live
+wolborzb.com.pl
 woldmonridge.org
 wolexbet.com
 wolexh.live
@@ -20184,6 +20350,7 @@ xoslatx.com
 xovanti.com
 xovrainternational.com
 xoxbit.org
+xpayglobal.io
 xpdd.xyz
 xpert-fintech.com
 xpertcapitals.com
