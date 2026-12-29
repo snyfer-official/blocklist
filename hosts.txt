@@ -1,8 +1,8 @@
 # Snyfer Blocklist
 # Copyright 2026 Snyfer — https://snyfer.com
 # License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-# Source updated: 2026-12-28T07:34:17.054Z
-# Domains: 21177
+# Source updated: 2026-12-29T07:34:19.081Z
+# Domains: 21197
 # https://github.com/snyfer-official/blocklist
 0.0.0.0 0-trace.cc
 0.0.0.0 07939.com
@@ -32,6 +32,7 @@
 0.0.0.0 1rolls.pro
 0.0.0.0 1stccapitals.com
 0.0.0.0 1upmarkets.com
+0.0.0.0 1usdt.shop
 0.0.0.0 1xbitcoins.com
 0.0.0.0 1xbroker.com
 0.0.0.0 1xjett.com
@@ -2038,6 +2039,7 @@
 0.0.0.0 bayassetholm-ca.com
 0.0.0.0 bayex.io
 0.0.0.0 bayglobaltradersfirm.com
+0.0.0.0 baza-kreditorov.ru
 0.0.0.0 bazaarfx.net
 0.0.0.0 bazelite.pro
 0.0.0.0 bazowex.com
@@ -2631,6 +2633,7 @@
 0.0.0.0 bitfundpays.com
 0.0.0.0 bitfxmarkets.com
 0.0.0.0 bitgainoptions.com
+0.0.0.0 bitgainscapitals.net
 0.0.0.0 bitgaintrade.com
 0.0.0.0 bitgapsai.com
 0.0.0.0 bitgatetrade.net
@@ -4316,6 +4319,7 @@
 0.0.0.0 cloudpeakicl.com
 0.0.0.0 cloudplusmall.com
 0.0.0.0 cloudquiver.live
+0.0.0.0 cloudrainccc.net
 0.0.0.0 cloudspires.cyou
 0.0.0.0 cloudtrading.co
 0.0.0.0 cloutchainsfx.ltd
@@ -6499,6 +6503,7 @@
 0.0.0.0 elvitix.com
 0.0.0.0 elvitix.io
 0.0.0.0 elvitix.tech
+0.0.0.0 elvix-capital.com
 0.0.0.0 elvonex.ai
 0.0.0.0 elvonex.vip
 0.0.0.0 elvoriques.pro
@@ -8580,6 +8585,7 @@
 0.0.0.0 globalprimetreasury.com
 0.0.0.0 globalprofit247.com
 0.0.0.0 globalprofitcapitalllc.com
+0.0.0.0 globalprovault.vip
 0.0.0.0 globalpublicationhouse.com
 0.0.0.0 globalreitcorp.sbs
 0.0.0.0 globalrift-limited.com
@@ -10391,6 +10397,7 @@
 0.0.0.0 istardust.io
 0.0.0.0 isthmusdomains.com
 0.0.0.0 istocktrade.org
+0.0.0.0 iswapcam.com
 0.0.0.0 italiacriptomarket.live
 0.0.0.0 italinsightpro.top
 0.0.0.0 itcapital.top
@@ -12142,6 +12149,7 @@
 0.0.0.0 milase.com
 0.0.0.0 milase.info
 0.0.0.0 milbit.net
+0.0.0.0 mile-invest.ru
 0.0.0.0 mileshaven.org
 0.0.0.0 miletraders.site
 0.0.0.0 milleniumchain.com
@@ -12175,6 +12183,7 @@
 0.0.0.0 minerone.org
 0.0.0.0 minerstrades.co.uk
 0.0.0.0 minervajpn.co
+0.0.0.0 minetradex.live
 0.0.0.0 minevestltd.com
 0.0.0.0 minex-global.org
 0.0.0.0 minexa.online
@@ -12189,6 +12198,7 @@
 0.0.0.0 miningsteps.com
 0.0.0.0 miningtoken.org
 0.0.0.0 miningway.net
+0.0.0.0 minixglobal.com
 0.0.0.0 minnecontr.pro
 0.0.0.0 minnercoinex.org
 0.0.0.0 minosbrokers.com
@@ -12597,6 +12607,7 @@
 0.0.0.0 najmcapital.com
 0.0.0.0 nalera.com
 0.0.0.0 nalowex.com
+0.0.0.0 nalxi.com
 0.0.0.0 namicoin.com
 0.0.0.0 namowin.com
 0.0.0.0 nandportinvest.com
@@ -12892,6 +12903,7 @@
 0.0.0.0 nexorainvestments.net
 0.0.0.0 nexoramarketholdings.com
 0.0.0.0 nexoraprimefx.com
+0.0.0.0 nexoravertexglobal.com
 0.0.0.0 nexorcapswift.com
 0.0.0.0 nexorixs.com
 0.0.0.0 nexorlyprism.com
@@ -13767,6 +13779,7 @@
 0.0.0.0 ovospins.com
 0.0.0.0 ovotower.com
 0.0.0.0 ovowhale.com
+0.0.0.0 ovrynex.ltd
 0.0.0.0 owealth-global.com
 0.0.0.0 owlfxltd.com
 0.0.0.0 ownone.org
@@ -14266,6 +14279,7 @@
 0.0.0.0 pocketturn.top
 0.0.0.0 podawin.com
 0.0.0.0 poemarketfx.com
+0.0.0.0 pofern-hue.com
 0.0.0.0 pohawin.com
 0.0.0.0 poinbank.com
 0.0.0.0 pointcapitalholdings.com
@@ -15428,6 +15442,7 @@
 0.0.0.0 ribbond.top
 0.0.0.0 ribbond.vip
 0.0.0.0 riceswap.io
+0.0.0.0 richarc.online
 0.0.0.0 richcorporationhk.com
 0.0.0.0 riche-fondois.com
 0.0.0.0 riche-patrimesse.com
@@ -16817,6 +16832,7 @@
 0.0.0.0 stable-grow.agency
 0.0.0.0 stablefundglobal.com
 0.0.0.0 stablegrowthexchange.com
+0.0.0.0 stablegrowthglobal.com
 0.0.0.0 stableshieldkmt.com
 0.0.0.0 stablestock.finance
 0.0.0.0 stableton-finance.com
@@ -17008,6 +17024,7 @@
 0.0.0.0 stkgrowth.xyz
 0.0.0.0 stl-tradeamm.info
 0.0.0.0 stmarket.com
+0.0.0.0 stmarket.net
 0.0.0.0 stmarkets.com
 0.0.0.0 stmarycap.com
 0.0.0.0 stmfrd-finance.com
@@ -17814,6 +17831,7 @@
 0.0.0.0 titanfx.ai
 0.0.0.0 titanfx.com
 0.0.0.0 titaninvesting.org
+0.0.0.0 titanium-ai-tech.digital
 0.0.0.0 titanledger.io
 0.0.0.0 titanmarket.live
 0.0.0.0 titanpartnersandco.org
@@ -18565,6 +18583,7 @@
 0.0.0.0 trustff.net
 0.0.0.0 trustflowbk.com
 0.0.0.0 trustfundchain.com
+0.0.0.0 trustfxglobalnetwork.com
 0.0.0.0 trustglb.com
 0.0.0.0 trustgoldinvstplatform.com
 0.0.0.0 trustgoldinvstplatform.org
@@ -19965,6 +19984,7 @@
 0.0.0.0 vzz.cc
 0.0.0.0 w3b3ecosystem.online
 0.0.0.0 w4ko.com
+0.0.0.0 wa.link
 0.0.0.0 waenex.com
 0.0.0.0 walax.net
 0.0.0.0 walkingassets.com

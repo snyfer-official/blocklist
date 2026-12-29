@@ -2,8 +2,8 @@
 ! Snyfer Blocklist
 ! Copyright 2026 Snyfer — https://snyfer.com
 ! License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-! Source updated: 2026-12-28T07:34:17.054Z
-! Domains: 21177
+! Source updated: 2026-12-29T07:34:19.081Z
+! Domains: 21197
 ! https://github.com/snyfer-official/blocklist
 ! Expires: 1 day
 ||0-trace.cc^
@@ -34,6 +34,7 @@
 ||1rolls.pro^
 ||1stccapitals.com^
 ||1upmarkets.com^
+||1usdt.shop^
 ||1xbitcoins.com^
 ||1xbroker.com^
 ||1xjett.com^
@@ -2040,6 +2041,7 @@
 ||bayassetholm-ca.com^
 ||bayex.io^
 ||bayglobaltradersfirm.com^
+||baza-kreditorov.ru^
 ||bazaarfx.net^
 ||bazelite.pro^
 ||bazowex.com^
@@ -2633,6 +2635,7 @@
 ||bitfundpays.com^
 ||bitfxmarkets.com^
 ||bitgainoptions.com^
+||bitgainscapitals.net^
 ||bitgaintrade.com^
 ||bitgapsai.com^
 ||bitgatetrade.net^
@@ -4318,6 +4321,7 @@
 ||cloudpeakicl.com^
 ||cloudplusmall.com^
 ||cloudquiver.live^
+||cloudrainccc.net^
 ||cloudspires.cyou^
 ||cloudtrading.co^
 ||cloutchainsfx.ltd^
@@ -6501,6 +6505,7 @@
 ||elvitix.com^
 ||elvitix.io^
 ||elvitix.tech^
+||elvix-capital.com^
 ||elvonex.ai^
 ||elvonex.vip^
 ||elvoriques.pro^
@@ -8582,6 +8587,7 @@
 ||globalprimetreasury.com^
 ||globalprofit247.com^
 ||globalprofitcapitalllc.com^
+||globalprovault.vip^
 ||globalpublicationhouse.com^
 ||globalreitcorp.sbs^
 ||globalrift-limited.com^
@@ -10393,6 +10399,7 @@
 ||istardust.io^
 ||isthmusdomains.com^
 ||istocktrade.org^
+||iswapcam.com^
 ||italiacriptomarket.live^
 ||italinsightpro.top^
 ||itcapital.top^
@@ -12144,6 +12151,7 @@
 ||milase.com^
 ||milase.info^
 ||milbit.net^
+||mile-invest.ru^
 ||mileshaven.org^
 ||miletraders.site^
 ||milleniumchain.com^
@@ -12177,6 +12185,7 @@
 ||minerone.org^
 ||minerstrades.co.uk^
 ||minervajpn.co^
+||minetradex.live^
 ||minevestltd.com^
 ||minex-global.org^
 ||minexa.online^
@@ -12191,6 +12200,7 @@
 ||miningsteps.com^
 ||miningtoken.org^
 ||miningway.net^
+||minixglobal.com^
 ||minnecontr.pro^
 ||minnercoinex.org^
 ||minosbrokers.com^
@@ -12599,6 +12609,7 @@
 ||najmcapital.com^
 ||nalera.com^
 ||nalowex.com^
+||nalxi.com^
 ||namicoin.com^
 ||namowin.com^
 ||nandportinvest.com^
@@ -12894,6 +12905,7 @@
 ||nexorainvestments.net^
 ||nexoramarketholdings.com^
 ||nexoraprimefx.com^
+||nexoravertexglobal.com^
 ||nexorcapswift.com^
 ||nexorixs.com^
 ||nexorlyprism.com^
@@ -13769,6 +13781,7 @@
 ||ovospins.com^
 ||ovotower.com^
 ||ovowhale.com^
+||ovrynex.ltd^
 ||owealth-global.com^
 ||owlfxltd.com^
 ||ownone.org^
@@ -14268,6 +14281,7 @@
 ||pocketturn.top^
 ||podawin.com^
 ||poemarketfx.com^
+||pofern-hue.com^
 ||pohawin.com^
 ||poinbank.com^
 ||pointcapitalholdings.com^
@@ -15430,6 +15444,7 @@
 ||ribbond.top^
 ||ribbond.vip^
 ||riceswap.io^
+||richarc.online^
 ||richcorporationhk.com^
 ||riche-fondois.com^
 ||riche-patrimesse.com^
@@ -16819,6 +16834,7 @@
 ||stable-grow.agency^
 ||stablefundglobal.com^
 ||stablegrowthexchange.com^
+||stablegrowthglobal.com^
 ||stableshieldkmt.com^
 ||stablestock.finance^
 ||stableton-finance.com^
@@ -17010,6 +17026,7 @@
 ||stkgrowth.xyz^
 ||stl-tradeamm.info^
 ||stmarket.com^
+||stmarket.net^
 ||stmarkets.com^
 ||stmarycap.com^
 ||stmfrd-finance.com^
@@ -17816,6 +17833,7 @@
 ||titanfx.ai^
 ||titanfx.com^
 ||titaninvesting.org^
+||titanium-ai-tech.digital^
 ||titanledger.io^
 ||titanmarket.live^
 ||titanpartnersandco.org^
@@ -18567,6 +18585,7 @@
 ||trustff.net^
 ||trustflowbk.com^
 ||trustfundchain.com^
+||trustfxglobalnetwork.com^
 ||trustglb.com^
 ||trustgoldinvstplatform.com^
 ||trustgoldinvstplatform.org^
@@ -19967,6 +19986,7 @@
 ||vzz.cc^
 ||w3b3ecosystem.online^
 ||w4ko.com^
+||wa.link^
 ||waenex.com^
 ||walax.net^
 ||walkingassets.com^
