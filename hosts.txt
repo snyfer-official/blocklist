@@ -1,8 +1,8 @@
 # Snyfer Blocklist
 # Copyright 2026 Snyfer — https://snyfer.com
 # License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-# Source updated: 2026-12-30T07:34:16.928Z
-# Domains: 21233
+# Source updated: 2026-12-31T07:34:18.143Z
+# Domains: 21255
 # https://github.com/snyfer-official/blocklist
 0.0.0.0 0-trace.cc
 0.0.0.0 07939.com
@@ -621,6 +621,7 @@
 0.0.0.0 alaiinjuniors.com
 0.0.0.0 alaiocapitals.com
 0.0.0.0 alakaai.com
+0.0.0.0 alancove.com
 0.0.0.0 alanntra.com
 0.0.0.0 alantmc.com
 0.0.0.0 alantra-cfd.com
@@ -2423,6 +2424,7 @@
 0.0.0.0 binxt.com
 0.0.0.0 bioinvestmentpros.com
 0.0.0.0 biolacqenergies.site
+0.0.0.0 bion.app
 0.0.0.0 bionchange.com
 0.0.0.0 bipbitcoin.com
 0.0.0.0 bippax.com
@@ -2681,6 +2683,7 @@
 0.0.0.0 bitimportcapital.org
 0.0.0.0 bitinfinits.com
 0.0.0.0 bitinova.net
+0.0.0.0 bitinvestment.net
 0.0.0.0 bititem.cam
 0.0.0.0 bititempro.net
 0.0.0.0 bitjex.net
@@ -3266,6 +3269,7 @@
 0.0.0.0 braconinvest.com
 0.0.0.0 brailox.com
 0.0.0.0 brainlet-drops.site
+0.0.0.0 brains-plan.com
 0.0.0.0 brainsor.com
 0.0.0.0 braisinvestoptions.com
 0.0.0.0 bramoviquldrexan-ai.com
@@ -4745,6 +4749,7 @@
 0.0.0.0 coredigitalmarkettrade.com
 0.0.0.0 coreglobalminers.xyz
 0.0.0.0 coreinvests.eu
+0.0.0.0 coreledgerinvest.com
 0.0.0.0 coremainsite.com
 0.0.0.0 coremesh.me
 0.0.0.0 coremine.pro
@@ -5011,6 +5016,7 @@
 0.0.0.0 crypt0c.com
 0.0.0.0 cryptagoservices.com
 0.0.0.0 cryptalis.org
+0.0.0.0 cryptcoinsml.com
 0.0.0.0 cryptcoinsmlt.com
 0.0.0.0 cryptcona.pro
 0.0.0.0 cryptdart-inc.com
@@ -5046,6 +5052,7 @@
 0.0.0.0 crypto-orbit.net
 0.0.0.0 crypto-pulsecce.com
 0.0.0.0 crypto-sc.com
+0.0.0.0 crypto-trade.ai
 0.0.0.0 crypto-tradeflow.org
 0.0.0.0 crypto-trust-chain.com
 0.0.0.0 crypto-vault.top
@@ -6266,6 +6273,7 @@
 0.0.0.0 edge-amisto.com
 0.0.0.0 edge-bit.com
 0.0.0.0 edgebenchpapergreat.com
+0.0.0.0 edgecapitalexplorer.org
 0.0.0.0 edgecapmgmt.com
 0.0.0.0 edgeflippers.com
 0.0.0.0 edgemarketpro.com
@@ -6974,6 +6982,7 @@
 0.0.0.0 exovumtoken.com
 0.0.0.0 exoyield.com
 0.0.0.0 expeer.io
+0.0.0.0 expert-caption.pro
 0.0.0.0 expert-deluxe.com
 0.0.0.0 expert-traders.net
 0.0.0.0 expertautotrades.com
@@ -6989,6 +6998,7 @@
 0.0.0.0 expertprofitsphere1.com
 0.0.0.0 expertraderinc.com
 0.0.0.0 expertradex.xyz
+0.0.0.0 experts-global.pro
 0.0.0.0 experts-optionsinvestments.com
 0.0.0.0 experts247exchange.com
 0.0.0.0 experts9ern.com
@@ -10241,6 +10251,7 @@
 0.0.0.0 investeceurope.co
 0.0.0.0 investedgepros.com
 0.0.0.0 investeurope.cc
+0.0.0.0 investex.biz.id
 0.0.0.0 investfinsphere.live
 0.0.0.0 investflow.trade
 0.0.0.0 investforyou.net
@@ -11760,6 +11771,7 @@
 0.0.0.0 marketpulsepro.live
 0.0.0.0 marketpulsepro.today
 0.0.0.0 marketpulserf.info
+0.0.0.0 marketpulsetrading.online
 0.0.0.0 marketpulsetrading.today
 0.0.0.0 marketrip.com
 0.0.0.0 marketrocks.com
@@ -12421,6 +12433,7 @@
 0.0.0.0 motiontrade.site
 0.0.0.0 motlex.com
 0.0.0.0 motorrefunds.co.uk
+0.0.0.0 mountainf1nko.net
 0.0.0.0 mountainfinco.com
 0.0.0.0 mountainfinco.net
 0.0.0.0 mountainsideadvisors.com
@@ -12962,6 +12975,7 @@
 0.0.0.0 nexus-investingltd.com
 0.0.0.0 nexus.vin
 0.0.0.0 nexus2u.io
+0.0.0.0 nexusai-gr.com
 0.0.0.0 nexusaigrouplimited.io
 0.0.0.0 nexusassethub.com
 0.0.0.0 nexusbankuk.com
@@ -13747,6 +13761,7 @@
 0.0.0.0 ortexplay.com
 0.0.0.0 orvantismarkets.co
 0.0.0.0 orvelin-invest.org
+0.0.0.0 orvexiumfinancial.com
 0.0.0.0 orvixglobaltrade.com
 0.0.0.0 orvynex.com
 0.0.0.0 orycoin.com
@@ -15105,6 +15120,7 @@
 0.0.0.0 quindex.net
 0.0.0.0 quintetcapitalsa.com
 0.0.0.0 quintustrade.com
+0.0.0.0 quivestpro.com
 0.0.0.0 qumasai.org
 0.0.0.0 quocoin.com
 0.0.0.0 quomarkets.com
@@ -17156,6 +17172,7 @@
 0.0.0.0 striketer.com
 0.0.0.0 strimmarket.live
 0.0.0.0 strimtrading.com
+0.0.0.0 strivetrademarket.com
 0.0.0.0 strivexts.com
 0.0.0.0 strombitnova.net
 0.0.0.0 stromluxora.com
@@ -17844,6 +17861,7 @@
 0.0.0.0 timetrade.live
 0.0.0.0 timexpress.uk
 0.0.0.0 timlexal.com
+0.0.0.0 timonbursanza.com
 0.0.0.0 timorancapital.com
 0.0.0.0 timothyhanofeellp.com
 0.0.0.0 timsh.org
@@ -19358,6 +19376,7 @@
 0.0.0.0 valburygroup.com
 0.0.0.0 valcreditance.com
 0.0.0.0 valcresttrade.com
+0.0.0.0 valdoro.site
 0.0.0.0 vale-vaultshire.fyi
 0.0.0.0 valero-markets.com
 0.0.0.0 valetax.com
@@ -19658,6 +19677,7 @@
 0.0.0.0 vertexongroup-license.com
 0.0.0.0 vertexongroup.com
 0.0.0.0 vertexprestigecapital.com
+0.0.0.0 vertexprime.site
 0.0.0.0 vertexprocapital.com
 0.0.0.0 vertexpublishinghouse.online
 0.0.0.0 vertextrade.click
@@ -20725,6 +20745,7 @@
 0.0.0.0 xploradex.io
 0.0.0.0 xploretx.org
 0.0.0.0 xpresscapitalmarket.io
+0.0.0.0 xpresscapitaltrade.online
 0.0.0.0 xpressobit.com
 0.0.0.0 xprimeledger.net
 0.0.0.0 xprocrypto.com
@@ -20906,6 +20927,7 @@
 0.0.0.0 yonewex.com
 0.0.0.0 yopdex.com
 0.0.0.0 yorkerholdingsltd.com
+0.0.0.0 yotwathanat.com
 0.0.0.0 youareanidiot.cc
 0.0.0.0 younggrowthexchange.org
 0.0.0.0 yourbox.click
