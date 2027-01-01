@@ -1,8 +1,8 @@
 # Snyfer Blocklist
 # Copyright 2026 Snyfer — https://snyfer.com
 # License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-# Source updated: 2026-12-31T07:34:18.143Z
-# Domains: 21255
+# Source updated: 2027-01-01T07:34:17.331Z
+# Domains: 21258
 # https://github.com/snyfer-official/blocklist
 0.0.0.0 0-trace.cc
 0.0.0.0 07939.com
@@ -10488,6 +10488,8 @@
 0.0.0.0 jaweu.com
 0.0.0.0 jayprointrades.click
 0.0.0.0 jazmillionresources.com
+0.0.0.0 jb-management.cc
+0.0.0.0 jb-management.net
 0.0.0.0 jbonds.bond
 0.0.0.0 jbridge.co.kr
 0.0.0.0 jcteamcapital.com
@@ -10839,6 +10841,7 @@
 0.0.0.0 kmginvmltd.com
 0.0.0.0 kn-sld.com
 0.0.0.0 kneenat.com
+0.0.0.0 kngadvisors.com
 0.0.0.0 kngfx.com
 0.0.0.0 knightpips.com
 0.0.0.0 knightpips.io
