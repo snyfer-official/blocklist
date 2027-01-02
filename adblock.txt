@@ -2,8 +2,8 @@
 ! Snyfer Blocklist
 ! Copyright 2026 Snyfer — https://snyfer.com
 ! License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-! Source updated: 2027-01-01T07:34:17.331Z
-! Domains: 21258
+! Source updated: 2027-01-02T07:34:17.017Z
+! Domains: 21260
 ! https://github.com/snyfer-official/blocklist
 ! Expires: 1 day
 ||0-trace.cc^
@@ -8428,6 +8428,7 @@
 ||getocap.trade^
 ||getocapit.trade^
 ||getzds.com^
+||geuvox.com^
 ||gexertmax.com^
 ||geyser-sparrow.com^
 ||gezb.xyz^
@@ -19888,6 +19889,7 @@
 ||vnexchange.me^
 ||vnukeltarai.live^
 ||voahax.com^
+||voakex.com^
 ||vodurex.com^
 ||voekux.com^
 ||voesux.com^
